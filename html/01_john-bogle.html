@@ -1,0 +1,2069 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 約翰・伯格與指數基金革命｜投資教學・指數學派</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-light: #10b981;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-light: #f59e0b;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-light: #ef4444;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 16px 38px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列 ===== */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.06rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #2563eb);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 900;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 9px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    }
+    .nav-links a.nav-quiz {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .nav-links a.nav-quiz:hover {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fef3c7;
+    }
+
+    /* ===== Hero 區塊 ===== */
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(16, 185, 129, 0.2), transparent 45%),
+                  radial-gradient(circle at 12% 85%, rgba(245, 158, 11, 0.16), transparent 45%),
+                  linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      padding: 44px 20px 52px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.3);
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 3.4vw, 2.75rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #6ee7b7, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      font-size: 1.12rem;
+      color: #cbd5e1;
+      margin: 0 0 20px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .hero-stat {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 12px 12px;
+    }
+    .hero-stat strong {
+      display: block;
+      font-size: 1.28rem;
+      color: #6ee7b7;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .hero-stat.amber strong { color: #fde68a; }
+    .hero-stat.coral strong { color: #fca5a5; }
+    .hero-stat span {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+      display: block;
+      line-height: 1.38;
+    }
+    .toc-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .toc-pills a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.26);
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    .toc-pills a:hover {
+      background: rgba(16, 185, 129, 0.22);
+      border-color: rgba(110, 231, 183, 0.5);
+      color: #fff;
+    }
+    .hero-visual {
+      background: rgba(15, 23, 42, 0.62);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+    }
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== 主內容版面 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .lesson-section {
+      margin-bottom: 46px;
+      scroll-margin-top: 84px;
+    }
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .kicker-emerald { background: var(--emerald-bg); color: var(--emerald); }
+    .kicker-amber { background: var(--amber-bg); color: var(--amber); }
+    .kicker-coral { background: var(--coral-bg); color: var(--coral); }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-size: clamp(1.55rem, 2.4vw, 1.95rem);
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .section-sub {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      color: var(--navy);
+    }
+    .card-lead {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+    }
+    .card-caption {
+      font-size: 0.96rem;
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+    .svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    .svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 精簡短條列樣式 */
+    .bullet-list {
+      margin: 0;
+      padding-left: 22px;
+      display: grid;
+      gap: 9px;
+      font-size: 1.04rem;
+      color: var(--ink-soft);
+    }
+    .bullet-list li strong { color: var(--navy); }
+
+    /* ===== 圖表 1：互動時間軸 ===== */
+    .timeline-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .timeline-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .tl-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--navy-3);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tl-pill:hover {
+      border-color: var(--emerald-light);
+      color: var(--emerald);
+      background: var(--emerald-bg);
+    }
+    .tl-pill.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+    }
+    .tl-nav-btns {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .tl-nav-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.16s ease;
+    }
+    .tl-nav-btn:hover { background: var(--surface-soft); }
+
+    .tl-node { cursor: pointer; }
+    .tl-node:focus { outline: none; }
+
+    .timeline-detail {
+      margin-top: 18px;
+      background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--emerald);
+      border-radius: 14px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .timeline-detail.tone-amber { border-left-color: var(--amber); }
+    .timeline-detail.tone-blue { border-left-color: var(--blue); }
+
+    .tl-year-tag {
+      display: inline-block;
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--emerald-bg);
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+    .timeline-detail.tone-amber .tl-year-tag { background: var(--amber-bg); color: var(--amber); }
+    .timeline-detail.tone-blue .tl-year-tag { background: var(--blue-bg); color: var(--blue); }
+
+    .tl-detail-title {
+      margin: 0 0 10px;
+      font-size: 1.32rem;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+    .tl-stat-box {
+      background: var(--navy);
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .tl-stat-label {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .tl-stat-value {
+      font-size: 1.38rem;
+      font-weight: 900;
+      color: #6ee7b7;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .timeline-detail.tone-amber .tl-stat-value { color: #fde68a; }
+    .timeline-detail.tone-blue .tl-stat-value { color: #93c5fd; }
+    .tl-stat-takeaway {
+      font-size: 0.98rem;
+      color: #f1f5f9;
+      border-top: 1px solid rgba(148, 163, 184, 0.24);
+      padding-top: 10px;
+      margin: 0;
+    }
+
+    /* 典故雙欄提醒卡 */
+    .anecdote-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .anecdote-box {
+      border-radius: 14px;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+    }
+    .anecdote-box.amber { background: var(--amber-bg); border-color: #fde68a; }
+    .anecdote-box.emerald { background: var(--emerald-bg); border-color: #a7f3d0; }
+    .anecdote-box h4 {
+      margin: 0 0 8px;
+      font-size: 1.14rem;
+      color: var(--navy);
+    }
+
+    /* ===== 三大成本殺手格線 ===== */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    .mini-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .mini-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .mini-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 900;
+    }
+    .mini-icon.coral { background: var(--coral-bg); color: var(--coral); }
+    .mini-icon.amber { background: var(--amber-bg); color: var(--amber); }
+    .mini-icon.blue { background: var(--blue-bg); color: var(--blue); }
+    .mini-num {
+      font-size: 0.92rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+    .mini-card h4 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+    .mini-card p {
+      margin: 0;
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+    }
+
+    /* ===== 複利費用試算器 ===== */
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .preset-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--navy-3);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .preset-btn:hover {
+      background: var(--emerald-bg);
+      border-color: var(--emerald-light);
+      color: var(--emerald);
+    }
+    .preset-btn.active {
+      background: var(--emerald);
+      color: #ffffff;
+      border-color: var(--emerald);
+    }
+    .sim-layout {
+      display: grid;
+      grid-template-columns: 335px 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .sim-controls {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .ctrl-group label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .ctrl-val {
+      font-variant-numeric: tabular-nums;
+      color: var(--emerald);
+      font-weight: 800;
+    }
+    .ctrl-val.coral { color: var(--coral); }
+    .ctrl-group input[type="range"] {
+      width: 100%;
+      accent-color: var(--emerald);
+      cursor: pointer;
+    }
+    .ctrl-group input[type="range"].coral-range {
+      accent-color: var(--coral);
+    }
+    .ctrl-hint {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .kpi-box {
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .kpi-box.emerald { background: var(--emerald-bg); border-color: #a7f3d0; }
+    .kpi-box.coral { background: var(--coral-bg); border-color: #fecaca; }
+    .kpi-box.amber { background: var(--amber-bg); border-color: #fde68a; }
+    .kpi-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .kpi-num {
+      font-size: 1.3rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .kpi-box.emerald .kpi-num { color: var(--emerald); }
+    .kpi-box.coral .kpi-num { color: var(--coral); }
+    .kpi-box.amber .kpi-num { color: var(--amber); }
+    .kpi-sub {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      margin-top: 3px;
+    }
+    .sim-chart-box {
+      background: #0b1220;
+      border-radius: 14px;
+      padding: 12px;
+      border: 1px solid #1e293b;
+    }
+
+    /* ===== 案例雙欄格線 ===== */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--coral);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .case-card.amber { border-top-color: var(--amber); }
+    .case-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .case-badge {
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--coral-bg);
+      color: var(--coral);
+    }
+    .case-card.amber .case-badge { background: var(--amber-bg); color: var(--amber); }
+    .case-year {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .case-card h4 {
+      margin: 0 0 10px;
+      font-size: 1.22rem;
+      color: var(--navy);
+    }
+    .case-stat-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--navy-2);
+      background: var(--surface-soft);
+      border-radius: 9px;
+      padding: 10px 14px;
+      margin-top: 12px;
+    }
+
+    .quote-banner {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      border-left: 5px solid #fbbf24;
+    }
+    .quote-banner blockquote {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fef3c7;
+    }
+    .quote-banner cite {
+      font-style: normal;
+      font-size: 0.96rem;
+      color: #cbd5e1;
+    }
+
+    /* ===== SPY vs VOO 比較表 ===== */
+    .compare-table-wrap {
+      overflow-x: auto;
+      margin-top: 18px;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1.02rem;
+    }
+    .compare-table th,
+    .compare-table td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .compare-table thead th {
+      background: var(--navy);
+      color: #f8fafc;
+      font-weight: 700;
+    }
+    .compare-table thead th:first-child { border-radius: 10px 0 0 0; }
+    .compare-table thead th:last-child { border-radius: 0 10px 0 0; }
+    .compare-table tbody tr:hover { background: var(--surface-soft); }
+    .hl-emerald { color: var(--emerald); font-weight: 800; }
+    .hl-amber { color: var(--amber); font-weight: 800; }
+
+    /* ===== 參考資料與上下課導覽 ===== */
+    .sources-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 26px;
+    }
+    .sources-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    .sources-list {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink-soft);
+      font-size: 0.96rem;
+      display: grid;
+      gap: 6px;
+    }
+    .lesson-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .pager-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 12px 22px;
+      border-radius: 12px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .pager-link.prev {
+      background: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+    .pager-link.next {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+    }
+    .pager-link:hover { transform: translateY(-2px); }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy);
+      color: #94a3b8;
+      padding: 30px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .footer-disclaimer {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px;
+      padding: 11px 15px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 980px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .sim-layout { grid-template-columns: 1fr; }
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .timeline-detail { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .grid-3, .grid-2, .anecdote-grid { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .card { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 全站共用導覽列 -->
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">🏠 首頁</a>
+        <a href="00_invest-basics.html">00 投資是什麼</a>
+        <a href="01_john-bogle.html" class="active">01 約翰・伯格</a>
+        <a href="02_voo-vs-brkb.html">02 VOO vs BRK.B</a>
+        <a href="03_etf-compare.html">03 0050 / VOO / VT</a>
+        <a href="04_asset-allocation.html">04 資產配置</a>
+        <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="00712-mreit.html">⚠️ 00712 陷阱</a>
+        <a href="05_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero 區塊 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">📜 LESSON 01・歷史與核心理念</div>
+        <h1>約翰・伯格與<br><span>指數基金革命</span></h1>
+        <p class="hero-lead">
+          1976 年被華爾街笑稱「愚行」的點子，如何靠<strong>極低成本</strong>擊敗高費率主動基金，最終催生全球首檔破兆美元 ETF？
+        </p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>$1,100 萬</strong>
+            <span>1976 首募慘敗（目標 1.5 億）</span>
+          </div>
+          <div class="hero-stat amber">
+            <strong>0.89%→0.07%</strong>
+            <span>Vanguard 50 年降費奇蹟</span>
+          </div>
+          <div class="hero-stat coral">
+            <strong>92.89%</strong>
+            <span>20 年美股主動基金輸大盤</span>
+          </div>
+        </div>
+        <div class="toc-pills" aria-label="本頁章節快速跳轉">
+          <a href="#sec-timeline">① 75 年時間軸</a>
+          <a href="#sec-cmh">② 共同持有＆費用試算</a>
+          <a href="#sec-opponents">③ 高費用淘汰實證</a>
+          <a href="#sec-spy">④ 錯失 SPY 與 VOO 逆襲</a>
+        </div>
+      </div>
+
+      <!-- Hero SVG：CMH 成本重要假說視覺方程式 -->
+      <div class="hero-visual" aria-label="成本重要假說 CMH 核心方程式圖解">
+        <svg viewBox="0 0 580 385" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="hb-em" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="100%" stop-color="#34d399"/>
+            </linearGradient>
+            <linearGradient id="hb-co" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#dc2626"/>
+              <stop offset="100%" stop-color="#f87171"/>
+            </linearGradient>
+          </defs>
+          <rect width="580" height="385" rx="14" fill="#0b1220"/>
+
+          <text x="24" y="38" fill="#f8fafc" font-size="18" font-weight="800">成本重要假說（CMH）：投資界的算術鐵律</text>
+          <text x="24" y="61" fill="#94a3b8" font-size="13.5">市場報酬無法控制，但「省下的每一分費用」都 100% 留給自己</text>
+
+          <!-- 核心方程式卡片 -->
+          <g transform="translate(24, 80)">
+            <rect x="0" y="0" width="156" height="68" rx="12" fill="#132238" stroke="#3b82f6" stroke-width="1.6"/>
+            <text x="78" y="30" fill="#93c5fd" font-size="15.5" font-weight="800" text-anchor="middle">市場總報酬</text>
+            <text x="78" y="52" fill="#cbd5e1" font-size="12.5" text-anchor="middle">Gross Return</text>
+
+            <text x="172" y="42" fill="#f87171" font-size="24" font-weight="900" text-anchor="middle">−</text>
+
+            <rect x="188" y="0" width="152" height="68" rx="12" fill="#2b1318" stroke="#ef4444" stroke-width="1.6"/>
+            <text x="264" y="30" fill="#fca5a5" font-size="15.5" font-weight="800" text-anchor="middle">投資總成本</text>
+            <text x="264" y="52" fill="#cbd5e1" font-size="12.5" text-anchor="middle">管理・銷售・週轉</text>
+
+            <text x="356" y="42" fill="#6ee7b7" font-size="24" font-weight="900" text-anchor="middle">=</text>
+
+            <rect x="372" y="0" width="160" height="68" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+            <text x="452" y="30" fill="#6ee7b7" font-size="15.5" font-weight="800" text-anchor="middle">投資人實得</text>
+            <text x="452" y="52" fill="#e2e8f0" font-size="12.5" text-anchor="middle">Net Return</text>
+          </g>
+
+          <!-- 30 年分餅示意條（年化 8% 單筆 100 萬比較） -->
+          <text x="24" y="182" fill="#e2e8f0" font-size="14" font-weight="700">100 萬放 30 年（市場年化 8%，毛資產 1,006 萬）：</text>
+
+          <!-- 低成本指數基金 0.03% -->
+          <text x="24" y="212" fill="#6ee7b7" font-size="13.5" font-weight="800">低費用指數（0.03%）→ 實得 998 萬（保留 99.2%）</text>
+          <rect x="24" y="222" width="532" height="26" rx="7" fill="#1e293b"/>
+          <rect x="24" y="222" width="526" height="26" rx="7" fill="url(#hb-em)"/>
+          <rect x="550" y="222" width="6" height="26" rx="3" fill="#ef4444"/>
+
+          <!-- 高成本主動基金 1.80% -->
+          <text x="24" y="276" fill="#fca5a5" font-size="13.5" font-weight="800">高費用主動（1.80%）→ 實得 608 萬（398 萬蒸發！）</text>
+          <rect x="24" y="286" width="532" height="26" rx="7" fill="#1e293b"/>
+          <rect x="24" y="286" width="321" height="26" rx="7" fill="#3b82f6"/>
+          <rect x="345" y="286" width="211" height="26" rx="7" fill="url(#hb-co)"/>
+          <text x="450" y="304" fill="#ffffff" font-size="13" font-weight="900" text-anchor="middle">費用吃掉 39.6%</text>
+
+          <!-- 底部名言 -->
+          <rect x="24" y="330" width="532" height="40" rx="10" fill="#132238" stroke="#334155"/>
+          <text x="290" y="355" fill="#fde68a" font-size="13.5" font-weight="800" text-anchor="middle">「別在草堆裡找針，直接買下整座草堆。」— 約翰・伯格</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ========================================================= -->
+    <!-- SECTION 1：指數基金演進互動時間軸 -->
+    <!-- ========================================================= -->
+    <section class="lesson-section" id="sec-timeline">
+      <span class="section-kicker kicker-emerald">PART 01・歷史源起</span>
+      <h2 class="section-title">指數基金何時出現？75 年關鍵演進時間軸</h2>
+      <p class="section-sub">點選下方任一年份節點，3 秒看懂指數基金如何從一篇大學論文席捲華爾街。</p>
+
+      <div class="card">
+        <div class="timeline-controls">
+          <div class="timeline-pills" id="tl-pills" role="tablist" aria-label="歷史時間軸節點">
+            <button type="button" class="tl-pill active" data-idx="0" role="tab" aria-selected="true">1951 論文</button>
+            <button type="button" class="tl-pill" data-idx="1" role="tab" aria-selected="false">1971 富國銀行</button>
+            <button type="button" class="tl-pill" data-idx="2" role="tab" aria-selected="false">1973–74 學界與創立</button>
+            <button type="button" class="tl-pill" data-idx="3" role="tab" aria-selected="false">1975–76 伯格的愚行</button>
+            <button type="button" class="tl-pill" data-idx="4" role="tab" aria-selected="false">1993 SPY 誕生</button>
+            <button type="button" class="tl-pill" data-idx="5" role="tab" aria-selected="false">2001 / 2010 VOO</button>
+            <button type="button" class="tl-pill" data-idx="6" role="tab" aria-selected="false">2025–26 破兆登頂</button>
+          </div>
+          <div class="tl-nav-btns">
+            <button type="button" class="tl-nav-btn" id="tl-prev" aria-label="上一個里程碑">← 上一步</button>
+            <button type="button" class="tl-nav-btn" id="tl-next" aria-label="下一個里程碑">下一步 →</button>
+          </div>
+        </div>
+
+        <!-- 圖表 1：互動歷史時間軸 SVG -->
+        <div class="svg-wrap">
+          <svg id="timeline-svg" viewBox="0 0 1080 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1951 至 2026 指數基金演進互動時間軸">
+            <rect x="0" y="0" width="1080" height="195" rx="14" fill="#0f172a"/>
+            <line x1="82" y1="92" x2="998" y2="92" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+            <line id="tl-progress-line" x1="82" y1="92" x2="540" y2="92" stroke="#10b981" stroke-width="6" stroke-linecap="round"/>
+            <g id="tl-nodes-group">
+              <g class="tl-node" data-idx="0" tabindex="0" role="button" aria-label="1951 普林斯頓論文">
+                <circle class="node-halo" cx="82" cy="92" r="24" fill="#3b82f6" fill-opacity="0"/>
+                <circle class="node-dot" cx="82" cy="92" r="11" fill="#10b981" stroke="#d1fae5" stroke-width="2.5"/>
+                <text x="82" y="48" fill="#6ee7b7" font-size="15.5" font-weight="800" text-anchor="middle">1951</text>
+                <text x="82" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">普林斯頓論文</text>
+                <text x="82" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">思想火種</text>
+              </g>
+              <g class="tl-node" data-idx="1" tabindex="0" role="button" aria-label="1971 富國銀行機構指數基金">
+                <circle class="node-halo" cx="235" cy="92" r="24" fill="#3b82f6" fill-opacity="0"/>
+                <circle class="node-dot" cx="235" cy="92" r="11" fill="#10b981" stroke="#d1fae5" stroke-width="2.5"/>
+                <text x="235" y="48" fill="#6ee7b7" font-size="15.5" font-weight="800" text-anchor="middle">1971</text>
+                <text x="235" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">富國銀行</text>
+                <text x="235" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">首檔機構指數</text>
+              </g>
+              <g class="tl-node" data-idx="2" tabindex="0" role="button" aria-label="1973至1974 漫步華爾街與薩繆森呼籲">
+                <circle class="node-halo" cx="387" cy="92" r="24" fill="#f59e0b" fill-opacity="0"/>
+                <circle class="node-dot" cx="387" cy="92" r="11" fill="#10b981" stroke="#d1fae5" stroke-width="2.5"/>
+                <text x="387" y="48" fill="#6ee7b7" font-size="15.5" font-weight="800" text-anchor="middle">1973–74</text>
+                <text x="387" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">學界＆創立</text>
+                <text x="387" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">Vanguard 誕生</text>
+              </g>
+              <g class="tl-node" data-idx="3" tabindex="0" role="button" aria-label="1975至1976 首檔散戶指數基金">
+                <circle class="node-halo" cx="540" cy="92" r="24" fill="#10b981" fill-opacity="0.28"/>
+                <circle class="node-dot" cx="540" cy="92" r="13.5" fill="#10b981" stroke="#ffffff" stroke-width="3.2"/>
+                <text x="540" y="48" fill="#ffffff" font-size="16" font-weight="900" text-anchor="middle">1975–76</text>
+                <text x="540" y="136" fill="#f8fafc" font-size="14.5" font-weight="800" text-anchor="middle">首檔散戶指數</text>
+                <text x="540" y="158" fill="#6ee7b7" font-size="12.5" font-weight="700" text-anchor="middle">伯格的愚行</text>
+              </g>
+              <g class="tl-node" data-idx="4" tabindex="0" role="button" aria-label="1993 SPY 誕生">
+                <circle class="node-halo" cx="693" cy="92" r="24" fill="#f59e0b" fill-opacity="0"/>
+                <circle class="node-dot" cx="693" cy="92" r="11" fill="#475569" stroke="#cbd5e1" stroke-width="2.2"/>
+                <text x="693" y="48" fill="#cbd5e1" font-size="15.5" font-weight="700" text-anchor="middle">1993</text>
+                <text x="693" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">錯失 SPY</text>
+                <text x="693" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">美股首檔 ETF</text>
+              </g>
+              <g class="tl-node" data-idx="5" tabindex="0" role="button" aria-label="2001 與 2010 Vanguard 推出 VOO">
+                <circle class="node-halo" cx="845" cy="92" r="24" fill="#10b981" fill-opacity="0"/>
+                <circle class="node-dot" cx="845" cy="92" r="11" fill="#475569" stroke="#cbd5e1" stroke-width="2.2"/>
+                <text x="845" y="48" fill="#cbd5e1" font-size="15.5" font-weight="700" text-anchor="middle">2001 / 2010</text>
+                <text x="845" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">推出 VOO</text>
+                <text x="845" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">0.03% 費率戰</text>
+              </g>
+              <g class="tl-node" data-idx="6" tabindex="0" role="button" aria-label="2025至2026 VOO 超越 SPY 並破兆美元">
+                <circle class="node-halo" cx="998" cy="92" r="24" fill="#10b981" fill-opacity="0"/>
+                <circle class="node-dot" cx="998" cy="92" r="11" fill="#475569" stroke="#cbd5e1" stroke-width="2.2"/>
+                <text x="998" y="48" fill="#cbd5e1" font-size="15.5" font-weight="700" text-anchor="middle">2025–26</text>
+                <text x="998" y="136" fill="#cbd5e1" font-size="14" font-weight="700" text-anchor="middle">VOO 破兆</text>
+                <text x="998" y="158" fill="#94a3b8" font-size="12.5" text-anchor="middle">低成本大逆轉</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 互動詳情卡（精簡條列） -->
+        <div class="timeline-detail tone-emerald" id="tl-detail" aria-live="polite">
+          <div>
+            <span class="tl-year-tag" id="tl-year-tag">1975/12/31 設立 ＆ 1976/08/31 掛牌</span>
+            <h3 class="tl-detail-title" id="tl-detail-title">First Index Investment Trust：從「伯格的愚行」起步</h3>
+            <ul class="bullet-list" id="tl-detail-bullets">
+              <li>全球首檔散戶可買的標普 500 指數共同基金（後改名 <strong>Vanguard 500</strong>）。</li>
+              <li>原預計募資 <strong>1.5 億美元</strong>，實際僅募得 <strong>$1,100 萬美元</strong>，遭譏「伯格的愚行」。</li>
+              <li>1977 年再砍 <strong>7.5%～8.5%</strong> 前端銷售佣金，開啟免佣（No-Load）直銷革命。</li>
+            </ul>
+          </div>
+          <div class="tl-stat-box">
+            <div class="tl-stat-label">關鍵數字／歷史座標</div>
+            <div class="tl-stat-value" id="tl-stat-value">首募 $1,100 萬（目標 $1.5 億）</div>
+            <p class="tl-stat-takeaway" id="tl-stat-takeaway">💡 真正顛覆既得利益的創新，剛問世時往往被嘲笑得最慘。</p>
+          </div>
+        </div>
+
+        <!-- 典故速記卡 -->
+        <div class="anecdote-grid">
+          <div class="anecdote-box amber">
+            <h4>🤡 「指數基金反美國！」諷刺海報</h4>
+            <ul class="bullet-list">
+              <li>華爾街海報嘲諷「追求大盤平均＝<strong>Un-American</strong>」。</li>
+              <li>伯格不但不生氣，反而直接<strong>裱框掛在辦公室牆上</strong>自勉。</li>
+            </ul>
+          </div>
+          <div class="anecdote-box emerald">
+            <h4>✂️ 1977 年砍銷售佣金，得罪全美券商</h4>
+            <ul class="bullet-list">
+              <li>傳統基金進場先扣 <strong>7.5%～8.5%</strong> 佣金給理專。</li>
+              <li>Vanguard 改免佣直銷，雖遭券商封殺，卻贏得散戶長遠信任。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 2：共同持有架構 ＆ CMH 低成本試算 -->
+    <!-- ========================================================= -->
+    <section class="lesson-section" id="sec-cmh">
+      <span class="section-kicker kicker-emerald">PART 02・低成本引擎</span>
+      <h2 class="section-title">Vanguard 為何能持續降費？一張圖看懂「共同持有」</h2>
+      <p class="section-sub">別家公司要幫外部股東賺管理費；Vanguard 沒有外部股東，規模越大就越降費。</p>
+
+      <!-- 圖表 2：Vanguard 共同持有 vs 傳統基金公司利益流向對比 SVG -->
+      <div class="card">
+        <h3>利益流向對比：傳統資產管理公司 vs Vanguard 共同持有</h3>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 1060 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="傳統基金公司與 Vanguard 共同持有結構利益流向對比圖">
+            <!-- 左側：傳統基金公司 -->
+            <rect x="10" y="10" width="498" height="400" rx="16" fill="#fff7f7" stroke="#fecaca" stroke-width="2"/>
+            <rect x="28" y="26" width="164" height="32" rx="16" fill="#fee2e2"/>
+            <text x="110" y="48" fill="#dc2626" font-size="14.5" font-weight="800" text-anchor="middle">傳統資產管理公司</text>
+            <text x="206" y="48" fill="#7f1d1d" font-size="15.5" font-weight="800">先天利益衝突</text>
+
+            <!-- 外部股東 -->
+            <rect x="94" y="76" width="330" height="66" rx="12" fill="#dc2626"/>
+            <text x="259" y="104" fill="#ffffff" font-size="16" font-weight="800" text-anchor="middle">外部股東 ／ 上市母公司</text>
+            <text x="259" y="128" fill="#fee2e2" font-size="13.5" text-anchor="middle">目標：管理費利潤極大化</text>
+
+            <!-- 箭頭 1 + 置中標籤 -->
+            <line x1="259" y1="202" x2="259" y2="150" stroke="#dc2626" stroke-width="3.5"/>
+            <polygon points="259,142 251,155 267,155" fill="#dc2626"/>
+            <rect x="145" y="160" width="228" height="28" rx="8" fill="#fee2e2" stroke="#fca5a5"/>
+            <text x="259" y="179" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">高額盈餘上繳外部股東</text>
+
+            <!-- 基金公司 -->
+            <rect x="94" y="204" width="330" height="58" rx="12" fill="#ffffff" stroke="#f87171" stroke-width="2"/>
+            <text x="259" y="230" fill="#0f172a" font-size="15.5" font-weight="800" text-anchor="middle">基金發行商 ／ 投信公司</text>
+            <text x="259" y="250" fill="#64748b" font-size="13" text-anchor="middle">收費越高，公司股價與獎金越高</text>
+
+            <!-- 箭頭 2 + 置中標籤 -->
+            <line x1="259" y1="322" x2="259" y2="270" stroke="#f59e0b" stroke-width="3.5"/>
+            <polygon points="259,262 251,275 267,275" fill="#f59e0b"/>
+            <rect x="139" y="280" width="240" height="28" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+            <text x="259" y="299" fill="#b45309" font-size="13.5" font-weight="800" text-anchor="middle">年扣 1%～2% ＋ 銷售費</text>
+
+            <!-- 投資人 -->
+            <rect x="94" y="324" width="330" height="68" rx="12" fill="#1e293b"/>
+            <text x="259" y="353" fill="#f8fafc" font-size="16" font-weight="800" text-anchor="middle">一般基金投資人</text>
+            <text x="259" y="376" fill="#fca5a5" font-size="13.5" text-anchor="middle">承擔風險，卻被長期抽高費用</text>
+
+            <!-- 中央 VS 圓章 -->
+            <circle cx="530" cy="210" r="26" fill="#0f172a" stroke="#ffffff" stroke-width="4"/>
+            <text x="530" y="216" fill="#fbbf24" font-size="15" font-weight="900" text-anchor="middle">VS</text>
+
+            <!-- 右側：Vanguard 共同持有 -->
+            <rect x="552" y="10" width="498" height="400" rx="16" fill="#f0fdf9" stroke="#a7f3d0" stroke-width="2"/>
+            <rect x="570" y="26" width="182" height="32" rx="16" fill="#d1fae5"/>
+            <text x="661" y="48" fill="#047857" font-size="14.5" font-weight="800" text-anchor="middle">Vanguard 共同持有</text>
+            <text x="766" y="48" fill="#064e3b" font-size="15.5" font-weight="800">利益完全一致</text>
+
+            <!-- 無外部股東標籤 -->
+            <rect x="656" y="76" width="290" height="64" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4"/>
+            <text x="801" y="103" fill="#047857" font-size="15.5" font-weight="800" text-anchor="middle">✓ 沒有外部上市股東</text>
+            <text x="801" y="126" fill="#065f46" font-size="13.5" text-anchor="middle">按成本經營（At-Cost）不抽成</text>
+
+            <!-- Vanguard 集團 -->
+            <rect x="656" y="172" width="290" height="68" rx="12" fill="#059669"/>
+            <text x="801" y="201" fill="#ffffff" font-size="16" font-weight="800" text-anchor="middle">The Vanguard Group</text>
+            <text x="801" y="224" fill="#d1fae5" font-size="13.5" text-anchor="middle">由旗下所有基金共同擁有</text>
+
+            <!-- 左側循環箭頭 -->
+            <path d="M652,350 C596,334 596,220 648,208" fill="none" stroke="#059669" stroke-width="3.5"/>
+            <polygon points="656,206 643,200 645,215" fill="#059669"/>
+            <text x="602" y="274" fill="#047857" font-size="13.5" font-weight="900" text-anchor="middle">基金即</text>
+            <text x="602" y="294" fill="#047857" font-size="13.5" font-weight="900" text-anchor="middle">股東</text>
+
+            <!-- 右側循環箭頭 -->
+            <path d="M950,208 C1006,220 1006,334 954,350" fill="none" stroke="#10b981" stroke-width="3.5"/>
+            <polygon points="946,352 959,357 956,342" fill="#10b981"/>
+            <text x="998" y="264" fill="#047857" font-size="13.5" font-weight="900" text-anchor="middle">規模大</text>
+            <text x="998" y="284" fill="#047857" font-size="13.5" font-weight="900" text-anchor="middle">持續降費</text>
+            <text x="998" y="304" fill="#059669" font-size="12.5" font-weight="800" text-anchor="middle">0.89→0.07%</text>
+
+            <!-- 基金與投資人 -->
+            <rect x="656" y="314" width="290" height="76" rx="12" fill="#0f172a"/>
+            <text x="801" y="345" fill="#6ee7b7" font-size="16" font-weight="800" text-anchor="middle">基金受益人（投資人）</text>
+            <text x="801" y="370" fill="#e2e8f0" font-size="13.5" text-anchor="middle">買基金＝當主人，盈餘回饋降費</text>
+          </svg>
+        </div>
+        <p class="card-caption">
+          📌 <strong>先鋒效應（Vanguard Effect）</strong>：1975 年平均費用率 0.89%（規模 $18 億）→ 近年降至約 <strong>0.07%</strong>，並迫使整個華爾街全面降費。
+        </p>
+      </div>
+
+      <!-- 三大成本殺手（極簡短卡） -->
+      <div class="grid-3">
+        <div class="mini-card">
+          <div class="mini-top">
+            <span class="mini-icon coral">01</span>
+            <span class="mini-num">1%～2% vs 0.03%</span>
+          </div>
+          <h4>年度內扣費（Expense Ratio）</h4>
+          <p>不管賺賠，<strong>每天從淨值自動扣</strong>；主動基金常比 VOO 貴逾 50 倍。</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-top">
+            <span class="mini-icon amber">02</span>
+            <span class="mini-num">1%～8.5% 佣金</span>
+          </div>
+          <h4>銷售與分銷費（Sales Load）</h4>
+          <p>申購手續費與 12b-1 通路分潤，一進場就先讓本金縮水。</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-top">
+            <span class="mini-icon blue">03</span>
+            <span class="mini-num">週轉 50%～100%+</span>
+          </div>
+          <h4>週轉隱性成本（Turnover）</h4>
+          <p>主動頻繁換股的價差與衝擊成本<strong>不寫在費用率裡</strong>，卻默默吃掉淨值。</p>
+        </div>
+      </div>
+
+      <!-- 圖表 3：複利費用侵蝕互動雙曲線圖 -->
+      <div class="card">
+        <h3>互動試算：1%～2% 費用差，複利幾十年吃掉你多少錢？</h3>
+        <p class="card-lead">拖動滑桿或點選情境，立即對比<strong>低費用指數（0.03%）</strong>與<strong>高費用主動基金</strong>的資產鴻溝。</p>
+
+        <div class="sim-presets" aria-label="快速套用試算情境">
+          <button type="button" class="preset-btn active" data-preset="default">💼 小資 30 年（預設）</button>
+          <button type="button" class="preset-btn" data-preset="highfee">🔥 高費率主動（2.0%）</button>
+          <button type="button" class="preset-btn" data-preset="retire">🏖️ 退休 40 年長跑</button>
+          <button type="button" class="preset-btn" data-preset="lumpsum">🏦 單筆 300 萬放 25 年</button>
+        </div>
+
+        <div class="sim-layout">
+          <div class="sim-controls">
+            <div class="ctrl-group">
+              <label for="sim-init">
+                <span>初始本金</span>
+                <span class="ctrl-val" id="val-init">100 萬元</span>
+              </label>
+              <input id="sim-init" type="range" min="0" max="1000" step="10" value="100">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="sim-monthly">
+                <span>每月定期投入</span>
+                <span class="ctrl-val" id="val-monthly">1.0 萬元</span>
+              </label>
+              <input id="sim-monthly" type="range" min="0" max="10" step="0.5" value="1">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="sim-years">
+                <span>投資年數</span>
+                <span class="ctrl-val" id="val-years">30 年</span>
+              </label>
+              <input id="sim-years" type="range" min="5" max="40" step="1" value="30">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="sim-return">
+                <span>市場年化報酬（扣費前）</span>
+                <span class="ctrl-val" id="val-return">8.0%</span>
+              </label>
+              <input id="sim-return" type="range" min="4" max="12" step="0.5" value="8">
+            </div>
+
+            <div class="ctrl-group">
+              <label for="sim-fee">
+                <span>主動基金年費用率</span>
+                <span class="ctrl-val coral" id="val-fee">1.50%</span>
+              </label>
+              <input id="sim-fee" class="coral-range" type="range" min="0.30" max="3.00" step="0.05" value="1.50">
+              <div class="ctrl-hint">對比低成本指數（VOO 規格）：固定 <strong>0.03%</strong></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="sim-kpis">
+              <div class="kpi-box emerald">
+                <div class="kpi-label">低費用指數（0.03%）</div>
+                <div class="kpi-num" id="kpi-index">--</div>
+                <div class="kpi-sub" id="kpi-principal">本金 --</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-label" id="kpi-active-lbl">主動基金（1.50%）</div>
+                <div class="kpi-num" id="kpi-active">--</div>
+                <div class="kpi-sub" id="kpi-net-rate">實質年化 --</div>
+              </div>
+              <div class="kpi-box coral">
+                <div class="kpi-label">被費用吃掉金額</div>
+                <div class="kpi-num" id="kpi-lost">--</div>
+                <div class="kpi-sub">流向金融中介</div>
+              </div>
+              <div class="kpi-box amber">
+                <div class="kpi-label">資產被侵蝕比例</div>
+                <div class="kpi-num" id="kpi-pct">--</div>
+                <div class="kpi-sub" id="kpi-gain-pct">佔獲利 --</div>
+              </div>
+            </div>
+
+            <div class="sim-chart-box">
+              <div class="svg-wrap">
+                <svg id="sim-svg" viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="複利費用侵蝕雙曲線比較圖"></svg>
+              </div>
+            </div>
+            <p class="card-caption">
+              紅橘陰影＝高費用與其喪失的複利成長（採有效月複利計算，不含稅務與通膨，依據伯格 2005 CMH 公式）。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 3：歷史對手與因高費用落敗／解散案例 -->
+    <!-- ========================================================= -->
+    <section class="lesson-section" id="sec-opponents">
+      <span class="section-kicker kicker-coral">PART 03・高費用淘汰實證</span>
+      <h2 class="section-title">歷史對手為何節節敗退？數據揭露主動基金的殘酷退場</h2>
+      <p class="section-sub">無論是當年抵制伯格的傳統主動基金，還是收「2% 管理費＋20% 分潤」的對沖基金，長期都被高費用拖垮。</p>
+
+      <!-- 圖表 4A：SPIVA 美國記分卡落敗率與 20 年存續／清算圖解 -->
+      <div class="card">
+        <h3>實證 ①：SPIVA 美國記分卡——20 年後近 2/3 主動基金直接清算消失</h3>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 1080 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SPIVA 美國大型主動基金落敗率與二十年存續清算比例視覺長條圖">
+            <rect width="1080" height="375" rx="14" fill="#0f172a"/>
+
+            <!-- 左半面板：落後 S&P 500 比例 -->
+            <text x="26" y="40" fill="#f8fafc" font-size="17" font-weight="800">A. 美股大型主動基金「輸給 S&amp;P 500」比例</text>
+            <text x="26" y="64" fill="#94a3b8" font-size="13.5">時間越長，費用複利拖累越無情（SPIVA U.S. 2025 年底）</text>
+
+            <!-- 2024 單年 -->
+            <text x="26" y="110" fill="#cbd5e1" font-size="14.5" font-weight="700">2024 單年</text>
+            <rect x="128" y="90" width="300" height="28" rx="7" fill="#1e293b"/>
+            <rect x="128" y="90" width="196" height="28" rx="7" fill="#f59e0b"/>
+            <text x="440" y="110" fill="#fde68a" font-size="15" font-weight="800">65.24%</text>
+
+            <!-- 2025 單年 -->
+            <text x="26" y="162" fill="#cbd5e1" font-size="14.5" font-weight="700">2025 單年</text>
+            <rect x="128" y="142" width="300" height="28" rx="7" fill="#1e293b"/>
+            <rect x="128" y="142" width="237" height="28" rx="7" fill="#fb7185"/>
+            <text x="440" y="162" fill="#fecdd3" font-size="15" font-weight="800">79.0%</text>
+
+            <!-- 15 年期 -->
+            <text x="26" y="214" fill="#cbd5e1" font-size="14.5" font-weight="700">15 年期</text>
+            <rect x="128" y="194" width="300" height="28" rx="7" fill="#1e293b"/>
+            <rect x="128" y="194" width="270" height="28" rx="7" fill="#ef4444"/>
+            <text x="440" y="214" fill="#fca5a5" font-size="15" font-weight="800">89.93%</text>
+
+            <!-- 20 年期 -->
+            <text x="26" y="266" fill="#ffffff" font-size="15" font-weight="900">20 年期</text>
+            <rect x="128" y="246" width="300" height="28" rx="7" fill="#1e293b"/>
+            <rect x="128" y="246" width="279" height="28" rx="7" fill="#dc2626"/>
+            <text x="440" y="266" fill="#ffffff" font-size="15.5" font-weight="900">92.89%</text>
+
+            <!-- 左下結論 -->
+            <rect x="26" y="298" width="484" height="54" rx="10" fill="#132238" stroke="#334155"/>
+            <text x="42" y="322" fill="#fde68a" font-size="13.5" font-weight="800">📌 15 年期幾乎找不到任何美股分類有過半主動基金贏大盤</text>
+            <text x="42" y="342" fill="#cbd5e1" font-size="12.5">已校正存活者偏差，把中途倒閉／合併的基金全計入落敗</text>
+
+            <!-- 分隔線 -->
+            <line x1="534" y1="28" x2="534" y2="352" stroke="#1e293b" stroke-width="2"/>
+
+            <!-- 右半面板：20 年存續與清算拆解 -->
+            <text x="556" y="40" fill="#f8fafc" font-size="17" font-weight="800">B. 20 年後，原本的主動基金去哪了？</text>
+            <text x="556" y="64" fill="#94a3b8" font-size="13.5">破除「存活者偏差」：多數基金早已清算退場</text>
+
+            <!-- 100% 堆疊橫條 (總寬 498px) -->
+            <rect x="556" y="96" width="498" height="52" rx="10" fill="#1e293b"/>
+            <rect x="556" y="96" width="326" height="52" rx="10" fill="#dc2626"/>
+            <rect x="882" y="96" width="137" height="52" fill="#f59e0b"/>
+            <rect x="1019" y="96" width="35" height="52" rx="6" fill="#10b981"/>
+
+            <text x="719" y="128" fill="#ffffff" font-size="15.5" font-weight="900" text-anchor="middle">已清算／合併消失 65.4%</text>
+            <text x="950" y="128" fill="#0f172a" font-size="13" font-weight="900" text-anchor="middle">活但輸 27.5%</text>
+
+            <!-- 指向 7.1% 的標示 -->
+            <line x1="1036" y1="152" x2="1036" y2="178" stroke="#10b981" stroke-width="2.5"/>
+            <rect x="824" y="178" width="230" height="36" rx="9" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="939" y="201" fill="#6ee7b7" font-size="14" font-weight="900" text-anchor="middle">存活且勝大盤：僅 7.1%</text>
+
+            <!-- 兩張大字結論卡 -->
+            <g transform="translate(556, 234)">
+              <rect x="0" y="0" width="240" height="118" rx="12" fill="#2b1318" stroke="#ef4444" stroke-opacity="0.55"/>
+              <text x="16" y="30" fill="#fca5a5" font-size="15" font-weight="800">💀 65.4% 黯然消失</text>
+              <text x="16" y="58" fill="#f8fafc" font-size="13.5">僅 34.6% 撐過 20 年。</text>
+              <text x="16" y="82" fill="#cbd5e1" font-size="13.5">績效差、資金出逃後</text>
+              <text x="16" y="104" fill="#cbd5e1" font-size="13.5">遭清算或合併退場。</text>
+
+              <rect x="258" y="0" width="240" height="118" rx="12" fill="#132238" stroke="#10b981" stroke-opacity="0.55"/>
+              <text x="274" y="30" fill="#6ee7b7" font-size="15" font-weight="800">🎯 挑中贏家機率 &lt; 8%</text>
+              <text x="274" y="58" fill="#f8fafc" font-size="13.5">100 檔放 20 年，僅約</text>
+              <text x="274" y="82" fill="#cbd5e1" font-size="13.5">7 檔活著且打敗大盤，</text>
+              <text x="274" y="104" fill="#cbd5e1" font-size="13.5">事前根本無從預測。</text>
+            </g>
+          </svg>
+        </div>
+        <p class="card-caption">資料來源：S&amp;P Dow Jones Indices《SPIVA U.S. Scorecard》（截至 2025 年底，美國大型股主動基金對照 S&amp;P 500）。</p>
+      </div>
+
+      <!-- 圖表 4B：巴菲特 vs Protégé Partners 十年賭約 SVG -->
+      <div class="card">
+        <h3>實證 ②：巴菲特百萬美元十年賭約（2008–2017）——雙層高費用全敗</h3>
+        <p class="card-lead">低成本 <strong>Vanguard S&amp;P 500</strong> 對決 5 檔精選對沖組合基金（涵蓋 200+ 檔「2 and 20」對沖基金），結果 5 檔全輸、<strong>Fund D 更提前解散清算</strong>。</p>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 1040 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="巴菲特十年賭約 Vanguard S&amp;P 500 指數基金與五檔對沖組合基金累積報酬對比圖">
+            <rect width="1040" height="360" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+            <text x="26" y="38" fill="#0f172a" font-size="16.5" font-weight="800">2008–2017 十年累積淨報酬（扣除所有管理費與分潤）</text>
+            <text x="1014" y="38" fill="#64748b" font-size="13" text-anchor="end">波克夏 2017 年致股東信</text>
+
+            <!-- 垂直格線 (起點 x=258, 1% = 4.2px) -->
+            <g stroke="#e2e8f0" stroke-width="1.2">
+              <line x1="258" y1="58" x2="258" y2="314"/>
+              <line x1="426" y1="58" x2="426" y2="314" stroke-dasharray="4 4"/>
+              <line x1="594" y1="58" x2="594" y2="314" stroke-dasharray="4 4"/>
+              <line x1="762" y1="58" x2="762" y2="314" stroke-dasharray="4 4"/>
+            </g>
+            <text x="258" y="338" fill="#64748b" font-size="13" text-anchor="middle">0%</text>
+            <text x="426" y="338" fill="#64748b" font-size="13" text-anchor="middle">+40%</text>
+            <text x="594" y="338" fill="#64748b" font-size="13" text-anchor="middle">+80%</text>
+            <text x="762" y="338" fill="#64748b" font-size="13" text-anchor="middle">+120%</text>
+
+            <!-- Vanguard S&P 500: 125.8% -> 528px -->
+            <text x="244" y="92" fill="#047857" font-size="15" font-weight="900" text-anchor="end">Vanguard S&amp;P 500</text>
+            <rect x="258" y="70" width="528" height="30" rx="7" fill="#059669"/>
+            <text x="798" y="91" fill="#047857" font-size="15.5" font-weight="900">+125.8%（年化 8.5%）🏆</text>
+
+            <!-- Fund C: 87.7% -> 368px -->
+            <text x="244" y="136" fill="#334155" font-size="14.5" font-weight="700" text-anchor="end">對沖組合 Fund C</text>
+            <rect x="258" y="116" width="368" height="27" rx="6" fill="#64748b"/>
+            <text x="638" y="136" fill="#334155" font-size="14.5" font-weight="800">+87.7%（最佳僅年化 6.5%）</text>
+
+            <!-- Fund B: 42.3% -> 178px -->
+            <text x="244" y="179" fill="#334155" font-size="14.5" font-weight="700" text-anchor="end">對沖組合 Fund B</text>
+            <rect x="258" y="159" width="178" height="27" rx="6" fill="#94a3b8"/>
+            <text x="448" y="179" fill="#475569" font-size="14.5" font-weight="700">+42.3%</text>
+
+            <!-- Fund E: 27.0% -> 113px -->
+            <text x="244" y="222" fill="#334155" font-size="14.5" font-weight="700" text-anchor="end">對沖組合 Fund E</text>
+            <rect x="258" y="202" width="113" height="27" rx="6" fill="#94a3b8"/>
+            <text x="383" y="222" fill="#475569" font-size="14.5" font-weight="700">+27.0%</text>
+
+            <!-- Fund A: 21.7% -> 91px -->
+            <text x="244" y="265" fill="#334155" font-size="14.5" font-weight="700" text-anchor="end">對沖組合 Fund A</text>
+            <rect x="258" y="245" width="91" height="27" rx="6" fill="#94a3b8"/>
+            <text x="361" y="265" fill="#475569" font-size="14.5" font-weight="700">+21.7%</text>
+
+            <!-- Fund D: 2.8% -> 14px -->
+            <text x="244" y="308" fill="#dc2626" font-size="14.5" font-weight="900" text-anchor="end">對沖組合 Fund D</text>
+            <rect x="258" y="288" width="14" height="27" rx="4" fill="#dc2626"/>
+            <rect x="284" y="286" width="388" height="31" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+            <text x="298" y="307" fill="#b91c1c" font-size="14" font-weight="900">+2.8% — 2017 年賭約結束前提前解散清算！</text>
+          </svg>
+        </div>
+
+        <div class="quote-banner">
+          <blockquote>「績效會來，績效會去，但費用永不停歇。」（Performance comes, performance goes. Fees never falter.）</blockquote>
+          <cite>— 巴菲特，2017 波克夏股東信（同信盛讚約翰・伯格是對美國投資人貢獻最大的人）</cite>
+        </div>
+      </div>
+
+      <!-- 真實退場的高費率明星對沖基金（短條列） -->
+      <div class="grid-2">
+        <div class="case-card">
+          <div class="case-meta">
+            <span class="case-badge">高費率對沖基金清算</span>
+            <span class="case-year">1988 – 2016 關閉</span>
+          </div>
+          <h4>Perry Capital（佩里資本）</h4>
+          <ul class="bullet-list">
+            <li>高收「2 and 20」費用卻在 2008 後屢次看錯方向。</li>
+            <li>機構大舉贖回，<strong>2016 年 9 月</strong>宣布關閉主基金退還資金。</li>
+          </ul>
+          <div class="case-stat-row">
+            <span>巔峰：~$150 億美元</span>
+            <span>關閉前：~$40 億（縮水逾 7 成）</span>
+          </div>
+        </div>
+
+        <div class="case-card amber">
+          <div class="case-meta">
+            <span class="case-badge">高費率明星基金解散</span>
+            <span class="case-year">2004 – 2017 關閉</span>
+          </div>
+          <h4>Eton Park（伊頓公園）</h4>
+          <ul class="bullet-list">
+            <li>由高盛最年輕合夥人（27 歲）創立，首募即創紀錄 $35 億。</li>
+            <li>扣費後績效平淡＋贖回潮，<strong>2017 年 3 月</strong>全面解散清算。</li>
+          </ul>
+          <div class="case-stat-row">
+            <span>巔峰：~$140 億美元</span>
+            <span>關閉前：~$70 億，全數清算</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 4：SPY 為何與伯格擦身而過？與 VOO 的歷史大逆轉 -->
+    <!-- ========================================================= -->
+    <section class="lesson-section" id="sec-spy">
+      <span class="section-kicker kicker-amber">PART 04・歷史分岔路</span>
+      <h2 class="section-title">SPY 為何與伯格擦身而過？到 2025–26 VOO 破兆逆襲</h2>
+      <p class="section-sub">伯格因反對短線投機婉拒了史上第一檔 ETF，卻靠「超低費率基因」在 32 年後完成大逆轉。</p>
+
+      <!-- 圖表 5：SPY 擦身而過分岔路 ＆ VOO 逆襲圖解 SVG -->
+      <div class="card">
+        <h3>分岔路圖解：1992 年關鍵會面後的兩條平行歷史線</h3>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 1080 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1992 年 Nathan Most 拜訪伯格遭拒後 SPY 與 VOO 的分岔歷史圖解">
+            <rect width="1080" height="450" rx="16" fill="#0b1220"/>
+
+            <!-- 左側起點：1992 關鍵提案 -->
+            <rect x="18" y="142" width="228" height="166" rx="14" fill="#132238" stroke="#fbbf24" stroke-width="2.2"/>
+            <text x="132" y="172" fill="#fde68a" font-size="14" font-weight="800" text-anchor="middle">1992 年・關鍵拜訪</text>
+            <text x="132" y="200" fill="#ffffff" font-size="16" font-weight="900" text-anchor="middle">AMEX Nathan Most</text>
+            <text x="132" y="228" fill="#cbd5e1" font-size="13.5" text-anchor="middle">提議將 Vanguard 500</text>
+            <text x="132" y="250" fill="#cbd5e1" font-size="13.5" text-anchor="middle">做成盤中可交易的 ETF</text>
+            <rect x="32" y="266" width="200" height="28" rx="7" fill="#450a0a" stroke="#ef4444"/>
+            <text x="132" y="285" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">❌ 伯格拒讓指數淪為當沖</text>
+
+            <!-- 分岔曲線：上支線 (SPY) -->
+            <path d="M246,192 C282,192 288,104 322,104" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+            <polygon points="329,104 316,97 316,111" fill="#f59e0b"/>
+            <text x="286" y="132" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">2 週後轉找</text>
+            <text x="286" y="150" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">道富銀行</text>
+
+            <!-- 上支線卡片 1：1993 SPY 誕生 -->
+            <rect x="330" y="28" width="222" height="150" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+            <text x="348" y="58" fill="#fde68a" font-size="14" font-weight="800">1993 / 01 / 22</text>
+            <text x="348" y="86" fill="#ffffff" font-size="16" font-weight="900">道富推出 SPY</text>
+            <text x="348" y="114" fill="#cbd5e1" font-size="13.5">美國史上第一檔 ETF</text>
+            <text x="348" y="136" fill="#cbd5e1" font-size="13.5">盤中即時買賣大盤</text>
+            <text x="348" y="160" fill="#fde68a" font-size="14" font-weight="800">內扣費率：0.0945%</text>
+
+            <line x1="552" y1="104" x2="582" y2="104" stroke="#f59e0b" stroke-width="3.2"/>
+            <polygon points="590,104 577,97 577,111" fill="#f59e0b"/>
+
+            <!-- 上支線卡片 2：32 年霸主 -->
+            <rect x="590" y="28" width="214" height="150" rx="12" fill="#1e293b" stroke="#64748b"/>
+            <text x="608" y="58" fill="#93c5fd" font-size="14" font-weight="800">1993–2024（32 年）</text>
+            <text x="608" y="86" fill="#ffffff" font-size="16" font-weight="900">穩坐全球最大</text>
+            <text x="608" y="114" fill="#cbd5e1" font-size="13.5">法人與選擇權首選</text>
+            <text x="608" y="136" fill="#cbd5e1" font-size="13.5">成交量獨步全球</text>
+            <text x="608" y="160" fill="#94a3b8" font-size="13">但 UIT 結構較難降費</text>
+
+            <line x1="804" y1="104" x2="834" y2="104" stroke="#64748b" stroke-width="2.8" stroke-dasharray="5 4"/>
+            <polygon points="842,104 829,97 829,111" fill="#64748b"/>
+
+            <!-- 上支線卡片 3：現況定位 -->
+            <rect x="842" y="28" width="220" height="150" rx="12" fill="#172033" stroke="#475569"/>
+            <text x="860" y="58" fill="#cbd5e1" font-size="14" font-weight="800">今日定位（SPY）</text>
+            <text x="860" y="88" fill="#fde68a" font-size="16" font-weight="900">短線流動性霸主</text>
+            <text x="860" y="118" fill="#cbd5e1" font-size="13.5">選擇權深度無敵</text>
+            <text x="860" y="142" fill="#fca5a5" font-size="13.5" font-weight="800">2025/02 讓出規模冠軍</text>
+
+            <!-- 分岔曲線：下支線 (Vanguard / VOO) -->
+            <path d="M246,258 C282,258 288,346 322,346" fill="none" stroke="#10b981" stroke-width="3.5"/>
+            <polygon points="329,346 316,339 316,353" fill="#10b981"/>
+            <text x="286" y="316" fill="#6ee7b7" font-size="12.5" font-weight="800" text-anchor="middle">堅守低成本</text>
+            <text x="286" y="334" fill="#6ee7b7" font-size="12.5" font-weight="800" text-anchor="middle">後發先至</text>
+
+            <!-- 下支線卡片 1：2001 切入 VIPERs -->
+            <rect x="330" y="268" width="222" height="154" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+            <text x="348" y="298" fill="#6ee7b7" font-size="14" font-weight="800">2001 年・伯格卸任後</text>
+            <text x="348" y="326" fill="#ffffff" font-size="16" font-weight="900">進軍 ETF 市場</text>
+            <text x="348" y="354" fill="#cbd5e1" font-size="13.5">推出 VIPERs（含 VTI）</text>
+            <text x="348" y="378" fill="#cbd5e1" font-size="13.5">延續共同持有低費基因</text>
+
+            <line x1="552" y1="346" x2="582" y2="346" stroke="#10b981" stroke-width="3.2"/>
+            <polygon points="590,346 577,339 577,353" fill="#10b981"/>
+
+            <!-- 下支線卡片 2：2010 推出 VOO -->
+            <rect x="590" y="268" width="214" height="154" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+            <text x="608" y="298" fill="#6ee7b7" font-size="14" font-weight="800">2010 年 9 月</text>
+            <text x="608" y="326" fill="#ffffff" font-size="16" font-weight="900">推出 VOO</text>
+            <text x="608" y="354" fill="#cbd5e1" font-size="13.5">追蹤完全相同 S&amp;P 500</text>
+            <text x="608" y="382" fill="#6ee7b7" font-size="14.5" font-weight="900">費用率 0.03%（1/3價）</text>
+
+            <line x1="804" y1="346" x2="834" y2="346" stroke="#10b981" stroke-width="3.5"/>
+            <polygon points="842,346 829,339 829,353" fill="#10b981"/>
+
+            <!-- 下支線卡片 3：2025-2026 大逆轉 -->
+            <rect x="842" y="262" width="220" height="164" rx="12" fill="#059669" stroke="#6ee7b7" stroke-width="2.2"/>
+            <text x="860" y="290" fill="#fef3c7" font-size="13.5" font-weight="800">🏆 2025–2026 大逆轉</text>
+            <text x="860" y="318" fill="#ffffff" font-size="16" font-weight="900">VOO 破兆奪冠！</text>
+            <text x="860" y="346" fill="#ecfdf5" font-size="13.5">• 2025/02 以 $6,320 億</text>
+            <text x="860" y="366" fill="#ecfdf5" font-size="13.5">  超車 SPY（$6,300 億）</text>
+            <text x="860" y="392" fill="#fef3c7" font-size="13.5" font-weight="900">• 2026/06 突破 1 兆美元</text>
+            <text x="860" y="412" fill="#d1fae5" font-size="12.5">  史上首檔破兆單一 ETF</text>
+
+            <!-- 垂直逆轉虛線箭頭 -->
+            <line x1="952" y1="260" x2="952" y2="188" stroke="#6ee7b7" stroke-width="2.6" stroke-dasharray="4 3"/>
+            <polygon points="952,180 945,193 959,193" fill="#6ee7b7"/>
+            <rect x="888" y="206" width="128" height="30" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+            <text x="952" y="226" fill="#6ee7b7" font-size="13" font-weight="900" text-anchor="middle">低成本超車！</text>
+          </svg>
+        </div>
+
+        <div class="quote-banner">
+          <blockquote>「我告訴他，我們不想把指數基金變成短線交易工具。兩週後，他就把點子賣給了道富銀行。」</blockquote>
+          <cite>— 約翰・伯格回憶 1992 年婉拒 Nathan Most（AMEX）提案的經過</cite>
+        </div>
+
+        <!-- SPY vs VOO 精簡比較表 -->
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>SPY（SPDR S&amp;P 500）</th>
+                <th>VOO（Vanguard S&amp;P 500）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>發行商・上市日</strong></td>
+                <td>道富（State Street）｜1993/01/22</td>
+                <td>先鋒（Vanguard）｜2010/09/07</td>
+              </tr>
+              <tr>
+                <td><strong>年度內扣費用率</strong></td>
+                <td><span class="hl-amber">0.0945%</span>（100 萬年扣 945 元）</td>
+                <td><span class="hl-emerald">0.03%</span>（100 萬年扣僅 300 元）</td>
+              </tr>
+              <tr>
+                <td><strong>規模里程碑</strong></td>
+                <td>32 年霸主，2025/02 約 $6,300 億</td>
+                <td><span class="hl-emerald">2025/02 超車奪冠 → 2026/06 首破 1 兆美元</span></td>
+              </tr>
+              <tr>
+                <td><strong>最適合族群</strong></td>
+                <td>選擇權與短線高頻流動性交易者</td>
+                <td>追求極低成本的長期存股族</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 參考資料來源（精簡版） -->
+    <section class="sources-card" aria-label="參考資料與數據來源">
+      <h3>📚 核心資料來源</h3>
+      <ul class="sources-list">
+        <li>John C. Bogle：1951 普林斯頓畢業論文《The Economic Role of the Investment Company》＆ 2005 論文《The Relentless Rules of Humble Arithmetic》（FAJ）。</li>
+        <li>學界與機構史料：1971 富國銀行 Samsonite 退休金實驗、Burton Malkiel《漫步華爾街》（1973）、Paul Samuelson〈Challenge to Judgment〉（1974）、Vanguard 官方費率與歷史資料。</li>
+        <li>實證統計與案例：S&amp;P Dow Jones Indices《SPIVA U.S. Scorecard》（2024 &amp; 2025 年底）、Berkshire Hathaway《2017 Shareholder Letter》、Perry Capital（2016）與 Eton Park（2017）清算公告。</li>
+        <li>ETF 規模里程碑：ETFdb、Morningstar 公開資料（2025/02 VOO 超車 SPY、2026/06 VOO 突破 1 兆美元 AUM）。</li>
+      </ul>
+    </section>
+
+    <!-- 上下課導覽 -->
+    <nav class="lesson-pager" aria-label="課程前後頁切換">
+      <a class="pager-link prev" href="../index.html">← 返回課程首頁</a>
+      <a class="pager-link next" href="02_voo-vs-brkb.html">下一課：02 VOO vs BRK.B 20 年比較 →</a>
+    </nav>
+  </main>
+
+  <!-- 全站共用頁尾 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本網站所有文章、圖表、歷史回測與試算工具皆僅供「投資理財教學與觀念研究」用途，不構成任何個別證券、ETF 或投資組合之買賣建議。過去績效不代表未來表現，投資前請務必審慎評估自身風險承受度。
+      </div>
+      <div>投資教學・指數學派系列｜01 約翰・伯格與指數基金革命</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* =========================================================
+         模組 1：指數基金演進互動時間軸
+      ========================================================= */
+      var MILESTONES = [
+        {
+          yearTag: '1951 年・大學畢業論文',
+          title: '普林斯頓論文：主動基金無法宣稱勝過市場平均',
+          bullets: [
+            '22 歲伯格撰寫《投資公司的經濟角色》，實證共同基金難以穩定打敗大盤。',
+            '主張基金應盡力降低費用、把投資人利益擺第一位。',
+            '憑此論文進入威靈頓管理公司，埋下 25 年後指數基金火種。'
+          ],
+          stat: '130 頁普林斯頓論文',
+          takeaway: '💡 早在現代 ETF 出現前，數據已證明「高費用是報酬宿敵」。',
+          tone: 'tone-blue',
+          color: '#3b82f6',
+          x: 82
+        },
+        {
+          yearTag: '1971 年 7 月・機構實驗',
+          title: '富國銀行打造史上第一檔「機構用」指數組合',
+          bullets: [
+            'John McQuown 與 William Fouse 團隊為 Samsonite 退休金打造等權重組合。',
+            '投入 600 萬美元直接買進紐約證交所全部股票，驗證不選股可行。',
+            '缺憾：僅限大型法人機構，一般散戶仍完全買不到。'
+          ],
+          stat: '$600 萬（Samsonite 退休金）',
+          takeaway: '💡 技術已可行，只缺一位敢向華爾街宣戰、普及到散戶的人。',
+          tone: 'tone-blue',
+          color: '#3b82f6',
+          x: 235
+        },
+        {
+          yearTag: '1973–1974 年・學界呼籲與創立 Vanguard',
+          title: '《漫步華爾街》、薩繆森點火，伯格遭罷免後創 Vanguard',
+          bullets: [
+            '1973 墨基爾《漫步華爾街》與 1974 諾貝爾獎得主薩繆森雙雙呼籲推出低費指數基金。',
+            '1974 年初伯格因併購衝突遭威靈頓董事會罷免 CEO，反藉機另起爐灶。',
+            '1974/09 創立 Vanguard（1975/05 營運），首創「基金共同持有公司」架構。'
+          ],
+          stat: '1975/05/01 Vanguard 營運',
+          takeaway: '💡 被老東家開除成為歷史轉折，催生全球最獨特的降費引擎。',
+          tone: 'tone-amber',
+          color: '#f59e0b',
+          x: 387
+        },
+        {
+          yearTag: '1975/12/31 設立 ＆ 1976/08/31 掛牌',
+          title: 'First Index Investment Trust：從「伯格的愚行」起步',
+          bullets: [
+            '全球首檔散戶可買的標普 500 指數共同基金（後改名 Vanguard 500）。',
+            '原預計募資 1.5 億美元，實際僅募得約 $1,100 萬美元，遭譏「伯格的愚行」。',
+            '1977 年砍掉 7.5%～8.5% 前端銷售佣金，開啟免佣（No-Load）直銷革命。'
+          ],
+          stat: '首募 $1,100 萬（目標 $1.5 億）',
+          takeaway: '💡 真正顛覆既得利益的創新，剛問世時往往被嘲笑得最慘。',
+          tone: 'tone-emerald',
+          color: '#10b981',
+          x: 540
+        },
+        {
+          yearTag: '1993 年 1 月 22 日・擦身而過',
+          title: '拒絕美交所提案，道富銀行推出首檔美股 ETF（SPY）',
+          bullets: [
+            '1992 年美交所 Nathan Most 拜訪伯格，提議把 Vanguard 500 變成盤中交易商品。',
+            '伯格堅持長期持有、反對助長短線當沖投機而婉拒。',
+            '兩週後 Nathan Most 轉找道富銀行，1993/01/22 推出史上首檔美股 ETF：SPY。'
+          ],
+          stat: '1993/01/22 SPY 掛牌（0.0945%）',
+          takeaway: '💡 工具本身無罪，關鍵在於投資人拿來短線投機還是長期複利。',
+          tone: 'tone-amber',
+          color: '#f59e0b',
+          x: 693
+        },
+        {
+          yearTag: '2001 年 ＆ 2010 年 9 月・後發先至',
+          title: 'Vanguard 進軍 ETF，推出 0.03% 超低費率 VOO',
+          bullets: [
+            '2001 年（伯格卸任後）推出首批 VIPERs ETF（含全美市場 VTI）。',
+            '2010 年 9 月推出追蹤標普 500 的 VOO，內扣費壓低至 0.03%。',
+            '費用僅為 SPY（0.0945%）的約 1/3，迅速席捲長期存股族。'
+          ],
+          stat: 'VOO 費率 0.03%（SPY 的 1/3）',
+          takeaway: '💡 追蹤相同指數時，長期投資人會用資金投票給最便宜的產品。',
+          tone: 'tone-emerald',
+          color: '#10b981',
+          x: 845
+        },
+        {
+          yearTag: '2025 年 2 月 ＆ 2026 年 6 月・歷史大逆轉',
+          title: 'VOO 超車 SPY 奪冠，並成史上首檔突破 1 兆美元 ETF',
+          bullets: [
+            '2025 年 2 月以約 $6,320 億規模超車 32 年霸主 SPY（約 $6,300 億）。',
+            '2026 年 6 月成為人類金融史上首檔突破 1 兆美元（$1 Trillion）的單一 ETF。',
+            '50 年前只募到 1,100 萬美元的「愚行」，徹底改寫全球華爾街版圖。'
+          ],
+          stat: '$1 兆美元 AUM（史上首檔！）',
+          takeaway: '💡 把投資人利益放第一位，時間終將給你最輝煌的回報。',
+          tone: 'tone-emerald',
+          color: '#10b981',
+          x: 998
+        }
+      ];
+
+      var activeIdx = 3;
+      var pills = document.querySelectorAll('.tl-pill');
+      var svgNodes = document.querySelectorAll('#tl-nodes-group .tl-node');
+      var progressLine = document.getElementById('tl-progress-line');
+      var detailBox = document.getElementById('tl-detail');
+      var yearTagEl = document.getElementById('tl-year-tag');
+      var titleEl = document.getElementById('tl-detail-title');
+      var bulletsEl = document.getElementById('tl-detail-bullets');
+      var statEl = document.getElementById('tl-stat-value');
+      var takeawayEl = document.getElementById('tl-stat-takeaway');
+
+      function selectMilestone(idx) {
+        if (idx < 0) idx = 0;
+        if (idx >= MILESTONES.length) idx = MILESTONES.length - 1;
+        activeIdx = idx;
+        var m = MILESTONES[idx];
+
+        for (var i = 0; i < pills.length; i++) {
+          var isAct = i === idx;
+          pills[i].classList.toggle('active', isAct);
+          pills[i].setAttribute('aria-selected', isAct ? 'true' : 'false');
+        }
+
+        if (progressLine) {
+          progressLine.setAttribute('x2', String(m.x));
+        }
+        for (var j = 0; j < svgNodes.length; j++) {
+          var g = svgNodes[j];
+          var halo = g.querySelector('.node-halo');
+          var dot = g.querySelector('.node-dot');
+          var texts = g.querySelectorAll('text');
+          var nodeColor = MILESTONES[j].color;
+          if (j === idx) {
+            halo.setAttribute('fill', nodeColor);
+            halo.setAttribute('fill-opacity', '0.28');
+            halo.setAttribute('r', '24');
+            dot.setAttribute('r', '13.5');
+            dot.setAttribute('fill', nodeColor);
+            dot.setAttribute('stroke', '#ffffff');
+            dot.setAttribute('stroke-width', '3.2');
+            if (texts[0]) texts[0].setAttribute('fill', '#ffffff');
+            if (texts[1]) texts[1].setAttribute('fill', '#f8fafc');
+            if (texts[2]) texts[2].setAttribute('fill', '#6ee7b7');
+          } else if (j < idx) {
+            halo.setAttribute('fill-opacity', '0');
+            dot.setAttribute('r', '11');
+            dot.setAttribute('fill', '#10b981');
+            dot.setAttribute('stroke', '#d1fae5');
+            dot.setAttribute('stroke-width', '2.5');
+            if (texts[0]) texts[0].setAttribute('fill', '#6ee7b7');
+            if (texts[1]) texts[1].setAttribute('fill', '#cbd5e1');
+            if (texts[2]) texts[2].setAttribute('fill', '#94a3b8');
+          } else {
+            halo.setAttribute('fill-opacity', '0');
+            dot.setAttribute('r', '11');
+            dot.setAttribute('fill', '#475569');
+            dot.setAttribute('stroke', '#cbd5e1');
+            dot.setAttribute('stroke-width', '2.2');
+            if (texts[0]) texts[0].setAttribute('fill', '#cbd5e1');
+            if (texts[1]) texts[1].setAttribute('fill', '#cbd5e1');
+            if (texts[2]) texts[2].setAttribute('fill', '#94a3b8');
+          }
+        }
+
+        detailBox.className = 'timeline-detail ' + m.tone;
+        yearTagEl.textContent = m.yearTag;
+        titleEl.textContent = m.title;
+        bulletsEl.innerHTML = '';
+        for (var b = 0; b < m.bullets.length; b++) {
+          var li = document.createElement('li');
+          li.textContent = m.bullets[b];
+          bulletsEl.appendChild(li);
+        }
+        statEl.textContent = m.stat;
+        takeawayEl.textContent = m.takeaway;
+      }
+
+      for (var p = 0; p < pills.length; p++) {
+        (function (index) {
+          pills[index].addEventListener('click', function () {
+            selectMilestone(index);
+          });
+        })(p);
+      }
+      for (var n = 0; n < svgNodes.length; n++) {
+        (function (index) {
+          svgNodes[index].addEventListener('click', function () {
+            selectMilestone(index);
+          });
+          svgNodes[index].addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') {
+              ev.preventDefault();
+              selectMilestone(index);
+            }
+          });
+        })(n);
+      }
+      var prevBtn = document.getElementById('tl-prev');
+      var nextBtn = document.getElementById('tl-next');
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          selectMilestone(activeIdx > 0 ? activeIdx - 1 : MILESTONES.length - 1);
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          selectMilestone(activeIdx < MILESTONES.length - 1 ? activeIdx + 1 : 0);
+        });
+      }
+
+      /* =========================================================
+         模組 2：複利費用侵蝕互動雙曲線圖（SVG）
+      ========================================================= */
+      var INDEX_FEE = 0.0003; // 0.03% (VOO 規格)
+      var elInit = document.getElementById('sim-init');
+      var elMonthly = document.getElementById('sim-monthly');
+      var elYears = document.getElementById('sim-years');
+      var elReturn = document.getElementById('sim-return');
+      var elFee = document.getElementById('sim-fee');
+      var simSvg = document.getElementById('sim-svg');
+
+      var valInit = document.getElementById('val-init');
+      var valMonthly = document.getElementById('val-monthly');
+      var valYears = document.getElementById('val-years');
+      var valReturn = document.getElementById('val-return');
+      var valFee = document.getElementById('val-fee');
+
+      var kpiIndex = document.getElementById('kpi-index');
+      var kpiPrincipal = document.getElementById('kpi-principal');
+      var kpiActiveLbl = document.getElementById('kpi-active-lbl');
+      var kpiActive = document.getElementById('kpi-active');
+      var kpiNetRate = document.getElementById('kpi-net-rate');
+      var kpiLost = document.getElementById('kpi-lost');
+      var kpiPct = document.getElementById('kpi-pct');
+      var kpiGainPct = document.getElementById('kpi-gain-pct');
+
+      var presetBtns = document.querySelectorAll('.preset-btn');
+      var PRESETS = {
+        default: { init: 100, monthly: 1.0, years: 30, ret: 8.0, fee: 1.50 },
+        highfee: { init: 100, monthly: 1.5, years: 30, ret: 8.0, fee: 2.00 },
+        retire:  { init: 50,  monthly: 2.0, years: 40, ret: 8.0, fee: 1.50 },
+        lumpsum: { init: 300, monthly: 0.0, years: 25, ret: 8.5, fee: 1.60 }
+      };
+
+      function fmtWan(v) {
+        if (v >= 10000) {
+          return (v / 10000).toFixed(2) + ' 億';
+        }
+        return Math.round(v).toLocaleString('zh-TW') + ' 萬';
+      }
+
+      function fmtAxisWan(v) {
+        if (v >= 10000) return (v / 10000).toFixed(1) + '億';
+        return Math.round(v).toLocaleString('zh-TW') + '萬';
+      }
+
+      function simulateSeries(initWan, monthlyWan, years, annualGross, annualFee) {
+        var netAnnual = annualGross - annualFee;
+        var monthlyRate = Math.pow(1 + netAnnual, 1 / 12) - 1;
+        var pts = [initWan];
+        var bal = initWan;
+        for (var y = 1; y <= years; y++) {
+          for (var m = 0; m < 12; m++) {
+            bal = bal * (1 + monthlyRate) + monthlyWan;
+          }
+          pts.push(bal);
+        }
+        return pts;
+      }
+
+      function renderSimulator() {
+        var initWan = parseFloat(elInit.value);
+        var monthlyWan = parseFloat(elMonthly.value);
+        var years = parseInt(elYears.value, 10);
+        var grossPct = parseFloat(elReturn.value);
+        var feePct = parseFloat(elFee.value);
+
+        valInit.textContent = initWan.toLocaleString('zh-TW') + ' 萬元';
+        valMonthly.textContent = monthlyWan.toFixed(1) + ' 萬元';
+        valYears.textContent = years + ' 年';
+        valReturn.textContent = grossPct.toFixed(1) + '%';
+        valFee.textContent = feePct.toFixed(2) + '%';
+
+        var gross = grossPct / 100;
+        var activeFee = feePct / 100;
+
+        var idxSeries = simulateSeries(initWan, monthlyWan, years, gross, INDEX_FEE);
+        var actSeries = simulateSeries(initWan, monthlyWan, years, gross, activeFee);
+
+        var finalIdx = idxSeries[years];
+        var finalAct = actSeries[years];
+        var totalPrincipal = initWan + monthlyWan * 12 * years;
+        var lostAmt = Math.max(0, finalIdx - finalAct);
+        var lostAssetPct = finalIdx > 0 ? (lostAmt / finalIdx) * 100 : 0;
+        var idxGain = Math.max(0, finalIdx - totalPrincipal);
+        var lostGainPct = idxGain > 0 ? (lostAmt / idxGain) * 100 : 0;
+
+        kpiIndex.textContent = fmtWan(finalIdx);
+        kpiPrincipal.textContent = '總本金 ' + fmtWan(totalPrincipal);
+        kpiActiveLbl.textContent = '主動基金（' + feePct.toFixed(2) + '%）';
+        kpiActive.textContent = fmtWan(finalAct);
+        kpiNetRate.textContent = '實質年化 ' + (grossPct - feePct).toFixed(2) + '%';
+        kpiLost.textContent = fmtWan(lostAmt);
+        kpiPct.textContent = lostAssetPct.toFixed(1) + '%';
+        kpiGainPct.textContent = '蒸發 ' + lostGainPct.toFixed(1) + '% 獲利';
+
+        // 繪製大字高可讀 SVG 雙曲線圖
+        var W = 760, H = 360;
+        var padL = 86, padR = 36, padT = 50, padB = 48;
+        var plotW = W - padL - padR;
+        var plotH = H - padT - padB;
+        var maxY = Math.max(finalIdx * 1.14, 100);
+
+        function mapX(y) {
+          return padL + (y / years) * plotW;
+        }
+        function mapY(v) {
+          return padT + plotH - (v / maxY) * plotH;
+        }
+
+        var idxCoords = [];
+        var actCoords = [];
+        var principalCoords = [];
+        for (var y = 0; y <= years; y++) {
+          var px = mapX(y).toFixed(1);
+          idxCoords.push(px + ',' + mapY(idxSeries[y]).toFixed(1));
+          actCoords.push(px + ',' + mapY(actSeries[y]).toFixed(1));
+          var prinV = initWan + monthlyWan * 12 * y;
+          principalCoords.push(px + ',' + mapY(prinV).toFixed(1));
+        }
+
+        var idxPath = 'M' + idxCoords.join(' L');
+        var actPath = 'M' + actCoords.join(' L');
+        var prinPath = 'M' + principalCoords.join(' L');
+        var gapPolygon = 'M' + idxCoords.join(' L') + ' L' + actCoords.slice().reverse().join(' L') + ' Z';
+
+        var gridHtml = '';
+        for (var g = 0; g <= 4; g++) {
+          var gyVal = (maxY / 4) * g;
+          var gy = mapY(gyVal).toFixed(1);
+          gridHtml += '<line x1="' + padL + '" y1="' + gy + '" x2="' + (W - padR) + '" y2="' + gy + '" stroke="#1e293b" stroke-width="1.2"/>';
+          gridHtml += '<text x="' + (padL - 12) + '" y="' + (parseFloat(gy) + 5) + '" fill="#cbd5e1" font-size="13" text-anchor="end">' + fmtAxisWan(gyVal) + '</text>';
+        }
+
+        var stepX = years <= 15 ? 3 : (years <= 25 ? 5 : 10);
+        var xTicksHtml = '';
+        for (var tx = 0; tx <= years; tx += stepX) {
+          var xx = mapX(tx).toFixed(1);
+          xTicksHtml += '<text x="' + xx + '" y="' + (H - 16) + '" fill="#cbd5e1" font-size="13" text-anchor="middle">第 ' + tx + ' 年</text>';
+        }
+        if (years % stepX !== 0) {
+          xTicksHtml += '<text x="' + mapX(years).toFixed(1) + '" y="' + (H - 16) + '" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">第 ' + years + ' 年</text>';
+        }
+
+        var endX = mapX(years);
+        var endIdxY = mapY(finalIdx);
+        var endActY = mapY(finalAct);
+        var midGapY = (endIdxY + endActY) / 2;
+
+        var idxLblY = Math.max(padT + 14, endIdxY - 12);
+        var actLblY = Math.min(padT + plotH - 6, endActY + 22);
+        if (Math.abs(actLblY - idxLblY) < 24) {
+          actLblY = idxLblY + 24;
+        }
+
+        var showGapBadge = Math.abs(endActY - endIdxY) >= 28;
+        var gapBadgeHtml = '';
+        if (showGapBadge) {
+          gapBadgeHtml =
+            '<line x1="' + (endX - 10).toFixed(1) + '" y1="' + (endIdxY + 5).toFixed(1) + '" x2="' + (endX - 10).toFixed(1) + '" y2="' + (endActY - 5).toFixed(1) + '" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="4 3"/>' +
+            '<rect x="' + (endX - 216).toFixed(1) + '" y="' + (midGapY - 18).toFixed(1) + '" width="194" height="34" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>' +
+            '<text x="' + (endX - 119).toFixed(1) + '" y="' + (midGapY + 5).toFixed(1) + '" fill="#fde68a" font-size="13.5" font-weight="900" text-anchor="middle">費用蒸發 ' + fmtWan(lostAmt) + '</text>';
+        }
+
+        simSvg.innerHTML =
+          '<defs>' +
+            '<linearGradient id="sim-gap-grad" x1="0" y1="0" x2="0" y2="1">' +
+              '<stop offset="0%" stop-color="#ef4444" stop-opacity="0.34"/>' +
+              '<stop offset="100%" stop-color="#f59e0b" stop-opacity="0.10"/>' +
+            '</linearGradient>' +
+          '</defs>' +
+          '<rect width="' + W + '" height="' + H + '" rx="10" fill="#0b1220"/>' +
+          '<circle cx="92" cy="24" r="6" fill="#10b981"/>' +
+          '<text x="106" y="29" fill="#6ee7b7" font-size="13.5" font-weight="800">低費用指數（0.03%）</text>' +
+          '<circle cx="292" cy="24" r="6" fill="#f87171"/>' +
+          '<text x="306" y="29" fill="#fca5a5" font-size="13.5" font-weight="800">高費用主動（' + feePct.toFixed(2) + '%）</text>' +
+          '<line x1="504" y1="24" x2="530" y2="24" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="4 3"/>' +
+          '<text x="540" y="29" fill="#cbd5e1" font-size="13">累積投入本金</text>' +
+          gridHtml +
+          xTicksHtml +
+          '<path d="' + gapPolygon + '" fill="url(#sim-gap-grad)"/>' +
+          '<path d="' + prinPath + '" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>' +
+          '<path d="' + actPath + '" fill="none" stroke="#f87171" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>' +
+          '<path d="' + idxPath + '" fill="none" stroke="#10b981" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>' +
+          gapBadgeHtml +
+          '<circle cx="' + endX.toFixed(1) + '" cy="' + endIdxY.toFixed(1) + '" r="6" fill="#10b981" stroke="#ffffff" stroke-width="2.2"/>' +
+          '<text x="' + (endX - 10).toFixed(1) + '" y="' + idxLblY.toFixed(1) + '" fill="#6ee7b7" font-size="14" font-weight="900" text-anchor="end">' + fmtWan(finalIdx) + '</text>' +
+          '<circle cx="' + endX.toFixed(1) + '" cy="' + endActY.toFixed(1) + '" r="6" fill="#f87171" stroke="#ffffff" stroke-width="2.2"/>' +
+          '<text x="' + (endX - 10).toFixed(1) + '" y="' + actLblY.toFixed(1) + '" fill="#fca5a5" font-size="14" font-weight="900" text-anchor="end">' + fmtWan(finalAct) + '</text>';
+      }
+
+      var inputs = [elInit, elMonthly, elYears, elReturn, elFee];
+      for (var k = 0; k < inputs.length; k++) {
+        inputs[k].addEventListener('input', function () {
+          for (var b = 0; b < presetBtns.length; b++) presetBtns[b].classList.remove('active');
+          renderSimulator();
+        });
+      }
+
+      for (var pb = 0; pb < presetBtns.length; pb++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var key = btn.getAttribute('data-preset');
+            var cfg = PRESETS[key];
+            if (!cfg) return;
+            elInit.value = String(cfg.init);
+            elMonthly.value = String(cfg.monthly);
+            elYears.value = String(cfg.years);
+            elReturn.value = String(cfg.ret);
+            elFee.value = String(cfg.fee);
+            for (var b = 0; b < presetBtns.length; b++) presetBtns[b].classList.remove('active');
+            btn.classList.add('active');
+            renderSimulator();
+          });
+        })(presetBtns[pb]);
+      }
+
+      selectMilestone(3);
+      renderSimulator();
+    })();
+  </script>
+</body>
+</html>

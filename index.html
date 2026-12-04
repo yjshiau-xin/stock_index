@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>投資教學｜指數學派完整入門</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 16px 38px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列 ===== */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.06rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #2563eb);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 900;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 9px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    }
+    .nav-links a.nav-quiz {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .nav-links a.nav-quiz:hover {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fef3c7;
+    }
+
+    /* ===== Hero 區塊 ===== */
+    .hero {
+      background: radial-gradient(circle at 80% 15%, rgba(16, 185, 129, 0.18), transparent 45%),
+                  radial-gradient(circle at 15% 85%, rgba(37, 99, 235, 0.22), transparent 45%),
+                  linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      padding: 48px 20px 56px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.3);
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 3.4vw, 2.75rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #6ee7b7, #60a5fa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      margin: 0 0 22px;
+      max-width: 500px;
+    }
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .pillar-chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .pillar-chip strong {
+      display: block;
+      font-size: 1rem;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+    .pillar-chip span {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 12px 24px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.35);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .hero-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(16, 185, 129, 0.45);
+    }
+    .hero-visual {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    }
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== 主內容區 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      margin: 0 0 4px;
+      font-size: 1.55rem;
+      color: var(--navy);
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* 學習路徑條 */
+    .roadmap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 34px;
+    }
+    .roadmap-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      margin-bottom: 10px;
+    }
+    .roadmap-card svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 主題卡片格線 */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .topic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .topic-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: #94a3b8;
+    }
+    .card-thumb {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card-thumb svg {
+      width: 100%;
+      height: 185px;
+      display: block;
+    }
+    .card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .badge-emerald { background: var(--emerald-bg); color: var(--emerald); }
+    .badge-blue { background: var(--blue-bg); color: var(--blue); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber); }
+    .badge-indigo { background: #eef2ff; color: var(--indigo); }
+    .badge-coral { background: var(--coral-bg); color: var(--coral); }
+    .card-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .topic-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.28rem;
+      line-height: 1.32;
+      color: var(--navy);
+    }
+    .topic-card p {
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .card-tags span {
+      font-size: 0.82rem;
+      color: var(--navy-3);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 8px;
+    }
+    .card-cta {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .topic-card:hover .card-cta {
+      color: var(--emerald);
+    }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 28px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-disclaimer {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+    }
+
+    .topic-card-wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+    }
+    .topic-card-wide .card-thumb {
+      border-bottom: none;
+      border-right: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+    }
+    .topic-card-featured {
+      border: 2px solid #059669;
+      box-shadow: 0 12px 32px rgba(5, 150, 105, 0.14);
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .topic-card-wide { grid-template-columns: 1fr; }
+      .topic-card-wide .card-thumb { border-right: none; border-bottom: 1px solid var(--border); }
+    }
+    @media (max-width: 560px) {
+      .hero-pillars { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">🏠 首頁</a>
+        <a href="html/00_invest-basics.html">00 投資是什麼</a>
+        <a href="html/01_john-bogle.html">01 約翰・伯格</a>
+        <a href="html/02_voo-vs-brkb.html">02 VOO vs BRK.B</a>
+        <a href="html/03_etf-compare.html">03 0050 / VOO / VT</a>
+        <a href="html/04_asset-allocation.html">04 資產配置</a>
+        <a href="html/sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="html/00712-mreit.html">⚠️ 00712 陷阱</a>
+        <a href="html/05_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">📈 圖解指數投資課</div>
+        <h1>看圖搞懂<br><span>指數學派投資法</span></h1>
+        <p class="hero-lead">
+          少文字、多圖表。從國小國中生也懂的第 00 課起跑，一路看懂伯格革命、VOO 對決波克夏、0050/VOO/VT、五大資產配置到避坑實戰。
+        </p>
+        <div class="hero-pillars">
+          <div class="pillar-chip">
+            <strong>極低成本</strong>
+            <span>省費率就是賺複利</span>
+          </div>
+          <div class="pillar-chip">
+            <strong>廣泛分散</strong>
+            <span>一檔買下市場龍頭</span>
+          </div>
+          <div class="pillar-chip">
+            <strong>長期持有</strong>
+            <span>看懂股災與復原</span>
+          </div>
+        </div>
+        <a class="hero-cta" href="html/00_invest-basics.html">從第 00 課（入門起點）開始 →</a>
+      </div>
+
+      <!-- Hero SVG 資訊圖解：指數學派核心引擎 -->
+      <div class="hero-visual" aria-label="指數投資低成本複利示意圖">
+        <svg viewBox="0 0 540 360" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="g-em" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="100%" stop-color="#34d399"/>
+            </linearGradient>
+            <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#10b981" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/>
+            </linearGradient>
+          </defs>
+
+          <rect x="0" y="0" width="540" height="360" rx="14" fill="#0b1220"/>
+          <g stroke="#1e293b" stroke-width="1">
+            <line x1="36" y1="74" x2="504" y2="74"/>
+            <line x1="36" y1="132" x2="504" y2="132"/>
+            <line x1="36" y1="190" x2="504" y2="190"/>
+            <line x1="36" y1="248" x2="504" y2="248"/>
+          </g>
+
+          <text x="24" y="34" fill="#f8fafc" font-size="17" font-weight="800">低成本 × 長期複利：30 年資產差距</text>
+          <text x="24" y="55" fill="#94a3b8" font-size="13">同樣年化 8% 市場報酬，內扣費決定你留下多少錢</text>
+
+          <path d="M44,248 C140,240 228,212 314,164 C384,124 446,88 498,64 L498,248 Z" fill="url(#g-area)"/>
+          <path d="M44,248 C140,240 228,212 314,164 C384,124 446,88 498,64" fill="none" stroke="url(#g-em)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M44,248 C140,243 228,226 314,198 C384,174 446,152 498,132" fill="none" stroke="#f87171" stroke-width="3.2" stroke-dasharray="7 5" stroke-linecap="round"/>
+
+          <line x1="472" y1="80" x2="472" y2="138" stroke="#fbbf24" stroke-width="2.4"/>
+          <polygon points="472,74 466,84 478,84" fill="#fbbf24"/>
+          <polygon points="472,144 466,134 478,134" fill="#fbbf24"/>
+          <rect x="318" y="92" width="144" height="40" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+          <text x="390" y="109" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">費用吃掉約 30–40%</text>
+          <text x="390" y="125" fill="#f8fafc" font-size="11.5" text-anchor="middle">30 年複利大蒸發</text>
+
+          <circle cx="498" cy="64" r="5.5" fill="#10b981"/>
+          <text x="488" y="56" fill="#6ee7b7" font-size="13" font-weight="800" text-anchor="end">指數基金 0.03%</text>
+          <circle cx="498" cy="132" r="5.5" fill="#f87171"/>
+          <text x="498" y="168" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="end">主動基金 1.8%</text>
+
+          <g transform="translate(24, 274)">
+            <rect x="0" y="0" width="154" height="64" rx="10" fill="#132238" stroke="#10b981" stroke-opacity="0.55"/>
+            <text x="77" y="27" fill="#6ee7b7" font-size="13.5" font-weight="800" text-anchor="middle">① 報酬 − 成本</text>
+            <text x="77" y="48" fill="#e2e8f0" font-size="12" text-anchor="middle">越低越贏</text>
+
+            <rect x="169" y="0" width="154" height="64" rx="10" fill="#132238" stroke="#3b82f6" stroke-opacity="0.55"/>
+            <text x="246" y="27" fill="#93c5fd" font-size="13.5" font-weight="800" text-anchor="middle">② 汰弱留強</text>
+            <text x="246" y="48" fill="#e2e8f0" font-size="12" text-anchor="middle">自動跟大盤</text>
+
+            <rect x="338" y="0" width="154" height="64" rx="10" fill="#132238" stroke="#fbbf24" stroke-opacity="0.55"/>
+            <text x="415" y="27" fill="#fde68a" font-size="13.5" font-weight="800" text-anchor="middle">③ 挺過熊市</text>
+            <text x="415" y="48" fill="#e2e8f0" font-size="12" text-anchor="middle">用時間復原</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="roadmap-card" aria-label="建議閱讀順序圖解">
+      <div class="roadmap-title">建議閱讀順序・四步看懂指數學派</div>
+      <svg viewBox="0 0 1100 104" xmlns="http://www.w3.org/2000/svg" role="img">
+        <line x1="120" y1="52" x2="980" y2="52" stroke="#cbd5e1" stroke-width="3" stroke-dasharray="6 6"/>
+        <g transform="translate(12, 12)">
+          <rect x="0" y="0" width="242" height="80" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+          <circle cx="34" cy="40" r="20" fill="#059669"/>
+          <text x="34" y="46" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">01</text>
+          <text x="66" y="34" fill="#0f172a" font-size="16" font-weight="800">懂源起與低成本</text>
+          <text x="66" y="57" fill="#475569" font-size="13">伯格、對手與 SPY</text>
+        </g>
+        <g transform="translate(290, 12)">
+          <rect x="0" y="0" width="242" height="80" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+          <circle cx="34" cy="40" r="20" fill="#2563eb"/>
+          <text x="34" y="46" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">02</text>
+          <text x="66" y="34" fill="#0f172a" font-size="16" font-weight="800">看 20 年實戰圖</text>
+          <text x="66" y="57" fill="#475569" font-size="13">VOO vs BRK.B 復原</text>
+        </g>
+        <g transform="translate(568, 12)">
+          <rect x="0" y="0" width="242" height="80" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+          <circle cx="34" cy="40" r="20" fill="#4f46e5"/>
+          <text x="34" y="46" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">03</text>
+          <text x="66" y="34" fill="#0f172a" font-size="16" font-weight="800">挑標的與算配置</text>
+          <text x="66" y="57" fill="#475569" font-size="13">0050 / VOO / VT</text>
+        </g>
+        <g transform="translate(846, 12)">
+          <rect x="0" y="0" width="242" height="80" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+          <circle cx="34" cy="40" r="20" fill="#d97706"/>
+          <text x="34" y="46" fill="#fff" font-size="15" font-weight="800" text-anchor="middle">04</text>
+          <text x="66" y="34" fill="#0f172a" font-size="16" font-weight="800">小測驗即時驗收</text>
+          <text x="66" y="57" fill="#475569" font-size="13">分區計分與雷達圖</text>
+        </g>
+      </svg>
+    </section>
+
+    <div class="section-head">
+      <div>
+        <h2>課程主題單元</h2>
+        <p>點選卡片進入各課，每頁皆附多張互動視覺圖表</p>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <!-- 00 起點課（置頂最先讀，給國中小生的第一堂理財課） -->
+      <a class="topic-card topic-card-wide topic-card-featured" href="html/00_invest-basics.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="給國中小生的投資本質與複利雪球縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <rect x="18" y="14" width="136" height="24" rx="12" fill="#059669"/>
+            <text x="86" y="30" fill="#ffffff" font-size="12" font-weight="800" text-anchor="middle">🌱 從這裡開始！</text>
+            <text x="422" y="30" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="end">國小・國中生也能秒懂</text>
+            <!-- 三大引擎小卡 -->
+            <g transform="translate(18, 52)">
+              <rect width="128" height="72" rx="10" fill="#132238" stroke="#f59e0b" stroke-opacity="0.7"/>
+              <text x="64" y="28" fill="#fde68a" font-size="14" font-weight="800" text-anchor="middle">🏞️ 土地・💪 勞力</text>
+              <text x="64" y="54" fill="#cbd5e1" font-size="11.5" text-anchor="middle">⚙️ 資本 24hr 工作</text>
+
+              <rect x="138" width="128" height="72" rx="10" fill="#132238" stroke="#3b82f6" stroke-opacity="0.7"/>
+              <text x="202" y="28" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="middle">🏦 定存 vs 投資</text>
+              <text x="202" y="54" fill="#cbd5e1" font-size="11.5" text-anchor="middle">看懂珍奶通膨怪獸</text>
+
+              <rect x="276" width="128" height="72" rx="10" fill="#0d2b22" stroke="#10b981" stroke-opacity="0.85"/>
+              <text x="340" y="28" fill="#6ee7b7" font-size="14" font-weight="800" text-anchor="middle">⛄ 複利雪球機</text>
+              <text x="340" y="54" fill="#e2e8f0" font-size="11.5" text-anchor="middle">早 10 年少存 3 倍贏</text>
+            </g>
+            <text x="20" y="156" fill="#94a3b8" font-size="12">含 6 張圖解：珍奶店當小老闆・三大要素・通膨怪獸・零用錢雪球模擬器</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-emerald">起點入門・必看第一課</span>
+            <span class="card-num">LESSON 00</span>
+          </div>
+          <h3>投資是什麼？給國中小生的第一堂理財課</h3>
+          <p>用珍珠奶茶店看懂投資本質、資本主義「土地・勞力・資本」三大引擎、定存與投資的差異，親手玩「複利雪球機」體驗越早開始越強大！</p>
+          <div class="card-tags">
+            <span>珍奶店小老闆</span>
+            <span>土地・勞力・資本</span>
+            <span>定存 vs 通膨</span>
+            <span>零用錢複利雪球</span>
+          </div>
+          <span class="card-cta">從這堂課開始 →</span>
+        </div>
+      </a>
+
+      <!-- 01 -->
+      <a class="topic-card" href="html/01_john-bogle.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="約翰伯格歷史里程碑縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <line x1="34" y1="96" x2="406" y2="96" stroke="#334155" stroke-width="3.2"/>
+            <circle cx="62" cy="96" r="11" fill="#3b82f6"/>
+            <text x="62" y="68" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="middle">1951</text>
+            <text x="62" y="130" fill="#e2e8f0" font-size="12.5" text-anchor="middle">普林斯頓論文</text>
+
+            <circle cx="164" cy="96" r="13" fill="#10b981"/>
+            <text x="164" y="66" fill="#6ee7b7" font-size="14.5" font-weight="800" text-anchor="middle">1975–76</text>
+            <text x="164" y="130" fill="#f8fafc" font-size="12.5" font-weight="700" text-anchor="middle">首檔指數基金</text>
+
+            <circle cx="272" cy="96" r="11" fill="#f59e0b"/>
+            <text x="272" y="68" fill="#fde68a" font-size="14" font-weight="800" text-anchor="middle">1993</text>
+            <text x="272" y="130" fill="#e2e8f0" font-size="12.5" text-anchor="middle">擦身 SPY</text>
+
+            <circle cx="378" cy="96" r="11" fill="#34d399"/>
+            <text x="378" y="68" fill="#6ee7b7" font-size="14" font-weight="800" text-anchor="middle">2010+</text>
+            <text x="378" y="130" fill="#e2e8f0" font-size="12.5" text-anchor="middle">VOO 大逆轉</text>
+
+            <text x="20" y="30" fill="#f8fafc" font-size="15.5" font-weight="800">從「伯格的愚行」到改變華爾街</text>
+            <text x="20" y="166" fill="#94a3b8" font-size="12">7 張圖解：共同持有・費用試算・SPIVA 落敗・SPY 分岔路</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-emerald">歷史與核心理念</span>
+            <span class="card-num">LESSON 01</span>
+          </div>
+          <h3>約翰・伯格與指數基金革命</h3>
+          <p>看懂指數基金誕生、低成本公式、高費率對手為何敗退，以及 1993 年 SPY 擦身秘辛。</p>
+          <div class="card-tags">
+            <span>互動時間軸</span>
+            <span>費用複利試算</span>
+            <span>SPY 錯失秘辛</span>
+          </div>
+          <span class="card-cta">進入課程 →</span>
+        </div>
+      </a>
+
+      <!-- 02 -->
+      <a class="topic-card" href="html/02_voo-vs-brkb.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VOO 與 BRK.B 走勢與回撤縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <g stroke="#1e293b" stroke-width="1">
+              <line x1="22" y1="60" x2="418" y2="60"/>
+              <line x1="22" y1="100" x2="418" y2="100"/>
+              <line x1="22" y1="140" x2="418" y2="140"/>
+            </g>
+            <rect x="82" y="42" width="44" height="108" fill="#ef4444" fill-opacity="0.16"/>
+            <rect x="256" y="42" width="28" height="108" fill="#ef4444" fill-opacity="0.16"/>
+            <rect x="310" y="42" width="40" height="108" fill="#ef4444" fill-opacity="0.16"/>
+            <path d="M26,136 L76,120 L106,146 L178,110 L250,80 L268,104 L302,64 L330,82 L414,42" fill="none" stroke="#10b981" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M26,136 L76,116 L106,138 L178,106 L250,86 L268,108 L302,76 L330,72 L414,48" fill="none" stroke="#60a5fa" stroke-width="3" stroke-dasharray="6 4" stroke-linejoin="round"/>
+            <text x="20" y="28" fill="#f8fafc" font-size="15.5" font-weight="800">20 年含息總報酬 × 股災復原</text>
+            <text x="104" y="168" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="middle">2008 海嘯</text>
+            <text x="248" y="168" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="middle">2020 疫情</text>
+            <text x="348" y="168" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="middle">2022 升息</text>
+            <text x="418" y="28" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="end">● VOO  -- BRK.B</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-blue">實戰數據對決</span>
+            <span class="card-num">LESSON 02</span>
+          </div>
+          <h3>VOO vs BRK.B：20 年深度比較</h3>
+          <p>大盤含息總報酬對決波克夏！圖解 2008、2020、2022 股災最大跌幅與重返前高月數。</p>
+          <div class="card-tags">
+            <span>20 年成長曲線</span>
+            <span>回撤水下圖</span>
+            <span>復原甘特圖</span>
+          </div>
+          <span class="card-cta">進入課程 →</span>
+        </div>
+      </a>
+
+      <!-- 03 -->
+      <a class="topic-card" href="html/03_etf-compare.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="0050 VOO VT 市場分散與費率縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <text x="20" y="30" fill="#f8fafc" font-size="15.5" font-weight="800">三大國民 ETF：廣度 × 集中度</text>
+            <g transform="translate(20, 50)">
+              <rect width="124" height="114" rx="10" fill="#132238" stroke="#f59e0b" stroke-opacity="0.65"/>
+              <text x="62" y="30" fill="#fde68a" font-size="18" font-weight="800" text-anchor="middle">0050</text>
+              <text x="62" y="54" fill="#e2e8f0" font-size="12.5" text-anchor="middle">台灣 50 強</text>
+              <rect x="14" y="68" width="96" height="12" rx="6" fill="#1e293b"/>
+              <rect x="14" y="68" width="58" height="12" rx="6" fill="#f59e0b"/>
+              <text x="62" y="100" fill="#cbd5e1" font-size="11.5" text-anchor="middle">台積電近 60%</text>
+            </g>
+            <g transform="translate(158, 50)">
+              <rect width="124" height="114" rx="10" fill="#132238" stroke="#3b82f6" stroke-opacity="0.65"/>
+              <text x="62" y="30" fill="#93c5fd" font-size="18" font-weight="800" text-anchor="middle">VOO</text>
+              <text x="62" y="54" fill="#e2e8f0" font-size="12.5" text-anchor="middle">美國 500 強</text>
+              <rect x="14" y="68" width="96" height="12" rx="6" fill="#1e293b"/>
+              <rect x="14" y="68" width="32" height="12" rx="6" fill="#3b82f6"/>
+              <text x="62" y="100" fill="#cbd5e1" font-size="11.5" text-anchor="middle">費率僅 0.03%</text>
+            </g>
+            <g transform="translate(296, 50)">
+              <rect width="124" height="114" rx="10" fill="#132238" stroke="#10b981" stroke-opacity="0.65"/>
+              <text x="62" y="30" fill="#6ee7b7" font-size="18" font-weight="800" text-anchor="middle">VT</text>
+              <text x="62" y="54" fill="#e2e8f0" font-size="12.5" text-anchor="middle">全球近萬檔</text>
+              <rect x="14" y="68" width="96" height="12" rx="6" fill="#1e293b"/>
+              <rect x="14" y="68" width="18" height="12" rx="6" fill="#10b981"/>
+              <text x="62" y="100" fill="#cbd5e1" font-size="11.5" text-anchor="middle">買下全世界</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-indigo">標的比較與配置</span>
+            <span class="card-num">LESSON 03</span>
+          </div>
+          <h3>0050 / VOO / VT 比較與建議</h3>
+          <p>一圖秒懂費率、集中度與美台稅差，拖曳滑桿即刻試算你的全球資產曝險。</p>
+          <div class="card-tags">
+            <span>區域權重圖</span>
+            <span>稅費拖累對比</span>
+            <span>配置試算器</span>
+          </div>
+          <span class="card-cta">進入課程 →</span>
+        </div>
+      </a>
+
+      <!-- 04 資產配置（緊鄰 03 VOO，凸顯核心重要） -->
+      <a class="topic-card topic-card-featured" href="html/04_asset-allocation.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五大資產配置與百年報酬縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <rect x="20" y="14" width="132" height="24" rx="12" fill="#059669"/>
+            <text x="86" y="30" fill="#ffffff" font-size="12" font-weight="800" text-anchor="middle">★ 核心必修觀念</text>
+            <text x="420" y="30" fill="#fde68a" font-size="13" font-weight="800" text-anchor="end">百年股票第一，為何還需配置？</text>
+            <!-- 五大資產條狀視覺 -->
+            <g transform="translate(24, 52)">
+              <text x="0" y="14" fill="#6ee7b7" font-size="12.5" font-weight="800">股票</text>
+              <rect x="64" y="3" width="270" height="13" rx="6" fill="#10b981"/>
+              <text x="344" y="14" fill="#e2e8f0" font-size="12" font-weight="700">百年最高</text>
+
+              <text x="0" y="39" fill="#93c5fd" font-size="12.5" font-weight="800">房地產</text>
+              <rect x="64" y="28" width="215" height="13" rx="6" fill="#3b82f6"/>
+              <text x="289" y="39" fill="#cbd5e1" font-size="12">抗通膨收租</text>
+
+              <text x="0" y="64" fill="#c4b5fd" font-size="12.5" font-weight="800">債券</text>
+              <rect x="64" y="53" width="142" height="13" rx="6" fill="#8b5cf6"/>
+              <text x="216" y="64" fill="#cbd5e1" font-size="12">股災緩衝墊</text>
+
+              <text x="0" y="89" fill="#fde68a" font-size="12.5" font-weight="800">原物料</text>
+              <rect x="64" y="78" width="112" height="13" rx="6" fill="#f59e0b"/>
+              <text x="186" y="89" fill="#cbd5e1" font-size="12">抗滯脹避險</text>
+
+              <text x="0" y="114" fill="#cbd5e1" font-size="12.5" font-weight="800">現金</text>
+              <rect x="64" y="103" width="76" height="13" rx="6" fill="#64748b"/>
+              <text x="150" y="114" fill="#94a3b8" font-size="12">流動性防線</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-emerald">核心必讀・五大資產</span>
+            <span class="card-num">LESSON 04</span>
+          </div>
+          <h3>資產配置：股票・債券・房產・原物料・現金</h3>
+          <p>100 年來股票報酬最高，為何不能只買股票？一圖看懂五大資產報酬風險、總經四象限與配置模擬。</p>
+          <div class="card-tags">
+            <span>百年報酬風險</span>
+            <span>總經四象限</span>
+            <span>五大資產試算器</span>
+          </div>
+          <span class="card-cta">進入核心課程 →</span>
+        </div>
+      </a>
+
+      <!-- 延伸 1：SSO vs VOO -->
+      <a class="topic-card" href="html/sso-vs-voo.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SSO 兩倍槓桿與 VOO 波動耗損縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <text x="20" y="30" fill="#f8fafc" font-size="15.5" font-weight="800">2 倍槓桿 SSO vs VOO：暴漲與深跌</text>
+            <g stroke="#1e293b" stroke-width="1">
+              <line x1="24" y1="68" x2="416" y2="68"/>
+              <line x1="24" y1="108" x2="416" y2="108"/>
+              <line x1="24" y1="148" x2="416" y2="148"/>
+            </g>
+            <!-- SSO 波動劇烈曲線 -->
+            <path d="M28,118 L76,102 L114,154 L178,124 L250,94 L276,128 L330,66 L362,88 L412,42" fill="none" stroke="#f59e0b" stroke-width="3.2" stroke-linejoin="round"/>
+            <!-- VOO 穩健曲線 -->
+            <path d="M28,118 L76,110 L114,134 L178,116 L250,98 L276,112 L330,84 L362,92 L412,72" fill="none" stroke="#34d399" stroke-width="2.8" stroke-dasharray="6 4" stroke-linejoin="round"/>
+            <rect x="76" y="138" width="96" height="24" rx="6" fill="#450a0a" stroke="#f87171"/>
+            <text x="124" y="154" fill="#fecaca" font-size="11.5" font-weight="800" text-anchor="middle">最大回撤 -81%</text>
+            <text x="412" y="36" fill="#fde68a" font-size="12" font-weight="800" text-anchor="end">SSO $18.8萬</text>
+            <text x="412" y="92" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="end">VOO $8.8萬</text>
+            <text x="20" y="175" fill="#94a3b8" font-size="11.5">含：20年實證・10年/3年滾動視窗・失落十年・波動耗損模擬</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-amber">進階槓桿實證</span>
+            <span class="card-num">EXTENSION 01</span>
+          </div>
+          <h3>⚡ SSO vs VOO：2 倍槓桿深度分析</h3>
+          <p>多頭大勝卻可能腰斬再腰斬！用 244 個月實證與波動耗損模擬，看懂進場時機與失落十年風險。</p>
+          <div class="card-tags">
+            <span>滾動報酬視窗</span>
+            <span>失落的十年</span>
+            <span>波動耗損模擬器</span>
+          </div>
+          <span class="card-cta">進入課程 →</span>
+        </div>
+      </a>
+
+      <!-- 延伸 2：00712 陷阱 -->
+      <a class="topic-card" href="html/00712-mreit.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="00712 長期下墜與高風險警示縮圖">
+            <rect width="440" height="185" rx="10" fill="#180c12"/>
+            <rect x="20" y="14" width="168" height="26" rx="13" fill="#dc2626"/>
+            <text x="104" y="32" fill="#ffffff" font-size="12.5" font-weight="800" text-anchor="middle">⚠️ 不適合一般投資人</text>
+            <text x="420" y="32" fill="#fca5a5" font-size="13" font-weight="700" text-anchor="end">非實體房東・6–9倍槓桿</text>
+            <!-- 20元跌至個位數下墜線 -->
+            <path d="M36,64 L112,72 L166,118 L234,104 L318,136 L404,148" fill="none" stroke="#f87171" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="36" cy="64" r="5.5" fill="#fde68a"/>
+            <text x="48" y="64" fill="#fde68a" font-size="13" font-weight="800">掛牌 ~20 元</text>
+            <circle cx="404" cy="148" r="5.5" fill="#ef4444"/>
+            <text x="394" y="138" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="end">跌落個位數</text>
+            <!-- 底部警示標籤 -->
+            <g transform="translate(20, 154)">
+              <text x="0" y="18" fill="#cbd5e1" font-size="11.5">拆解：借短買長影子銀行・升息降息雙夾殺・30% 稅與本金耗損</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-coral">高風險避坑警示</span>
+            <span class="card-num">WARNING</span>
+          </div>
+          <h3>⚠️ 00712 陷阱：為何不適合一般人</h3>
+          <p>掛牌 20 元跌到個位數！一圖拆解 mREITs 影子銀行 6–9 倍槓桿、負凸性夾殺與高配息幻覺。</p>
+          <div class="card-tags">
+            <span>不是買房收租</span>
+            <span>負凸性模擬器</span>
+            <span>稅費漏斗圖</span>
+          </div>
+          <span class="card-cta">看懂風險 →</span>
+        </div>
+      </a>
+
+      <!-- 05 小測驗（滿版寬卡，固定放最後） -->
+      <a class="topic-card topic-card-wide" href="html/05_quiz.html">
+        <div class="card-thumb">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="指數學派綜合小測驗縮圖">
+            <rect width="440" height="185" rx="10" fill="#0b1220"/>
+            <text x="20" y="30" fill="#f8fafc" font-size="15.5" font-weight="800">六大主題分區測驗 × 六軸雷達</text>
+            <g transform="translate(86, 110)">
+              <circle r="44" fill="none" stroke="#1e293b" stroke-width="10"/>
+              <circle r="44" fill="none" stroke="#10b981" stroke-width="10" stroke-dasharray="230 277" transform="rotate(-90)"/>
+              <text x="0" y="-2" fill="#f8fafc" font-size="17" font-weight="800" text-anchor="middle">全測驗</text>
+              <text x="0" y="18" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">六軸分析</text>
+            </g>
+            <g transform="translate(158, 50)">
+              <text x="0" y="13" fill="#e2e8f0" font-size="12" font-weight="700">① 伯格革命 ＆ ② VOO vs BRK.B</text>
+              <rect x="0" y="20" width="256" height="8" rx="4" fill="#1e293b"/>
+              <rect x="0" y="20" width="212" height="8" rx="4" fill="#10b981"/>
+
+              <text x="0" y="48" fill="#e2e8f0" font-size="12" font-weight="700">③ 0050/VOO/VT ＆ ④ 五大資產配置</text>
+              <rect x="0" y="55" width="256" height="8" rx="4" fill="#1e293b"/>
+              <rect x="0" y="55" width="206" height="8" rx="4" fill="#3b82f6"/>
+
+              <text x="0" y="83" fill="#e2e8f0" font-size="12" font-weight="700">⑤ SSO 槓桿耗損 ＆ ⑥ 00712 避坑</text>
+              <rect x="0" y="90" width="256" height="8" rx="4" fill="#1e293b"/>
+              <rect x="0" y="90" width="224" height="8" rx="4" fill="#f59e0b"/>
+
+              <text x="0" y="118" fill="#94a3b8" font-size="11.5">含即時一句話詳解＋專屬弱點複習導引</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge badge-amber">學習成效檢核</span>
+            <span class="card-num">QUIZ・六大主題</span>
+          </div>
+          <h3>⭐ 指數學派綜合小測驗</h3>
+          <p>完整涵蓋伯格革命、VOO 對決波克夏、0050/VOO/VT、五大資產配置、SSO 槓桿與 00712 避坑，答完自動繪製六軸能力雷達圖。</p>
+          <div class="card-tags">
+            <span>六大主題分區</span>
+            <span>即時詳解</span>
+            <span>六軸雷達圖</span>
+          </div>
+          <span class="card-cta">開始測驗 →</span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本網站所有文章、圖表、歷史回測與試算工具皆僅供「投資理財教學與觀念研究」用途，不構成任何個別證券、ETF 或投資組合之買賣建議。過去績效不代表未來表現，投資前請務必審慎評估自身風險承受度。
+      </div>
+      <div>投資教學・指數學派系列｜全單檔靜態網頁，免安裝即可於瀏覽器閱讀與互動</div>
+    </div>
+  </footer>
+</body>
+</html>

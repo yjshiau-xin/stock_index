@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>資產配置｜百年歷史股票稱王，為何仍要五大資產？</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --purple: #7c3aed;
+      --slate: #64748b;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 16px 38px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 18px; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列 ===== */
+    .site-nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 20px; min-height: 66px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex; align-items: center; gap: 10px; color: #f8fafc; text-decoration: none;
+      font-weight: 800; font-size: 1.06rem; letter-spacing: 0.02em; white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+      border-radius: 9px; background: linear-gradient(135deg, #10b981, #2563eb); color: #fff;
+      font-size: 0.95rem; font-weight: 900; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+    .nav-links { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 8px 0; }
+    .nav-links a {
+      color: #cbd5e1; text-decoration: none; font-size: 0.9rem; font-weight: 600; padding: 7px 13px;
+      border-radius: 9px; transition: background 0.18s ease, color 0.18s ease; white-space: nowrap;
+    }
+    .nav-links a:hover { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #10b981, #059669); color: #ffffff;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    }
+    .nav-links a.nav-quiz { border: 1px solid rgba(251, 191, 36, 0.45); color: #fde68a; }
+    .nav-links a.nav-quiz:hover { background: rgba(251, 191, 36, 0.15); color: #fef3c7; }
+
+    /* ===== Hero ===== */
+    .hero {
+      background: radial-gradient(circle at 80% 15%, rgba(16, 185, 129, 0.18), transparent 45%),
+                  radial-gradient(circle at 15% 85%, rgba(37, 99, 235, 0.22), transparent 45%),
+                  linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc; padding: 48px 20px 56px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto; display: grid;
+      grid-template-columns: 0.95fr 1.15fr; gap: 36px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 700;
+      color: #6ee7b7; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(110, 231, 183, 0.3);
+      padding: 5px 13px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .hero h1 { margin: 0 0 14px; font-size: clamp(2rem, 3.4vw, 2.7rem); line-height: 1.24; letter-spacing: -0.02em; }
+    .hero h1 span {
+      background: linear-gradient(90deg, #fcd34d, #6ee7b7);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-lead { font-size: 1.08rem; color: #cbd5e1; margin: 0 0 20px; max-width: 520px; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .stat-chip {
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px; padding: 12px;
+    }
+    .stat-chip strong { display: block; font-size: 1.45rem; line-height: 1.2; color: #ffffff; }
+    .stat-chip span { font-size: 0.88rem; color: #cbd5e1; }
+    .stat-chip.good strong { color: #6ee7b7; }
+    .stat-chip.bad strong { color: #fca5a5; }
+    .stat-chip.warn strong { color: #fde68a; }
+    .hero-visual {
+      background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 20px; padding: 16px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    }
+    .hero-visual svg { width: 100%; height: auto; display: block; }
+
+    /* ===== 主內容 ===== */
+    .container { max-width: 1200px; margin: 0 auto; padding: 36px 20px 60px; }
+    .section { margin-bottom: 44px; }
+    .section-head { margin-bottom: 18px; }
+    .section-head .tag {
+      display: inline-block; font-size: 0.82rem; font-weight: 800; padding: 3px 12px; border-radius: 999px;
+      background: var(--blue-bg); color: var(--blue); margin-bottom: 6px;
+    }
+    .section-head h2 { margin: 0 0 4px; font-size: 1.65rem; line-height: 1.3; color: var(--navy); }
+    .section-head p { margin: 0; color: var(--ink-soft); font-size: 1.02rem; }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 22px;
+    }
+    .card + .card { margin-top: 20px; }
+    .svg-scroll { overflow-x: auto; }
+    .svg-scroll svg { width: 100%; height: auto; display: block; min-width: 640px; }
+
+    /* 終極問題橫幅 */
+    .answer-banner {
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; margin-bottom: 40px;
+    }
+    .q-card {
+      background: linear-gradient(135deg, #0f172a, #1e293b); color: #f8fafc; border-radius: var(--radius);
+      padding: 26px; box-shadow: var(--shadow);
+    }
+    .q-card .q-label { color: #fcd34d; font-weight: 800; font-size: 0.9rem; letter-spacing: 0.06em; }
+    .q-card h2 { margin: 6px 0 0; font-size: 1.55rem; line-height: 1.4; }
+    .a-card {
+      background: var(--emerald-bg); border: 1.5px solid #6ee7b7; border-radius: var(--radius);
+      padding: 24px 26px; box-shadow: var(--shadow);
+    }
+    .a-card .a-label { color: var(--emerald); font-weight: 800; font-size: 0.9rem; letter-spacing: 0.06em; }
+    .a-card p { margin: 6px 0 10px; font-size: 1.2rem; font-weight: 800; color: var(--navy); line-height: 1.5; }
+    .a-card ul { margin: 0; padding-left: 1.2em; font-size: 1.02rem; color: var(--ink-soft); }
+
+    /* 按鈕 */
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    .btn-row .btn-label { font-weight: 800; color: var(--navy-3); margin-right: 4px; }
+    .pill-btn {
+      font: inherit; font-size: 0.95rem; font-weight: 700; padding: 8px 18px; border-radius: 999px;
+      border: 1.5px solid var(--border); background: #fff; color: var(--navy-3); cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .pill-btn:hover { border-color: #94a3b8; transform: translateY(-1px); }
+    .pill-btn.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .pill-btn.tpl.on { background: linear-gradient(135deg, #10b981, #059669); border-color: #059669; }
+
+    /* 圖表 1 版面 */
+    .scatter-grid { display: grid; grid-template-columns: 1.9fr 1fr; gap: 20px; align-items: start; }
+    .bub { cursor: pointer; transition: transform 0.6s cubic-bezier(.3,.8,.3,1); }
+    .bub:focus { outline: none; }
+    .bub .ring { transition: stroke-width 0.2s ease, r 0.2s ease; }
+    .detail-card { border-top: 6px solid var(--blue); }
+    .detail-card h3 { margin: 0 0 4px; font-size: 1.5rem; }
+    .detail-card .role { font-weight: 800; color: var(--emerald); margin-bottom: 10px; font-size: 1.02rem; }
+    .kv { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .kv div {
+      background: var(--surface-soft); border: 1px solid var(--border); border-radius: 12px; padding: 8px 12px;
+    }
+    .kv b { display: block; font-size: 1.5rem; line-height: 1.25; }
+    .kv small { color: var(--muted); font-size: 0.82rem; font-weight: 700; }
+    .detail-line { margin: 6px 0; font-size: 1rem; color: var(--ink-soft); }
+    .detail-line strong { color: var(--navy); }
+    .etf-tag {
+      display: inline-block; background: var(--blue-bg); color: var(--blue); font-weight: 800;
+      padding: 2px 12px; border-radius: 8px; margin: 2px 6px 2px 0; font-size: 0.95rem;
+    }
+    .note-box {
+      background: var(--amber-bg); border: 1px solid #fcd34d; border-radius: 12px; padding: 10px 14px;
+      font-size: 0.95rem; color: #92400e; margin-top: 12px;
+    }
+    .note-box a { color: var(--coral); font-weight: 700; }
+
+    table.spec { width: 100%; border-collapse: collapse; font-size: 1rem; }
+    table.spec th, table.spec td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 16px; }
+    table.spec th { background: var(--surface-soft); color: var(--navy-3); font-weight: 800; white-space: nowrap; }
+    table.spec td.num { font-weight: 800; white-space: nowrap; }
+    table.spec .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: middle; }
+    .table-scroll { overflow-x: auto; }
+
+    /* 四大理由卡 */
+    .reason-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 20px; }
+    .reason {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 18px; border-top: 5px solid var(--blue);
+    }
+    .reason .no { font-size: 0.85rem; font-weight: 800; color: var(--muted); }
+    .reason h3 { margin: 2px 0 6px; font-size: 1.25rem; line-height: 1.3; }
+    .reason .big { font-size: 1.4rem; font-weight: 900; line-height: 1.2; margin: 4px 0; }
+    .reason p { margin: 0; font-size: 1rem; color: var(--ink-soft); line-height: 1.55; }
+    .reason.r1 { border-top-color: var(--coral); } .reason.r1 .big { color: var(--coral); }
+    .reason.r2 { border-top-color: var(--amber); } .reason.r2 .big { color: var(--amber); }
+    .reason.r3 { border-top-color: var(--purple); } .reason.r3 .big { color: var(--purple); }
+    .reason.r4 { border-top-color: var(--emerald); } .reason.r4 .big { color: var(--emerald); }
+
+    .callout {
+      margin-top: 16px; border-radius: 14px; padding: 14px 18px; font-size: 1.05rem; font-weight: 700;
+      background: var(--blue-bg); border: 1px solid #bfdbfe; color: #1e3a8a;
+    }
+    .callout.warn { background: var(--amber-bg); border-color: #fcd34d; color: #92400e; }
+    .callout.good { background: var(--emerald-bg); border-color: #6ee7b7; color: #065f46; }
+
+    /* 試算器 */
+    .calc-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
+    .slider-row { display: grid; grid-template-columns: 112px 1fr 64px; gap: 10px; align-items: center; margin-bottom: 14px; }
+    .slider-row label { font-weight: 800; font-size: 1.02rem; display: flex; align-items: center; gap: 8px; }
+    .slider-row .dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+    .slider-row output { font-size: 1.35rem; font-weight: 900; text-align: right; }
+    .slider-row input[type=range] {
+      -webkit-appearance: none; appearance: none; width: 100%; height: 10px; border-radius: 6px;
+      background: #e2e8f0; cursor: pointer; outline: none; margin: 0;
+    }
+    .slider-row input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none; width: 26px; height: 26px; border-radius: 50%;
+      background: #fff; border: 5px solid var(--c, #2563eb); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.3);
+    }
+    .slider-row input[type=range]::-moz-range-thumb {
+      width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 5px solid var(--c, #2563eb);
+    }
+    .sum-line { font-weight: 800; color: var(--emerald); font-size: 1rem; margin-top: 4px; }
+    .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+    .metric {
+      background: var(--surface-soft); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px;
+    }
+    .metric small { color: var(--muted); font-weight: 800; font-size: 0.85rem; }
+    .metric b { display: block; font-size: 1.5rem; line-height: 1.25; color: var(--navy); }
+    .metric span { font-size: 0.92rem; color: var(--ink-soft); }
+    .infl-bar { display: flex; gap: 4px; margin: 6px 0 2px; }
+    .infl-bar i { flex: 1; height: 12px; border-radius: 6px; background: #e2e8f0; }
+    .infl-bar i.on { background: linear-gradient(90deg, #f59e0b, #d97706); }
+    .diagnosis {
+      margin-top: 14px; border-radius: 14px; padding: 14px 18px; background: var(--emerald-bg);
+      border: 1.5px solid #6ee7b7; font-size: 1.02rem;
+    }
+    .diagnosis strong { display: block; font-size: 1.25rem; color: var(--navy); margin-bottom: 2px; }
+    .diagnosis.caution { background: var(--amber-bg); border-color: #fcd34d; }
+    .diagnosis.danger { background: var(--coral-bg); border-color: #fca5a5; }
+
+    /* 人生階段 */
+    .stage-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .stage {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 20px; display: flex; flex-direction: column;
+    }
+    .stage .age { font-size: 0.9rem; font-weight: 800; color: var(--muted); }
+    .stage h3 { margin: 0 0 6px; font-size: 1.35rem; }
+    .stage .mix-svg { margin: 6px 0 10px; }
+    .stage .mix-svg svg { width: 100%; height: auto; display: block; }
+    .stage ul { margin: 0 0 14px; padding-left: 1.2em; font-size: 1rem; color: var(--ink-soft); flex: 1; }
+    .stage li { margin-bottom: 3px; }
+    .stage .use-btn { align-self: flex-start; }
+
+    .src-list { margin: 0; padding-left: 1.3em; font-size: 0.95rem; color: var(--ink-soft); }
+    .src-list li { margin-bottom: 6px; }
+    .src-list a { color: var(--blue); }
+    .caveats { margin: 12px 0 0; padding-left: 1.3em; font-size: 0.95rem; color: var(--muted); }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy); color: #cbd5e1; padding: 28px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18); font-size: 0.9rem;
+    }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .footer-disclaimer {
+      color: #fde68a; background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px; padding: 12px 16px; font-size: 0.88rem;
+    }
+
+    @media (max-width: 1000px) {
+      .hero-inner, .answer-banner, .scatter-grid, .calc-grid { grid-template-columns: 1fr; }
+      .reason-grid { grid-template-columns: repeat(2, 1fr); }
+      .stage-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .hero-stats, .reason-grid, .metrics, .kv { grid-template-columns: 1fr; }
+      .slider-row { grid-template-columns: 96px 1fr 56px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">🏠 首頁</a>
+        <a href="00_invest-basics.html">00 投資是什麼</a>
+        <a href="01_john-bogle.html">01 約翰・伯格</a>
+        <a href="02_voo-vs-brkb.html">02 VOO vs BRK.B</a>
+        <a href="03_etf-compare.html">03 0050 / VOO / VT</a>
+        <a href="04_asset-allocation.html" class="active">04 資產配置</a>
+        <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="00712-mreit.html">⚠️ 00712 陷阱</a>
+        <a href="05_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">🧭 核心課 04・資產配置</div>
+        <h1><span>百年歷史股票稱王，</span><br>為何仍要資產配置？</h1>
+        <p class="hero-lead">股票、債券、房地產、原物料、現金——五大資產各有「上場時機」。看懂它們，才抱得住 VOO。</p>
+        <div class="hero-stats">
+          <div class="stat-chip good"><strong>約 630 倍</strong><span>股票 98 年實質成長</span></div>
+          <div class="stat-chip bad"><strong>約 −86%</strong><span>1929–32 最大回撤</span></div>
+          <div class="stat-chip warn"><strong>約 −0.9%</strong><span>2000–09 十年年化</span></div>
+        </div>
+      </div>
+
+      <!-- Hero SVG：百年實質成長力 -->
+      <div class="hero-visual" aria-label="五大資產百年實質成長力對比圖">
+        <svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1 美元在五大資產的實質成長倍數">
+          <rect x="0" y="0" width="560" height="400" rx="14" fill="#0b1220"/>
+          <text x="24" y="36" fill="#f8fafc" font-size="18" font-weight="800">$1 的「實質購買力」成長倍數</text>
+          <text x="24" y="58" fill="#94a3b8" font-size="13">美國資料・扣除通膨・依實質年化推算</text>
+
+          <g font-size="15" font-weight="800">
+            <text x="24" y="104" fill="#93c5fd">股票</text>
+            <text x="24" y="122" fill="#64748b" font-size="12.5" font-weight="600">1928–2025</text>
+            <rect x="112" y="86" width="314" height="34" rx="8" fill="#2563eb"/>
+            <text x="416" y="110" fill="#ffffff" font-size="17" text-anchor="end">約 630 倍</text>
+
+            <text x="24" y="164" fill="#fcd34d">房地產</text>
+            <text x="24" y="182" fill="#64748b" font-size="12.5" font-weight="600">REITs 1972–</text>
+            <rect x="112" y="146" width="18" height="34" rx="5" fill="#d97706"/>
+            <text x="140" y="170" fill="#fde68a" font-size="16">約 35 倍（僅 53 年）</text>
+
+            <text x="24" y="224" fill="#c4b5fd">原物料</text>
+            <text x="24" y="242" fill="#64748b" font-size="12.5" font-weight="600">黃金 1928–</text>
+            <rect x="112" y="206" width="6" height="34" rx="3" fill="#8b5cf6"/>
+            <text x="128" y="230" fill="#ddd6fe" font-size="16">約 11 倍</text>
+
+            <text x="24" y="284" fill="#6ee7b7">債券</text>
+            <text x="24" y="302" fill="#64748b" font-size="12.5" font-weight="600">10 年公債</text>
+            <rect x="112" y="266" width="4" height="34" rx="2" fill="#10b981"/>
+            <text x="126" y="290" fill="#a7f3d0" font-size="16">約 5 倍</text>
+
+            <text x="24" y="344" fill="#cbd5e1">現金</text>
+            <text x="24" y="362" fill="#64748b" font-size="12.5" font-weight="600">T-Bills</text>
+            <rect x="112" y="326" width="3" height="34" rx="1.5" fill="#94a3b8"/>
+            <text x="126" y="350" fill="#e2e8f0" font-size="16">約 1.3 倍</text>
+          </g>
+
+          <rect x="300" y="206" width="240" height="108" rx="10" fill="#2a1216" stroke="#f87171" stroke-width="1.4"/>
+          <text x="420" y="232" fill="#fca5a5" font-size="14" font-weight="800" text-anchor="middle">⚠️ 稱王的代價</text>
+          <text x="420" y="254" fill="#fecaca" font-size="13" text-anchor="middle">1929–32 股價腰斬再腰斬</text>
+          <text x="420" y="286" fill="#cbd5e1" font-size="13" text-anchor="middle">報酬 = 風險的補償</text>
+          <text x="420" y="306" fill="#fde68a" font-size="13" font-weight="800" text-anchor="middle">抱不住，就賺不到</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== 終極問題 ===== -->
+    <section class="answer-banner" aria-label="核心問題與一句話答案">
+      <div class="q-card">
+        <div class="q-label">❓ 終極問題</div>
+        <h2>100 年股票報酬最高，<br>為什麼不 100% 全押？</h2>
+      </div>
+      <div class="a-card">
+        <div class="a-label">✅ 一句話答案</div>
+        <p>配置不是為了賺更多，是為了「撐得過、抱得住、不被迫賣在谷底」。</p>
+        <ul>
+          <li>股票是引擎，其他 4 種是煞車與備胎</li>
+          <li>不同年代，贏家會輪流換人</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 圖表 1 ===== -->
+    <section class="section" id="chart1">
+      <div class="section-head">
+        <span class="tag">圖表 1</span>
+        <h2>五大資產：報酬 vs 風險</h2>
+        <p>點任一氣泡看詳細；切換名目／實質看通膨吃掉多少。</p>
+      </div>
+
+      <div class="btn-row" role="group" aria-label="報酬口徑切換">
+        <span class="btn-label">報酬口徑：</span>
+        <button class="pill-btn on" id="btnNominal" type="button">名目年化報酬</button>
+        <button class="pill-btn" id="btnReal" type="button">扣通膨實質報酬</button>
+      </div>
+
+      <div class="scatter-grid">
+        <div class="card">
+          <div class="svg-scroll">
+            <svg id="scatterSvg" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五大資產報酬與波動率氣泡圖"></svg>
+          </div>
+        </div>
+        <div class="card detail-card" id="detailCard" aria-live="polite">
+          <h3 id="dName">股票</h3>
+          <div class="role" id="dRole"></div>
+          <div class="kv">
+            <div><small>名目年化</small><b id="dNom"></b></div>
+            <div><small>實質年化</small><b id="dReal"></b></div>
+            <div><small>波動率（標準差）</small><b id="dVol"></b></div>
+            <div><small>抗通膨</small><b id="dInfl"></b></div>
+          </div>
+          <p class="detail-line"><strong>歷史最大回撤：</strong><span id="dMdd"></span></p>
+          <p class="detail-line"><strong>資料區間：</strong><span id="dWin"></span></p>
+          <p class="detail-line"><strong>代表 ETF：</strong><span id="dEtf"></span></p>
+          <div class="note-box" id="dNote"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px">
+        <div class="table-scroll">
+          <table class="spec" aria-label="五大資產規格風險速查表">
+            <thead>
+              <tr><th>資產</th><th>名目／實質年化</th><th>波動率</th><th>最大回撤</th><th>資料區間與口徑</th></tr>
+            </thead>
+            <tbody id="specBody"></tbody>
+          </table>
+        </div>
+        <div class="callout warn">⚠️ 各資產資料區間不同（房地產自 1972、商品自 1991 起），數字為概數，不能直接逐項相比。</div>
+      </div>
+    </section>
+
+    <!-- ===== 圖表 2 ===== -->
+    <section class="section" id="chart2">
+      <div class="section-head">
+        <span class="tag">圖表 2・核心破題</span>
+        <h2>既然股票最高，為何還要其他 4 種？</h2>
+        <p>因為經濟不會永遠「成長＋低通膨」。股票只在一半的天氣裡出門。</p>
+      </div>
+
+      <div class="card">
+        <div class="svg-scroll">
+          <svg viewBox="0 0 780 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="經濟四象限與五大資產受惠對照圖">
+            <rect x="0" y="0" width="780" height="500" rx="12" fill="#f8fafc"/>
+            <text x="390" y="28" fill="#0f172a" font-size="18" font-weight="800" text-anchor="middle">經濟四象限：誰在哪種天氣贏？</text>
+
+            <!-- 軸標籤 -->
+            <text x="26" y="132" fill="#475569" font-size="14" font-weight="800" text-anchor="middle" transform="rotate(-90 26 132)">成長 ↑ 上升</text>
+            <text x="26" y="332" fill="#475569" font-size="14" font-weight="800" text-anchor="middle" transform="rotate(-90 26 332)">成長 ↓ 下滑</text>
+            <text x="235" y="448" fill="#475569" font-size="14" font-weight="800" text-anchor="middle">通膨低</text>
+            <text x="575" y="448" fill="#475569" font-size="14" font-weight="800" text-anchor="middle">通膨高</text>
+
+            <!-- 左上：溫和復甦 -->
+            <g transform="translate(50,44)">
+              <rect width="330" height="186" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+              <text x="16" y="30" fill="#065f46" font-size="18" font-weight="800">🌱 溫和復甦期</text>
+              <text x="16" y="52" fill="#475569" font-size="13.5">成長↑ 通膨↓・如 1990s、2010s</text>
+              <g font-size="17" font-weight="800" text-anchor="middle">
+                <circle cx="40" cy="98" r="22" fill="#059669"/><text x="40" y="104" fill="#fff">股</text><text x="40" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="102" cy="98" r="22" fill="#cbd5e1"/><text x="102" y="104" fill="#334155">債</text><text x="102" y="142" fill="#475569" font-size="13">中性</text>
+                <circle cx="164" cy="98" r="22" fill="#059669"/><text x="164" y="104" fill="#fff">房</text><text x="164" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="226" cy="98" r="22" fill="#dc2626"/><text x="226" y="104" fill="#fff">原</text><text x="226" y="142" fill="#b91c1c" font-size="13">偏弱</text>
+                <circle cx="288" cy="98" r="22" fill="#cbd5e1"/><text x="288" y="104" fill="#334155">現</text><text x="288" y="142" fill="#475569" font-size="13">中性</text>
+              </g>
+              <text x="16" y="172" fill="#065f46" font-size="13.5" font-weight="800">股票最舒服的天氣</text>
+            </g>
+
+            <!-- 右上：繁榮過熱 -->
+            <g transform="translate(400,44)">
+              <rect width="330" height="186" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+              <text x="16" y="30" fill="#92400e" font-size="18" font-weight="800">🔥 繁榮過熱期</text>
+              <text x="16" y="52" fill="#475569" font-size="13.5">成長↑ 通膨↑・如 2003–07、2021</text>
+              <g font-size="17" font-weight="800" text-anchor="middle">
+                <circle cx="40" cy="98" r="22" fill="#059669"/><text x="40" y="104" fill="#fff">股</text><text x="40" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="102" cy="98" r="22" fill="#dc2626"/><text x="102" y="104" fill="#fff">債</text><text x="102" y="142" fill="#b91c1c" font-size="13">偏弱</text>
+                <circle cx="164" cy="98" r="22" fill="#059669"/><text x="164" y="104" fill="#fff">房</text><text x="164" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="226" cy="98" r="22" fill="#059669"/><text x="226" y="104" fill="#fff">原</text><text x="226" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="288" cy="98" r="22" fill="#cbd5e1"/><text x="288" y="104" fill="#334155">現</text><text x="288" y="142" fill="#475569" font-size="13">中性</text>
+              </g>
+              <text x="16" y="172" fill="#92400e" font-size="13.5" font-weight="800">原物料與房地產補位</text>
+            </g>
+
+            <!-- 左下：衰退通縮 -->
+            <g transform="translate(50,244)">
+              <rect width="330" height="186" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+              <text x="16" y="30" fill="#1e3a8a" font-size="18" font-weight="800">🧊 衰退通縮期</text>
+              <text x="16" y="52" fill="#475569" font-size="13.5">成長↓ 通膨↓・如 2008、2020 初</text>
+              <g font-size="17" font-weight="800" text-anchor="middle">
+                <circle cx="40" cy="98" r="22" fill="#dc2626"/><text x="40" y="104" fill="#fff">股</text><text x="40" y="142" fill="#b91c1c" font-size="13">受傷</text>
+                <circle cx="102" cy="98" r="22" fill="#059669"/><text x="102" y="104" fill="#fff">債</text><text x="102" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="164" cy="98" r="22" fill="#dc2626"/><text x="164" y="104" fill="#fff">房</text><text x="164" y="142" fill="#b91c1c" font-size="13">受傷</text>
+                <circle cx="226" cy="98" r="22" fill="#dc2626"/><text x="226" y="104" fill="#fff">原</text><text x="226" y="142" fill="#b91c1c" font-size="13">受傷</text>
+                <circle cx="288" cy="98" r="22" fill="#059669"/><text x="288" y="104" fill="#fff">現</text><text x="288" y="142" fill="#065f46" font-size="13">受惠</text>
+              </g>
+              <text x="16" y="172" fill="#1e3a8a" font-size="13.5" font-weight="800">公債與現金是避風港</text>
+            </g>
+
+            <!-- 右下：滯脹 -->
+            <g transform="translate(400,244)">
+              <rect width="330" height="186" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.6"/>
+              <text x="16" y="30" fill="#991b1b" font-size="18" font-weight="800">🌪️ 高通膨滯脹期</text>
+              <text x="16" y="52" fill="#475569" font-size="13.5">成長↓ 通膨↑・如 1970s、2022</text>
+              <g font-size="17" font-weight="800" text-anchor="middle">
+                <circle cx="40" cy="98" r="22" fill="#dc2626"/><text x="40" y="104" fill="#fff">股</text><text x="40" y="142" fill="#b91c1c" font-size="13">受傷</text>
+                <circle cx="102" cy="98" r="22" fill="#dc2626"/><text x="102" y="104" fill="#fff">債</text><text x="102" y="142" fill="#b91c1c" font-size="13">受傷</text>
+                <circle cx="164" cy="98" r="22" fill="#cbd5e1"/><text x="164" y="104" fill="#334155">房</text><text x="164" y="142" fill="#475569" font-size="13">中性</text>
+                <circle cx="226" cy="98" r="22" fill="#059669"/><text x="226" y="104" fill="#fff">原</text><text x="226" y="142" fill="#065f46" font-size="13">受惠</text>
+                <circle cx="288" cy="98" r="22" fill="#cbd5e1"/><text x="288" y="104" fill="#334155">現</text><text x="288" y="142" fill="#475569" font-size="13">中性</text>
+              </g>
+              <text x="16" y="172" fill="#991b1b" font-size="13.5" font-weight="800">股債齊跌，靠原物料頂</text>
+            </g>
+
+            <!-- 圖例 -->
+            <g font-size="13" transform="translate(50,468)">
+              <circle cx="8" cy="0" r="8" fill="#059669"/><text x="22" y="5" fill="#334155">歷史上傾向受惠</text>
+              <circle cx="168" cy="0" r="8" fill="#cbd5e1"/><text x="182" y="5" fill="#334155">中性</text>
+              <circle cx="250" cy="0" r="8" fill="#dc2626"/><text x="264" y="5" fill="#334155">傾向受傷</text>
+              <text x="380" y="5" fill="#64748b">股＝股票 債＝債券 房＝房地產 原＝原物料 現＝現金</text>
+            </g>
+          </svg>
+        </div>
+        <div class="callout">📌 股票在 4 種天氣中只有 2 種舒服；其餘 4 種資產各自補上不同的缺口。（歷史傾向，非絕對）</div>
+      </div>
+
+      <!-- 十年報酬落差 -->
+      <div class="card">
+        <div style="font-weight:800;font-size:1.15rem;margin-bottom:6px">📉 連股票也會「十年沒賺」：標普 500 含息十年年化</div>
+        <div class="svg-scroll">
+          <svg viewBox="0 0 780 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="標普 500 各年代年化報酬長條圖">
+            <rect x="0" y="0" width="780" height="400" rx="12" fill="#f8fafc"/>
+            <line x1="40" y1="270" x2="750" y2="270" stroke="#94a3b8" stroke-width="1.6"/>
+            <g id="decadeBars"></g>
+            <text x="56" y="352" fill="#b45309" font-size="14" font-weight="800">🟠 1970s：名目約 5.9%、通膨約 7.4% → 實質為負</text>
+            <text x="56" y="332" fill="#b91c1c" font-size="14" font-weight="800">🔴 兩個「失落十年」：1930s 與 2000s 幾乎零報酬</text>
+          </svg>
+        </div>
+        <div class="callout warn">⚠️ 1930s 與 2000s 幾乎零報酬；若全押股票、剛好在那時需要用錢，就很難受。</div>
+      </div>
+
+      <div class="reason-grid">
+        <div class="reason r1">
+          <div class="no">理由 ①</div>
+          <h3>順序風險</h3>
+          <div class="big">100 萬 → 63 萬</div>
+          <p>退休前一年遇 2008（標普 500 全年約 −37%）。時間不等人。</p>
+        </div>
+        <div class="reason r2">
+          <div class="no">理由 ②</div>
+          <h3>人性防線</h3>
+          <div class="big">−55% 賣得下手？</div>
+          <p>回撤越小，越不會在谷底恐慌賣出。抱得住，才賺得到。</p>
+        </div>
+        <div class="reason r3">
+          <div class="no">理由 ③</div>
+          <h3>總經對沖</h3>
+          <div class="big">衰退看債、滯脹看商品</div>
+          <p>通膨與衰退來時，總有資產漲或少跌。</p>
+        </div>
+        <div class="reason r4">
+          <div class="no">理由 ④</div>
+          <h3>再平衡紅利</h3>
+          <div class="big">低買高賣</div>
+          <p>每年一次：賣一點漲多的，買一點跌深的，靠紀律而非預測。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 圖表 3 ===== -->
+    <section class="section" id="chart3">
+      <div class="section-head">
+        <span class="tag">圖表 3</span>
+        <h2>股災時，配置能讓你少跌多少？</h2>
+        <p>三種配置、三次股災，看最大跌幅與「回本需要漲多少」。</p>
+      </div>
+      <div class="card">
+        <div class="svg-scroll">
+          <svg id="crashSvg" viewBox="0 0 780 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三種配置在三次股災的最大跌幅長條圖"></svg>
+        </div>
+        <div class="callout good">✅ 配置把「腰斬」變成「可控回檔」：2008 年 100% 股票約 −55%，60/40 約 −31%。</div>
+        <div class="callout warn">⚠️ 誠實說明：沒有永遠不跌的資產。2008 房地產、商品也重跌；2022 債券與股票一起跌。配置降低風險，不是消滅風險。</div>
+        <ul class="caveats">
+          <li>多元配置＝股票 40／債券 30／房地產 10／原物料 10／現金 10。</li>
+          <li>數值為各資產歷史峰谷「概估」加權（股票約 −55／−34／−25%，60/40 約 −31／−21／−22%，與公開回測概數相近），實際依標的與期間而異。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 圖表 4 ===== -->
+    <section class="section" id="chart4">
+      <div class="section-head">
+        <span class="tag">圖表 4・互動試算器</span>
+        <h2>五大資產配置試算器</h2>
+        <p>一鍵套用經典模板，或拖曳滑桿；總和永遠 100%。</p>
+      </div>
+      <div class="card">
+        <div class="btn-row" id="tplRow" role="group" aria-label="經典配置模板">
+          <span class="btn-label">經典模板：</span>
+        </div>
+        <div class="calc-grid">
+          <div>
+            <div id="sliderBox"></div>
+            <div class="sum-line">合計：<span id="sumVal">100</span>%（自動連動，永遠 100%）</div>
+            <div class="svg-scroll" style="margin-top:10px">
+              <svg id="donutSvg" viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="資產配置圓環圖"></svg>
+            </div>
+          </div>
+          <div>
+            <div class="metrics">
+              <div class="metric"><small>預估長期名目年化</small><b id="mRet"></b><span id="mRetReal"></span></div>
+              <div class="metric"><small>預估年化波動率</small><b id="mVol"></b><span id="mVolNote"></span></div>
+              <div class="metric"><small>估計極端股災回撤區間</small><b id="mDd"></b><span id="mDdNote"></span></div>
+              <div class="metric"><small>抗通膨保護度</small><b id="mInfl"></b><div class="infl-bar" id="inflBar"></div></div>
+            </div>
+            <div class="diagnosis" id="diagBox"><strong id="diagTitle"></strong><span id="diagText"></span></div>
+            <div class="callout warn">⚠️ 以歷史長期均值加權估算，非預測、非保證，也未計稅與費用。</div>
+          </div>
+        </div>
+        <ul class="caveats">
+          <li>報酬採歷史名目年化：股票 10.0%、債券 4.6%、房地產 11.0%（1972–）、原物料 5.6%（黃金）、現金 3.3%。</li>
+          <li>波動率以各資產標準差加相關係數概估；回撤取 2008／2020／2022 三情境的最輕與最重損失。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 人生階段 ===== -->
+    <section class="section" id="stages">
+      <div class="section-head">
+        <span class="tag">人生階段</span>
+        <h2>不同階段，配置不同</h2>
+        <p>年輕靠時間，中年靠現金流，退休靠穩定提領。（教學範例，非個人建議）</p>
+      </div>
+      <div class="stage-grid" id="stageGrid"></div>
+    </section>
+
+    <!-- ===== 出處 ===== -->
+    <section class="section" id="sources">
+      <div class="section-head">
+        <span class="tag">參考出處</span>
+        <h2>資料來源與口徑</h2>
+      </div>
+      <div class="card">
+        <ol class="src-list">
+          <li>NYU Stern・Aswath Damodaran，<em>Historical Returns on Stocks, Bonds and Bills: 1928–2025</em>（histretSP）：股票、10 年公債、3 月期 T-Bills、黃金年化。<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" target="_blank" rel="noopener">連結</a></li>
+          <li>Nareit（FTSE Nareit All Equity REITs，1972 起）：房地產年化報酬與 2007–09 回撤。<a href="https://www.reit.com/data-research" target="_blank" rel="noopener">連結</a></li>
+          <li>Gorton &amp; Rouwenhorst，<em>Facts and Fantasies about Commodity Futures</em>（1959–2004）；Bloomberg Commodity Index（1991 起）：商品特性。</li>
+          <li>Jeremy Siegel，<em>Stocks for the Long Run</em>；Ibbotson SBBI；Credit Suisse／UBS Global Investment Returns Yearbook（DMS）：長期股債報酬背景。</li>
+          <li>標普 500 與 60/40 於 2008、2020、2022 的峰谷回撤：公開指數與回測整理之概數。</li>
+        </ol>
+        <ul class="caveats">
+          <li>全為美國資料；台灣投資人另有匯率與稅務差異。</li>
+          <li>各來源版本更新時數字會小幅變動（例：10 年公債約 4.5–4.9%），本頁一律取概數。</li>
+          <li>此處房地產指上市 Equity REITs，與 00712 的高槓桿 mREITs 不同。</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 全站共用頁尾 ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本網站所有內容、圖表與試算工具皆僅供「投資理財教學」用途，不構成任何買賣建議。過去績效不代表未來表現，費率與稅法可能異動，投資前請查詢官方公告並審慎評估風險。
+      </div>
+      <div>投資教學・指數學派系列｜全單檔靜態網頁，免安裝即可閱讀與互動</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var NS = 'http://www.w3.org/2000/svg';
+      function el(tag, attrs, text) {
+        var e = document.createElementNS(NS, tag);
+        if (attrs) { for (var k in attrs) { if (Object.prototype.hasOwnProperty.call(attrs, k)) { e.setAttribute(k, attrs[k]); } } }
+        if (text !== undefined && text !== null) { e.textContent = text; }
+        return e;
+      }
+      function $(id) { return document.getElementById(id); }
+      function pct(n, d) {
+        var v = Math.abs(n).toFixed(d === undefined ? 1 : d);
+        return (n < 0 ? '−' : '') + v + '%';
+      }
+
+      /* ===== 資產資料（皆為歷史概數，見頁尾出處） ===== */
+      var INFLATION = 3.0;
+      var ASSETS = [
+        {
+          k: 'stock', name: '股票', en: 'Stocks', color: '#2563eb',
+          nom: 10.0, real: 6.8, vol: 19.5, infl: 3,
+          role: '成長引擎：長期報酬的主要來源',
+          mdd: '約 −86%（1929–32 股價）；2008 約 −55%',
+          mddShort: '約 −86%',
+          win: '1928–2025，標普 500 含息（Damodaran）',
+          winShort: '1928–2025 標普 500',
+          etf: ['VOO', 'VT', '0050'],
+          inflText: '中', note: '實質報酬雖高，但 1970s 通膨期曾連續十年實質為負。'
+        },
+        {
+          k: 'bond', name: '債券', en: 'Bonds', color: '#059669',
+          nom: 4.6, real: 1.6, vol: 8.0, infl: 1,
+          role: '避震器：衰退時常上漲，提供再平衡子彈',
+          mdd: '名目約 −17%（2022 初至谷底）；實質 1941–81 長債累計逾 −50%',
+          mddShort: '名目約 −17%',
+          win: '1928–2025，10 年期美國公債（Damodaran）',
+          winShort: '1928–2025 10 年公債',
+          etf: ['BND', 'IEF', 'TLT'],
+          inflText: '低', note: '通膨升息時（1970s、2022）債券也會重跌，不是穩賺。'
+        },
+        {
+          k: 'reit', name: '房地產', en: 'Equity REITs', color: '#d97706',
+          nom: 11.0, real: 6.8, vol: 17.0, infl: 4,
+          role: '收租資產：兼具成長與通膨連動',
+          mdd: '約 −68%（2007–09，FTSE Nareit All Equity REITs）',
+          mddShort: '約 −68%',
+          win: '1972–2024／25，FTSE Nareit All Equity REITs；僅約 53 年，同期標普 500 約 10.5–12%',
+          winShort: '1972– Equity REITs（較短）',
+          etf: ['VNQ'],
+          inflText: '中高', note: '這裡是「Equity REITs」（持有實體不動產收租），不同於 00712 的高槓桿 mREITs（房貸型）。',
+          warnLink: true
+        },
+        {
+          k: 'comm', name: '原物料', en: 'Gold / Commodities', color: '#7c3aed',
+          nom: 5.6, real: 2.5, vol: 16.0, infl: 5,
+          role: '通膨與地緣風險對沖：黃金避險、商品抗通膨',
+          mdd: '黃金約 −70%（1980–99 名目）；商品指數 2008–20 逾 −60%',
+          mddShort: '約 −70%（黃金）',
+          win: '黃金 1928–2025（Damodaran）；1971 起約 8–9%；波動率為 1971 後概估',
+          winShort: '1928–2025 黃金',
+          etf: ['GLD', 'PDBC'],
+          inflText: '高', note: '不產生利息或股利，長期報酬靠價格；黃金曾 20 年不創高。'
+        },
+        {
+          k: 'cash', name: '現金', en: 'T-Bills / 定存', color: '#64748b',
+          nom: 3.3, real: 0.3, vol: 3.0, infl: 2,
+          role: '安全墊與子彈：保本、隨時能用',
+          mdd: '名目幾乎無；但實質報酬僅約 +0.3%',
+          mddShort: '名目≈0%',
+          win: '1928–2025，3 個月期美國 T-Bills（Damodaran）',
+          winShort: '1928–2025 T-Bills',
+          etf: ['SGOV', 'BIL', '定存'],
+          inflText: '中低', note: '最安全，卻幾乎只是追平通膨；放太多＝慢性購買力流失。'
+        }
+      ];
+
+      /* ===== 圖表 1：氣泡圖 ===== */
+      var P = { l: 64, r: 620, t: 44, b: 352, xmax: 22, ymax: 12 };
+      function px(v) { return P.l + (P.r - P.l) * v / P.xmax; }
+      function py(v) { return P.b - (P.b - P.t) * v / P.ymax; }
+      var mode = 'nom';
+      var selected = 'stock';
+      var svg1 = $('scatterSvg');
+      var bubEls = {};
+      var inflLine, inflLabel, yAxisTitle;
+
+      function buildScatter() {
+        var i, v;
+        svg1.appendChild(el('rect', { x: 0, y: 0, width: 640, height: 420, rx: 12, fill: '#f8fafc' }));
+        for (i = 0; i <= 12; i += 2) {
+          svg1.appendChild(el('line', { x1: P.l, y1: py(i), x2: P.r, y2: py(i), stroke: '#e2e8f0', 'stroke-width': 1 }));
+          svg1.appendChild(el('text', { x: P.l - 10, y: py(i) + 5, fill: '#475569', 'font-size': 13, 'text-anchor': 'end' }, i + '%'));
+        }
+        for (v = 0; v <= 20; v += 5) {
+          svg1.appendChild(el('line', { x1: px(v), y1: P.t, x2: px(v), y2: P.b, stroke: '#eef2f7', 'stroke-width': 1 }));
+          svg1.appendChild(el('text', { x: px(v), y: P.b + 22, fill: '#475569', 'font-size': 13, 'text-anchor': 'middle' }, v + '%'));
+        }
+        svg1.appendChild(el('line', { x1: P.l, y1: P.b, x2: P.r, y2: P.b, stroke: '#94a3b8', 'stroke-width': 1.6 }));
+        svg1.appendChild(el('line', { x1: P.l, y1: P.t, x2: P.l, y2: P.b, stroke: '#94a3b8', 'stroke-width': 1.6 }));
+        svg1.appendChild(el('text', { x: (P.l + P.r) / 2, y: 400, fill: '#0f172a', 'font-size': 14, 'font-weight': 800, 'text-anchor': 'middle' }, '風險：年化波動率（標準差）→ 越右越顛簸'));
+        yAxisTitle = el('text', { x: P.l, y: 28, fill: '#0f172a', 'font-size': 14, 'font-weight': 800 }, '↑ 名目年化報酬');
+        svg1.appendChild(yAxisTitle);
+
+        inflLine = el('line', { x1: P.l, x2: P.r, y1: py(INFLATION), y2: py(INFLATION), stroke: '#dc2626', 'stroke-width': 1.8, 'stroke-dasharray': '7 5', style: 'transition: all .6s ease' });
+        svg1.appendChild(inflLine);
+        inflLabel = el('text', { x: P.r - 4, y: py(INFLATION) - 8, fill: '#dc2626', 'font-size': 13, 'font-weight': 800, 'text-anchor': 'end' }, '通膨約 3.0%：低於此線＝購買力縮水');
+        svg1.appendChild(inflLabel);
+
+        ASSETS.forEach(function (a) {
+          var g = el('g', { 'class': 'bub', tabindex: 0, role: 'button', 'aria-label': a.name + ' 氣泡，點擊看詳情' });
+          var ring = el('circle', { 'class': 'ring', r: 28, fill: a.color, 'fill-opacity': 0.92, stroke: '#0f172a', 'stroke-width': 0 });
+          var t1 = el('text', { x: 0, y: -2, fill: '#ffffff', 'font-size': 15, 'font-weight': 800, 'text-anchor': 'middle' }, a.name);
+          var t2 = el('text', { x: 0, y: 14, fill: '#ffffff', 'font-size': 12.5, 'font-weight': 700, 'text-anchor': 'middle' }, '');
+          g.appendChild(ring); g.appendChild(t1); g.appendChild(t2);
+          g.addEventListener('click', function () { selectAsset(a.k); });
+          g.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectAsset(a.k); }
+          });
+          svg1.appendChild(g);
+          bubEls[a.k] = { g: g, ring: ring, val: t2 };
+        });
+      }
+
+      function positionBubbles() {
+        ASSETS.forEach(function (a) {
+          var y = mode === 'nom' ? a.nom : a.real;
+          var b = bubEls[a.k];
+          b.g.style.transform = 'translate(' + px(a.vol).toFixed(1) + 'px,' + py(y).toFixed(1) + 'px)';
+          b.val.textContent = y.toFixed(1) + '%';
+        });
+        if (mode === 'nom') {
+          inflLine.setAttribute('y1', py(INFLATION)); inflLine.setAttribute('y2', py(INFLATION));
+          inflLabel.setAttribute('y', py(INFLATION) - 8);
+          inflLabel.textContent = '通膨約 3.0%：低於此線＝購買力縮水';
+          yAxisTitle.textContent = '↑ 名目年化報酬';
+        } else {
+          inflLine.setAttribute('y1', py(0)); inflLine.setAttribute('y2', py(0));
+          inflLabel.setAttribute('y', py(0) - 8);
+          inflLabel.textContent = '0%＝剛好追上通膨';
+          yAxisTitle.textContent = '↑ 扣通膨實質年化報酬';
+        }
+      }
+
+      function selectAsset(k) {
+        selected = k;
+        var a = ASSETS.filter(function (x) { return x.k === k; })[0];
+        ASSETS.forEach(function (x) {
+          var b = bubEls[x.k];
+          b.ring.setAttribute('stroke-width', x.k === k ? 5 : 0);
+          b.ring.setAttribute('fill-opacity', x.k === k ? 1 : 0.7);
+        });
+        $('detailCard').style.borderTopColor = a.color;
+        $('dName').textContent = a.name + '（' + a.en + '）';
+        $('dRole').textContent = a.role;
+        $('dNom').textContent = pct(a.nom);
+        $('dReal').textContent = pct(a.real);
+        $('dVol').textContent = '約 ' + a.vol.toFixed(1).replace('.0', '') + '%';
+        $('dInfl').textContent = a.inflText;
+        $('dMdd').textContent = a.mdd;
+        $('dWin').textContent = a.win;
+        var etfBox = $('dEtf');
+        etfBox.textContent = '';
+        a.etf.forEach(function (t) {
+          var s = document.createElement('span');
+          s.className = 'etf-tag'; s.textContent = t;
+          etfBox.appendChild(s);
+        });
+        var note = $('dNote');
+        note.textContent = '💡 ' + a.note + ' ';
+        if (a.warnLink) {
+          var l = document.createElement('a');
+          l.href = '00712-mreit.html'; l.textContent = '看 00712 陷阱 →';
+          note.appendChild(l);
+        }
+      }
+
+      function buildTable() {
+        var body = $('specBody');
+        ASSETS.forEach(function (a) {
+          var tr = document.createElement('tr');
+          function td(html, cls) {
+            var c = document.createElement('td');
+            if (cls) { c.className = cls; }
+            c.textContent = html;
+            return c;
+          }
+          var first = document.createElement('td');
+          var dot = document.createElement('span');
+          dot.className = 'dot'; dot.style.background = a.color;
+          first.appendChild(dot);
+          first.appendChild(document.createTextNode(a.name));
+          first.style.fontWeight = '800';
+          tr.appendChild(first);
+          tr.appendChild(td(pct(a.nom) + ' ／ ' + pct(a.real), 'num'));
+          tr.appendChild(td('約 ' + a.vol.toFixed(1).replace('.0', '') + '%', 'num'));
+          tr.appendChild(td(a.mddShort, 'num'));
+          tr.appendChild(td(a.winShort));
+          body.appendChild(tr);
+        });
+      }
+
+      $('btnNominal').addEventListener('click', function () {
+        mode = 'nom';
+        $('btnNominal').classList.add('on'); $('btnReal').classList.remove('on');
+        positionBubbles();
+      });
+      $('btnReal').addEventListener('click', function () {
+        mode = 'real';
+        $('btnReal').classList.add('on'); $('btnNominal').classList.remove('on');
+        positionBubbles();
+      });
+
+      /* ===== 十年報酬長條圖 ===== */
+      function buildDecades() {
+        var D = [
+          ['1930s', -0.1], ['1940s', 9.2], ['1950s', 19.4], ['1960s', 7.8], ['1970s', 5.9],
+          ['1980s', 17.6], ['1990s', 18.2], ['2000s', -0.9], ['2010s', 13.6], ['2020–25', 14.9]
+        ];
+        var g = $('decadeBars');
+        var base = 270, scale = 9.2, bw = 50, gap = 21, x0 = 56;
+        D.forEach(function (d, i) {
+          var x = x0 + i * (bw + gap);
+          var v = d[1];
+          var h = Math.max(Math.abs(v) * scale, 3);
+          var bad = v < 1;
+          var color = bad ? '#dc2626' : (d[0] === '1970s' ? '#d97706' : '#2563eb');
+          var y = v >= 0 ? base - h : base;
+          g.appendChild(el('rect', { x: x, y: y, width: bw, height: h, rx: 5, fill: color }));
+          var label = (v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+          if (d[0] === '2020–25') { label = '約 15%'; }
+          g.appendChild(el('text', { x: x + bw / 2, y: (v >= 0 ? y : base) - 8, fill: color, 'font-size': 14, 'font-weight': 800, 'text-anchor': 'middle' }, label));
+          g.appendChild(el('text', { x: x + bw / 2, y: base + 24, fill: '#334155', 'font-size': 13, 'font-weight': 700, 'text-anchor': 'middle' }, d[0]));
+        });
+        g.appendChild(el('text', { x: 56, y: 382, fill: '#64748b', 'font-size': 13 }, '標普 500 含息年化；2020–25 為未完成年代；數字為概數。'));
+      }
+
+      /* ===== 情境模型（股票、債券、房地產、原物料、現金） ===== */
+      var SCEN = [
+        { id: '2008', name: '2008 金融海嘯', sub: '2007/10–2009/3 峰至谷', r: [-55, 5, -68, -10, 2] },
+        { id: '2020', name: '2020 疫情閃崩', sub: '2020/2–3', r: [-34, -2, -42, -14, 0] },
+        { id: '2022', name: '2022 股債雙殺', sub: '2022 年初至谷底', r: [-25, -17, -33, 5, 1.5] }
+      ];
+      var MIX = {
+        stock: [100, 0, 0, 0, 0],
+        c6040: [60, 40, 0, 0, 0],
+        multi: [40, 30, 10, 10, 10]
+      };
+      function scenLoss(w, s) {
+        var t = 0, i;
+        for (i = 0; i < 5; i++) { t += w[i] * s.r[i] / 100; }
+        return t;
+      }
+
+      function buildCrash() {
+        var svg = $('crashSvg');
+        svg.appendChild(el('rect', { x: 0, y: 0, width: 780, height: 560, rx: 12, fill: '#f8fafc' }));
+        svg.appendChild(el('text', { x: 24, y: 32, fill: '#0f172a', 'font-size': 18, 'font-weight': 800 }, '最大跌幅（越短越好）與回本所需漲幅'));
+        var bars = [
+          { key: 'stock', label: '100% 股票', color: '#dc2626' },
+          { key: 'c6040', label: '股債 60/40', color: '#f59e0b' },
+          { key: 'multi', label: '多元配置', color: '#059669' }
+        ];
+        var scale = 6.4, x0 = 150;
+        SCEN.forEach(function (s, gi) {
+          var top = 54 + gi * 158;
+          svg.appendChild(el('rect', { x: 14, y: top, width: 752, height: 148, rx: 12, fill: '#ffffff', stroke: '#e2e8f0' }));
+          svg.appendChild(el('text', { x: 28, y: top + 28, fill: '#0f172a', 'font-size': 17, 'font-weight': 800 }, s.name));
+          svg.appendChild(el('text', { x: 28, y: top + 48, fill: '#64748b', 'font-size': 13 }, s.sub));
+          bars.forEach(function (b, bi) {
+            var loss = scenLoss(MIX[b.key], s);
+            var w = Math.max(Math.abs(loss) * scale, 2);
+            var y = top + 60 + bi * 28;
+            svg.appendChild(el('text', { x: 28, y: y + 17, fill: '#334155', 'font-size': 14, 'font-weight': 700 }, b.label));
+            svg.appendChild(el('rect', { x: x0, y: y, width: w, height: 22, rx: 5, fill: b.color }));
+            var need = (1 / (1 + loss / 100) - 1) * 100;
+            svg.appendChild(el('text', { x: x0 + w + 10, y: y + 17, fill: '#0f172a', 'font-size': 14, 'font-weight': 800 }, pct(loss, 0) + '　回本需 +' + need.toFixed(0) + '%'));
+          });
+        });
+        svg.appendChild(el('text', { x: 24, y: 548, fill: '#64748b', 'font-size': 13 }, '回本需漲幅 = 1 ÷ (1 − 跌幅) − 1；跌越深，回本越難。'));
+      }
+
+      /* ===== 圖表 4：試算器 ===== */
+      var VOL = [19.5, 8.0, 17.0, 16.0, 3.0];
+      var CORR = [
+        [1, 0.1, 0.65, 0.1, 0],
+        [0.1, 1, 0.3, 0, 0.2],
+        [0.65, 0.3, 1, 0.1, 0],
+        [0.1, 0, 0.1, 1, 0],
+        [0, 0.2, 0, 0, 1]
+      ];
+      var NOM = ASSETS.map(function (a) { return a.nom; });
+      var INFS = ASSETS.map(function (a) { return a.infl; });
+      var TPL = [
+        { id: 'all', name: '100% 股票', w: [100, 0, 0, 0, 0] },
+        { id: 'g80', name: '80/20 成長', w: [80, 20, 0, 0, 0] },
+        { id: 'b60', name: '60/40 經典平衡', w: [60, 40, 0, 0, 0] },
+        { id: 'aw', name: '全天候多資產', w: [40, 30, 10, 10, 10] },
+        { id: 'ret', name: '退休防禦', w: [30, 45, 5, 5, 15] }
+      ];
+      var W = [60, 40, 0, 0, 0];
+      var sliders = [], outs = [], tplBtns = [];
+
+      function normalize(i, v) {
+        v = Math.max(0, Math.min(100, Math.round(v)));
+        var rest = 100 - v, j, sumO = 0, raw = [], fl = [], used = 0, idx = [];
+        for (j = 0; j < 5; j++) { if (j !== i) { sumO += W[j]; idx.push(j); } }
+        idx.forEach(function (jj) {
+          var r = sumO > 0 ? W[jj] * rest / sumO : rest / idx.length;
+          raw[jj] = r; fl[jj] = Math.floor(r); used += fl[jj];
+        });
+        var left = rest - used;
+        var order = idx.slice().sort(function (a, b) { return (raw[b] - fl[b]) - (raw[a] - fl[a]); });
+        var n = 0;
+        while (left > 0) { fl[order[n % order.length]] += 1; left -= 1; n += 1; }
+        var out = [];
+        for (j = 0; j < 5; j++) { out[j] = j === i ? v : fl[j]; }
+        return out;
+      }
+
+      function portStats(w) {
+        var ret = 0, i, j, varp = 0, infl = 0;
+        for (i = 0; i < 5; i++) {
+          ret += w[i] / 100 * NOM[i];
+          infl += w[i] / 100 * INFS[i];
+          for (j = 0; j < 5; j++) { varp += (w[i] / 100) * (w[j] / 100) * VOL[i] * VOL[j] * CORR[i][j]; }
+        }
+        var losses = SCEN.map(function (s) { return scenLoss(w, s); });
+        var worst = Math.min.apply(null, losses);
+        var mild = Math.max.apply(null, losses);
+        return { ret: ret, real: ((1 + ret / 100) / (1 + INFLATION / 100) - 1) * 100, vol: Math.sqrt(varp), infl: infl, worst: worst, mild: mild, losses: losses };
+      }
+
+      function buildCalc() {
+        var row = $('tplRow');
+        TPL.forEach(function (t) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'pill-btn tpl'; b.textContent = t.name;
+          b.addEventListener('click', function () { W = t.w.slice(); renderCalc(t.id); });
+          row.appendChild(b); tplBtns.push({ id: t.id, el: b });
+        });
+        var box = $('sliderBox');
+        ASSETS.forEach(function (a, i) {
+          var r = document.createElement('div'); r.className = 'slider-row';
+          var lab = document.createElement('label'); lab.setAttribute('for', 'sl_' + a.k);
+          var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = a.color;
+          lab.appendChild(dot); lab.appendChild(document.createTextNode(a.name));
+          var inp = document.createElement('input');
+          inp.type = 'range'; inp.min = 0; inp.max = 100; inp.step = 1; inp.value = W[i]; inp.id = 'sl_' + a.k;
+          inp.style.setProperty('--c', a.color);
+          var out = document.createElement('output'); out.style.color = a.color; out.setAttribute('for', 'sl_' + a.k);
+          inp.addEventListener('input', function () {
+            W = normalize(i, parseInt(inp.value, 10));
+            renderCalc(null);
+          });
+          r.appendChild(lab); r.appendChild(inp); r.appendChild(out);
+          box.appendChild(r);
+          sliders.push(inp); outs.push(out);
+        });
+      }
+
+      function matchTpl() {
+        var id = null;
+        TPL.forEach(function (t) { if (t.w.join(',') === W.join(',')) { id = t.id; } });
+        return id;
+      }
+
+      function renderDonut() {
+        var svg = $('donutSvg');
+        while (svg.firstChild) { svg.removeChild(svg.firstChild); }
+        svg.appendChild(el('rect', { x: 0, y: 0, width: 560, height: 300, rx: 12, fill: '#f8fafc' }));
+        var R = 78, C = 2 * Math.PI * R, cum = 0;
+        var g = el('g', { transform: 'translate(150,150) rotate(-90)' });
+        g.appendChild(el('circle', { r: R, fill: 'none', stroke: '#e2e8f0', 'stroke-width': 40 }));
+        ASSETS.forEach(function (a, i) {
+          if (W[i] <= 0) { return; }
+          var len = C * W[i] / 100;
+          g.appendChild(el('circle', {
+            r: R, fill: 'none', stroke: a.color, 'stroke-width': 40,
+            'stroke-dasharray': len.toFixed(2) + ' ' + (C - len).toFixed(2), 'stroke-dashoffset': (-cum).toFixed(2)
+          }));
+          cum += len;
+        });
+        svg.appendChild(g);
+        svg.appendChild(el('text', { x: 150, y: 146, fill: '#64748b', 'font-size': 13, 'font-weight': 700, 'text-anchor': 'middle' }, '股票佔比'));
+        svg.appendChild(el('text', { x: 150, y: 176, fill: '#0f172a', 'font-size': 30, 'font-weight': 900, 'text-anchor': 'middle' }, W[0] + '%'));
+        ASSETS.forEach(function (a, i) {
+          var y = 66 + i * 46;
+          svg.appendChild(el('rect', { x: 300, y: y - 16, width: 20, height: 20, rx: 5, fill: a.color }));
+          svg.appendChild(el('text', { x: 332, y: y, fill: '#334155', 'font-size': 17, 'font-weight': 800 }, a.name));
+          svg.appendChild(el('text', { x: 520, y: y, fill: a.color, 'font-size': 22, 'font-weight': 900, 'text-anchor': 'end' }, W[i] + '%'));
+        });
+      }
+
+      function diagnose(w, st) {
+        var maxW = Math.max.apply(null, w);
+        var growth = w[0] + w[2];
+        var t, d, cls = '';
+        if (maxW >= 90 && w[0] < 90) {
+          t = '⚠️ 極端集中單一資產'; d = '幾乎押在同一種資產上，失去配置的意義，風險集中。'; cls = 'danger';
+        } else if (w[0] >= 90) {
+          t = '🚀 全股票型（20–35 歲累積期）'; d = '長期報酬最高，但可能遇 −50%；需十年以上時間、穩定收入與強心臟。'; cls = 'caution';
+        } else if (growth >= 75) {
+          t = '🌱 積極成長型（20–35 歲）'; d = '以股票為主、少量防守；適合長期不動用的資金。'; cls = '';
+        } else if (growth >= 55) {
+          t = '⚖️ 成長平衡型（35–45 歲）'; d = '成長與防守並重；可承受中度回檔，仍保有成長動能。'; cls = '';
+        } else if (growth >= 40) {
+          t = '🏡 平衡穩健型（45–55 歲成家期）'; d = '兼顧教育、房貸與退休；波動明顯小於全股票。'; cls = '';
+        } else if (growth >= 20) {
+          t = '🛡️ 退休提領型（55 歲以上）'; d = '以穩定與抗順序風險為主，保留部分股票抗通膨。'; cls = '';
+        } else {
+          t = '🧊 極保守型'; d = '波動很低，但長期實質報酬偏低，通膨會慢慢侵蝕購買力。'; cls = 'caution';
+        }
+        if (w[4] >= 40 && maxW < 90) { d += '現金偏高，留意通膨。'; }
+        return { t: t, d: d, cls: cls };
+      }
+
+      function renderCalc(tplId) {
+        var i;
+        for (i = 0; i < 5; i++) {
+          sliders[i].value = W[i]; outs[i].textContent = W[i] + '%';
+          sliders[i].style.background = 'linear-gradient(to right, ' + ASSETS[i].color + ' ' + W[i] + '%, #e2e8f0 ' + W[i] + '%)';
+        }
+        $('sumVal').textContent = W.reduce(function (a, b) { return a + b; }, 0);
+        var cur = tplId || matchTpl();
+        tplBtns.forEach(function (b) { b.el.classList.toggle('on', b.id === cur); });
+        renderDonut();
+        var st = portStats(W);
+        $('mRet').textContent = pct(st.ret);
+        $('mRetReal').textContent = '實質約 ' + pct(st.real);
+        $('mVol').textContent = '約 ' + st.vol.toFixed(1) + '%';
+        var vs = portStats([100, 0, 0, 0, 0]);
+        $('mVolNote').textContent = '100% 股票約 ' + vs.vol.toFixed(1) + '%';
+        var lo = Math.min(0, st.mild), hi = Math.min(0, st.worst);
+        $('mDd').textContent = pct(lo, 0).replace('%', '') + ' ～ ' + pct(hi, 0);
+        $('mDdNote').textContent = '全股票約 −25～−55%';
+        var score = st.infl;
+        $('mInfl').textContent = score >= 3.6 ? '高' : (score >= 2.6 ? '中' : (score >= 1.8 ? '中低' : '低'));
+        var bar = $('inflBar'); bar.textContent = '';
+        var filled = Math.max(1, Math.min(5, Math.round(score)));
+        for (i = 1; i <= 5; i++) {
+          var seg = document.createElement('i');
+          if (i <= filled) { seg.className = 'on'; }
+          bar.appendChild(seg);
+        }
+        var d = diagnose(W, st);
+        $('diagTitle').textContent = d.t;
+        $('diagText').textContent = d.d;
+        $('diagBox').className = 'diagnosis' + (d.cls ? ' ' + d.cls : '');
+      }
+
+      /* ===== 人生階段卡片 ===== */
+      var STAGES = [
+        {
+          age: '20–35 歲', title: '累積期', w: [85, 5, 5, 0, 5],
+          lines: ['股票 80–100%，時間是最大優勢', '先留 6–12 個月緊急預備金', '持續定期定額，別看帳面']
+        },
+        {
+          age: '35–55 歲', title: '成家期', w: [65, 20, 5, 5, 5],
+          lines: ['股票 60–70%，開始加重債券', '房貸、教育金需要穩定現金', '每年再平衡一次']
+        },
+        {
+          age: '55 歲以上', title: '退休提領期', w: [40, 35, 10, 5, 10],
+          lines: ['股票 30–50%，抗長壽與通膨', '預留 1–3 年生活費在債券與現金', '先賣漲多的資產，避開順序風險']
+        }
+      ];
+      function buildStages() {
+        var grid = $('stageGrid');
+        STAGES.forEach(function (s) {
+          var c = document.createElement('div'); c.className = 'stage';
+          var a = document.createElement('div'); a.className = 'age'; a.textContent = s.age;
+          var h = document.createElement('h3'); h.textContent = s.title;
+          c.appendChild(a); c.appendChild(h);
+          var mix = document.createElement('div'); mix.className = 'mix-svg';
+          var sv = el('svg', { viewBox: '0 0 300 64', role: 'img', 'aria-label': s.title + '建議配置堆疊圖' });
+          var x = 0;
+          s.w.forEach(function (v, i) {
+            if (v <= 0) { return; }
+            var wd = 300 * v / 100;
+            sv.appendChild(el('rect', { x: x, y: 0, width: wd, height: 34, fill: ASSETS[i].color }));
+            if (v >= 12) { sv.appendChild(el('text', { x: x + wd / 2, y: 22, fill: '#fff', 'font-size': 13, 'font-weight': 800, 'text-anchor': 'middle' }, v + '%')); }
+            x += wd;
+          });
+          sv.appendChild(el('text', { x: 0, y: 56, fill: '#475569', 'font-size': 13 }, '股 ' + s.w[0] + '・債 ' + s.w[1] + '・房 ' + s.w[2] + '・原 ' + s.w[3] + '・現 ' + s.w[4]));
+          mix.appendChild(sv); c.appendChild(mix);
+          var ul = document.createElement('ul');
+          s.lines.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+          c.appendChild(ul);
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'pill-btn use-btn'; b.textContent = '套用到試算器 ↑';
+          b.addEventListener('click', function () {
+            W = s.w.slice(); renderCalc(null);
+            $('chart4').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+          c.appendChild(b);
+          grid.appendChild(c);
+        });
+      }
+
+      /* ===== 初始化 ===== */
+      buildScatter();
+      buildTable();
+      positionBubbles();
+      selectAsset('stock');
+      buildDecades();
+      buildCrash();
+      buildCalc();
+      renderCalc(null);
+      buildStages();
+    })();
+  </script>
+</body>
+</html>

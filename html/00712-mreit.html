@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚠️ 00712 陷阱：為何不適合一般投資人｜投資教學・指數學派</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --indigo-bg: #eef2ff;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 16px 38px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列 ===== */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.06rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #2563eb);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 900;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 9px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(220, 38, 38, 0.38);
+    }
+    .nav-links a.nav-quiz {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .nav-links a.nav-quiz:hover {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fef3c7;
+    }
+
+    /* ===== Hero 警示區塊 ===== */
+    .hero {
+      background: radial-gradient(circle at 84% 16%, rgba(220, 38, 38, 0.24), transparent 46%),
+                  radial-gradient(circle at 12% 88%, rgba(217, 119, 6, 0.2), transparent 46%),
+                  linear-gradient(135deg, #0f172a 0%, #1e1b2e 55%, #1e293b 100%);
+      color: #f8fafc;
+      padding: 44px 20px 52px;
+      border-bottom: 3px solid rgba(220, 38, 38, 0.55);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.94fr 1.16fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .warning-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #fecaca;
+      background: rgba(220, 38, 38, 0.24);
+      border: 1px solid rgba(248, 113, 113, 0.55);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      letter-spacing: 0.02em;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #fca5a5, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-verdict {
+      background: rgba(220, 38, 38, 0.16);
+      border-left: 4px solid #f87171;
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 0 0 18px;
+      font-size: 1rem;
+      color: #fee2e2;
+      font-weight: 600;
+    }
+    .hero-verdict strong {
+      color: #ffffff;
+    }
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .pillar-chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-top: 3px solid #f87171;
+      border-radius: 12px;
+      padding: 11px 12px;
+    }
+    .pillar-chip.amber-top { border-top-color: #fbbf24; }
+    .pillar-chip strong {
+      display: block;
+      font-size: 1.04rem;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+    .pillar-chip span {
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      line-height: 1.38;
+      display: block;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 11px 22px;
+      border-radius: 11px;
+      box-shadow: 0 8px 20px rgba(220, 38, 38, 0.36);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .hero-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(220, 38, 38, 0.48);
+    }
+    .hero-cta-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      padding: 11px 18px;
+      border-radius: 11px;
+      transition: background 0.18s ease;
+    }
+    .hero-cta-ghost:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+    .hero-visual {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== 主內容容器 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 34px 20px 60px;
+    }
+
+    /* 醒目警示橫幅 */
+    .alert-banner {
+      background: linear-gradient(135deg, #fef2f2 0%, #fffbeb 100%);
+      border: 2px solid #f87171;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .alert-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #dc2626, #d97706);
+      color: #ffffff;
+      font-size: 1.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+      box-shadow: 0 8px 18px rgba(220, 38, 38, 0.25);
+    }
+    .alert-banner h2 {
+      margin: 0 0 4px;
+      font-size: 1.24rem;
+      color: #991b1b;
+    }
+    .alert-banner p {
+      margin: 0;
+      color: #334155;
+      font-size: 0.98rem;
+    }
+
+    /* 頁面快速導覽列 */
+    .toc-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow);
+      align-items: center;
+    }
+    .toc-label {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .toc-bar a {
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy-3);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+    .toc-bar a:hover {
+      background: var(--coral-bg);
+      color: var(--coral);
+      border-color: #fca5a5;
+    }
+
+    /* 散戶三大迷思卡 */
+    .myth-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+    .myth-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--coral);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .myth-card.amber { border-top-color: var(--amber); }
+    .myth-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--coral);
+      background: var(--coral-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+    .myth-card.amber .myth-tag {
+      color: #b45309;
+      background: var(--amber-bg);
+    }
+    .myth-q {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0;
+      line-height: 1.38;
+    }
+    .myth-a {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      background: var(--surface-soft);
+      border-left: 3px solid var(--coral);
+      padding: 10px 12px;
+      border-radius: 8px;
+    }
+    .myth-card.amber .myth-a { border-left-color: var(--amber); }
+
+    /* 章節區塊 */
+    .section {
+      margin-bottom: 44px;
+    }
+    .section-head {
+      margin-bottom: 16px;
+    }
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--coral);
+      background: var(--coral-bg);
+      padding: 3px 11px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .section-kicker.amber {
+      color: #b45309;
+      background: var(--amber-bg);
+    }
+    .section-kicker.emerald {
+      color: #047857;
+      background: var(--emerald-bg);
+    }
+    .section-head h2 {
+      margin: 0 0 4px;
+      font-size: clamp(1.42rem, 2.2vw, 1.72rem);
+      color: var(--navy);
+      line-height: 1.28;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* 白色通用卡片 */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .card-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .card-title-row h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      color: var(--navy);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-coral   { background: var(--coral-bg);   color: var(--coral); }
+    .badge-amber   { background: var(--amber-bg);   color: #b45309; }
+    .badge-emerald { background: var(--emerald-bg); color: var(--emerald); }
+    .badge-blue    { background: var(--blue-bg);    color: var(--blue); }
+
+    /* SVG 容器 */
+    .svg-box {
+      width: 100%;
+      overflow-x: auto;
+    }
+    .svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 互動按鈕列 */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .ctrl-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--navy-2);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 8px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .ctrl-btn:hover {
+      border-color: #94a3b8;
+      background: #ffffff;
+    }
+    .ctrl-btn.is-active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+    }
+    .ctrl-btn.is-danger.is-active {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      border-color: #dc2626;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(220, 38, 38, 0.26);
+    }
+    .ctrl-btn.is-amber.is-active {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      border-color: #d97706;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(217, 119, 6, 0.26);
+    }
+    .ctrl-btn.is-emerald.is-active {
+      background: linear-gradient(135deg, #059669, #047857);
+      border-color: #059669;
+      color: #ffffff;
+    }
+
+    /* 滑桿控制面板 */
+    .slider-panel {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .slider-label {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 0.96rem;
+    }
+    .slider-wrap {
+      flex: 1;
+      min-width: 240px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .slider-wrap input[type="range"] {
+      flex: 1;
+      accent-color: var(--coral);
+      height: 8px;
+      cursor: pointer;
+    }
+    .slider-val {
+      min-width: 96px;
+      text-align: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    /* 大字數據指標卡 */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .kpi-grid-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .kpi-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 15px;
+    }
+    .kpi-box.coral { background: var(--coral-bg); border-color: #fecaca; }
+    .kpi-box.amber { background: var(--amber-bg); border-color: #fde68a; }
+    .kpi-box.emerald { background: var(--emerald-bg); border-color: #a7f3d0; }
+    .kpi-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .kpi-val {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .kpi-box.coral .kpi-val { color: #b91c1c; }
+    .kpi-box.amber .kpi-val { color: #b45309; }
+    .kpi-box.emerald .kpi-val { color: #047857; }
+    .kpi-desc {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      line-height: 1.42;
+    }
+
+    /* 一句話警示結論框 */
+    .callout {
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 16px;
+      font-size: 0.96rem;
+      line-height: 1.58;
+    }
+    .callout-coral {
+      background: var(--coral-bg);
+      border: 1px solid #fecaca;
+      border-left: 5px solid var(--coral);
+      color: #7f1d1d;
+    }
+    .callout-amber {
+      background: var(--amber-bg);
+      border: 1px solid #fde68a;
+      border-left: 5px solid var(--amber);
+      color: #78350f;
+    }
+    .callout-emerald {
+      background: var(--emerald-bg);
+      border: 1px solid #a7f3d0;
+      border-left: 5px solid var(--emerald);
+      color: #064e3b;
+    }
+
+    /* 短條列清單 */
+    .bullet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .bullet-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .bullet-item strong {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .bullet-item span {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      display: block;
+      line-height: 1.5;
+    }
+
+    /* 比較表格 */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-top: 18px;
+    }
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      font-size: 0.94rem;
+    }
+    .compare-table th,
+    .compare-table td {
+      padding: 13px 15px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    .compare-table thead th {
+      background: var(--navy);
+      color: #f8fafc;
+      font-weight: 800;
+      font-size: 0.98rem;
+    }
+    .compare-table thead th.th-coral { border-top: 4px solid #ef4444; }
+    .compare-table thead th.th-emerald { border-top: 4px solid #10b981; }
+    .compare-table tbody tr:nth-child(even) {
+      background: var(--surface-soft);
+    }
+    .compare-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .compare-table td:first-child {
+      font-weight: 800;
+      color: var(--navy);
+      width: 20%;
+      background: #f1f5f9;
+    }
+    .hl-coral   { color: #b91c1c; font-weight: 800; }
+    .hl-emerald { color: #047857; font-weight: 800; }
+    .hl-amber   { color: #b45309; font-weight: 800; }
+
+    /* 客觀平衡雙欄卡 */
+    .balance-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .balance-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .balance-card.coral-border { border-top: 5px solid var(--coral); }
+    .balance-card.amber-border { border-top: 5px solid var(--amber); }
+    .balance-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.14rem;
+      color: var(--navy);
+    }
+    .balance-card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+    }
+    .balance-card li {
+      margin-bottom: 8px;
+    }
+    .balance-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 參考來源清單 */
+    .sources-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .source-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 16px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.92rem;
+      font-weight: 700;
+      transition: all 0.16s ease;
+    }
+    .source-link:hover {
+      border-color: var(--blue);
+      background: var(--blue-bg);
+      color: var(--blue);
+    }
+    .source-link span.src-meta {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* 底部延伸導覽按鈕 */
+    .next-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+    .next-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      transition: transform 0.16s ease;
+    }
+    .next-btn:hover { transform: translateY(-2px); }
+    .next-btn.primary {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(16, 185, 129, 0.28);
+    }
+    .next-btn.secondary {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--navy);
+    }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 28px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-disclaimer {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .myth-grid { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi-grid-3 { grid-template-columns: 1fr; }
+      .bullet-grid { grid-template-columns: 1fr; }
+      .balance-grid { grid-template-columns: 1fr; }
+      .sources-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .hero-pillars { grid-template-columns: 1fr; }
+      .alert-banner { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 全站共用頂部導覽列（7 顆連結） -->
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">🏠 首頁</a>
+        <a href="00_invest-basics.html">00 投資是什麼</a>
+        <a href="01_john-bogle.html">01 約翰・伯格</a>
+        <a href="02_voo-vs-brkb.html">02 VOO vs BRK.B</a>
+        <a href="03_etf-compare.html">03 0050 / VOO / VT</a>
+        <a href="04_asset-allocation.html">04 資產配置</a>
+        <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="00712-mreit.html" class="active">⚠️ 00712 陷阱</a>
+        <a href="05_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero 警示主視覺 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="warning-pill">⚠️ 高度警語：不適合一般投資人</div>
+        <h1>00712 復華富時不動產<br><span>為何長期下跌的結構陷阱</span></h1>
+        <div class="hero-verdict">
+          <strong>開宗明義結論：這項投資不適合一般投資人，更絕不適合當作長期存股核心！</strong><br>
+          00712 不是買房子收租，而是高槓桿房貸債券套利工具；掛牌 20 元跌落個位數，是結構性磨損而非便宜打折。
+        </div>
+        <div class="hero-pillars">
+          <div class="pillar-chip">
+            <strong>6–9 倍高槓桿</strong>
+            <span>借短買長影子銀行</span>
+          </div>
+          <div class="pillar-chip amber-top">
+            <strong>升跌都吃虧</strong>
+            <span>負凸性雙向夾殺</span>
+          </div>
+          <div class="pillar-chip">
+            <strong>先扣 30% 稅</strong>
+            <span>高配息常吃本金</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="hero-cta" href="#sec-structure">看圖拆解四大陷阱 ↓</a>
+          <a class="hero-cta-ghost" href="#sec-simulator">操作升息／降息模擬器 →</a>
+        </div>
+      </div>
+
+      <!-- Hero SVG 警示視覺圖 -->
+      <div class="hero-visual" aria-label="00712 掛牌 20 元跌落個位數與結構警示圖">
+        <svg viewBox="0 0 560 375" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="hero-drop-fill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ef4444" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#ef4444" stop-opacity="0.02"/>
+            </linearGradient>
+            <linearGradient id="hero-warn-bar" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#dc2626"/>
+              <stop offset="100%" stop-color="#d97706"/>
+            </linearGradient>
+          </defs>
+
+          <rect x="0" y="0" width="560" height="375" rx="14" fill="#0b1220"/>
+
+          <!-- 頂部警示標籤 -->
+          <rect x="18" y="16" width="524" height="34" rx="8" fill="url(#hero-warn-bar)" fill-opacity="0.92"/>
+          <text x="280" y="38" fill="#ffffff" font-size="14" font-weight="800" text-anchor="middle">⚠️ 高度警語：名字有「不動產」，其實不是買房收租！</text>
+
+          <!-- 圖表標題 -->
+          <text x="24" y="74" fill="#f8fafc" font-size="16" font-weight="800">00712 結構性下墜示意：掛牌 20 元 → 跌落個位數</text>
+          <text x="24" y="94" fill="#94a3b8" font-size="12.5">2017/08 掛牌上市｜每次危機被迫砍倉，淨值斷層難以回到原點</text>
+
+          <!-- 網格線與 Y 軸價位 -->
+          <g stroke="#1e293b" stroke-width="1">
+            <line x1="60" y1="116" x2="532" y2="116"/>
+            <line x1="60" y1="164" x2="532" y2="164"/>
+            <line x1="60" y1="212" x2="532" y2="212"/>
+            <line x1="60" y1="256" x2="532" y2="256"/>
+          </g>
+          <text x="52" y="121" fill="#cbd5e1" font-size="12.5" font-weight="700" text-anchor="end">20 元</text>
+          <text x="52" y="169" fill="#94a3b8" font-size="12.5" text-anchor="end">15 元</text>
+          <text x="52" y="217" fill="#94a3b8" font-size="12.5" text-anchor="end">10 元</text>
+          <text x="52" y="260" fill="#fca5a5" font-size="12.5" font-weight="700" text-anchor="end">6 元</text>
+
+          <!-- 10 元個位數警戒線 -->
+          <line x1="60" y1="212" x2="532" y2="212" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6 5"/>
+          <text x="66" y="204" fill="#fde68a" font-size="12.5" font-weight="700" text-anchor="start">10 元個位數警戒線</text>
+
+          <!-- 危機衝擊區標示 -->
+          <rect x="194" y="106" width="54" height="154" fill="#ef4444" fill-opacity="0.14" rx="4"/>
+          <rect x="336" y="106" width="70" height="154" fill="#f59e0b" fill-opacity="0.14" rx="4"/>
+
+          <!-- 股價結構下墜路徑（示意歷史區間：20 -> ~17 -> 2020 重挫 -> ~11-12 -> 2022-23 升息 -> 6.7-9 區間） -->
+          <path d="M68,118 L145,134 L196,138 L224,228 L272,196 L336,204 L388,236 L448,232 L522,248 L522,256 L68,256 Z" fill="url(#hero-drop-fill)"/>
+          <path d="M68,118 L145,134 L196,138 L224,228 L272,196 L336,204 L388,236 L448,232 L522,248" fill="none" stroke="#f87171" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+
+          <!-- 關鍵節點 -->
+          <circle cx="68" cy="118" r="5.5" fill="#fde68a"/>
+          <rect x="76" y="102" width="126" height="24" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="1"/>
+          <text x="139" y="118" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">2017 掛牌 20元</text>
+
+          <circle cx="224" cy="228" r="5.5" fill="#ef4444"/>
+          <text x="224" y="276" fill="#fca5a5" font-size="12.5" font-weight="800" text-anchor="middle">2020 疫情斷層</text>
+
+          <circle cx="388" cy="236" r="5.5" fill="#f59e0b"/>
+          <text x="372" y="276" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">2022–23 暴力升息</text>
+
+          <circle cx="522" cy="248" r="6" fill="#ef4444" stroke="#ffffff" stroke-width="1.5"/>
+          <line x1="522" y1="176" x2="522" y2="239" stroke="#f87171" stroke-width="1.4" stroke-dasharray="3 3"/>
+          <rect x="382" y="144" width="152" height="30" rx="7" fill="#7f1d1d" stroke="#f87171" stroke-width="1.2"/>
+          <text x="458" y="164" fill="#ffffff" font-size="12.5" font-weight="800" text-anchor="middle">個位數（約 6.7–9元）</text>
+
+          <!-- 底部三欄警示對照 -->
+          <g transform="translate(18, 294)">
+            <rect x="0" y="0" width="166" height="64" rx="10" fill="#1b1420" stroke="#ef4444" stroke-opacity="0.65"/>
+            <text x="83" y="27" fill="#fca5a5" font-size="13.5" font-weight="800" text-anchor="middle">❌ 不是實體房東</text>
+            <text x="83" y="48" fill="#e2e8f0" font-size="12.5" text-anchor="middle">買的是房貸債券</text>
+
+            <rect x="179" y="0" width="166" height="64" rx="10" fill="#1f1b13" stroke="#f59e0b" stroke-opacity="0.65"/>
+            <text x="262" y="27" fill="#fde68a" font-size="13.5" font-weight="800" text-anchor="middle">⚠️ 6–9 倍高槓桿</text>
+            <text x="262" y="48" fill="#e2e8f0" font-size="12.5" text-anchor="middle">遇危機砍倉回不來</text>
+
+            <rect x="358" y="0" width="166" height="64" rx="10" fill="#1b1420" stroke="#ef4444" stroke-opacity="0.65"/>
+            <text x="441" y="27" fill="#fca5a5" font-size="13.5" font-weight="800" text-anchor="middle">💸 高息 ≠ 賺錢</text>
+            <text x="441" y="48" fill="#e2e8f0" font-size="12.5" text-anchor="middle">加回配息總報酬仍常負</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 頂部強烈警示橫幅 -->
+    <div class="alert-banner" role="alert">
+      <div class="alert-icon">!</div>
+      <div>
+        <h2>給一般投資人的第一句話：請勿把 00712 當作存股核心或高股息退休標的</h2>
+        <p>00712 追蹤美國抵押權型不動產投資信託（<strong>mREITs</strong>），本質是高度依賴利率利差的<strong>高槓桿金融工具</strong>。它沒有企業盈餘複利成長，對多數散戶來說，領到的配息往往彌補不了長期淨值縮水與 30% 美股息稅損。</p>
+      </div>
+    </div>
+
+    <!-- 快速導覽列 -->
+    <div class="toc-bar" aria-label="本頁章節快速導覽">
+      <span class="toc-label">本頁重點：</span>
+      <a href="#sec-myths">破除三大迷思</a>
+      <a href="#sec-structure">① 不是買房收租</a>
+      <a href="#sec-simulator">② 升息降息雙向夾殺</a>
+      <a href="#sec-dividend">③ 高配息＆30% 稅費漏斗</a>
+      <a href="#sec-checklist">④ 為何不適合一般人</a>
+      <a href="#sec-sources">參考資料</a>
+    </div>
+
+    <!-- 破除散戶三大迷思 -->
+    <section id="sec-myths" class="section">
+      <div class="section-head">
+        <span class="section-kicker">散戶最常踩雷的三個誤解</span>
+        <h2>先破除三大迷思：別被名稱、低股價和高殖利率騙了</h2>
+        <p>多數人買進 00712 都是從這三個直覺開始，但背後的金融結構剛好完全相反。</p>
+      </div>
+
+      <div class="myth-grid">
+        <div class="myth-card">
+          <span class="myth-tag">迷思 1・望文生義</span>
+          <h3 class="myth-q">「買 00712 就是在美國當包租公收房租？」</h3>
+          <p class="myth-a"><strong>錯！</strong>它買的是 <strong>mREITs（抵押權型）</strong>，完全不買實體大樓，而是借短期資金去買長天期房貸債券（MBS）賺利差。</p>
+        </div>
+
+        <div class="myth-card amber">
+          <span class="myth-tag">迷思 2・錨定低價</span>
+          <h3 class="myth-q">「股價從 20 元跌到個位數，現在買超便宜？」</h3>
+          <p class="myth-a"><strong>錯！</strong>低股價不是打折促銷，而是高槓桿在危機被迫砍倉、加上高配息不留盈餘，造成的<strong>結構性淨值失血</strong>。</p>
+        </div>
+
+        <div class="myth-card">
+          <span class="myth-tag">迷思 3・配息幻覺</span>
+          <h3 class="myth-q">「季配息、帳面殖利率好高，放著穩穩領息？」</h3>
+          <p class="myth-a"><strong>錯！</strong>美股息先被扣 <strong>30% 預扣稅</strong>，再扣經理保管費，配息還可能含<strong>收益平準金（拿回自己本金）</strong>，含息總報酬常為負。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節 1：圖表 1 Equity REITs vs mREITs 結構對比 -->
+    <section id="sec-structure" class="section">
+      <div class="section-head">
+        <span class="section-kicker">原因一・本質真相</span>
+        <h2>Equity REITs（實體房東）vs mREITs（00712 影子銀行）</h2>
+        <p>一字之差，天壤之別！點選按鈕可單獨聚焦兩種模式的資金流向。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title-row">
+          <h3>圖解：為何 00712 是「6–9 倍高槓桿影子銀行」而非房東</h3>
+          <span class="badge badge-coral">00712 追蹤 FTSE NAREIT Mortgage REITs Index</span>
+        </div>
+
+        <div class="btn-row" role="group" aria-label="切換結構對比檢視模式">
+          <button type="button" class="ctrl-btn is-active" data-struct="both">🔍 雙邊完整對比</button>
+          <button type="button" class="ctrl-btn is-emerald" data-struct="equity">🏢 只看 Equity REITs（真房東）</button>
+          <button type="button" class="ctrl-btn is-danger" data-struct="mreit">⚠️ 只看 mREITs（00712 本質）</button>
+        </div>
+
+        <div class="svg-box">
+          <svg id="svg-structure" viewBox="0 0 980 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Equity REITs 實體房東與 mREITs 影子銀行結構對比圖">
+            <rect x="0" y="0" width="980" height="430" rx="14" fill="#f8fafc"/>
+
+            <!-- 左側：Equity REITs（真房東） -->
+            <g id="group-equity" style="transition: opacity 0.25s ease;">
+              <rect x="18" y="18" width="456" height="394" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+              <rect x="18" y="18" width="456" height="50" rx="14" fill="#059669"/>
+              <rect x="18" y="54" width="456" height="14" fill="#059669"/>
+              <text x="246" y="49" fill="#ffffff" font-size="17" font-weight="800" text-anchor="middle">🏢 Equity REITs（權益型・真房東）</text>
+
+              <!-- 步驟 1 -->
+              <rect x="44" y="88" width="404" height="66" rx="11" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+              <text x="64" y="114" fill="#047857" font-size="14.5" font-weight="800">① 買下實體不動產</text>
+              <text x="64" y="138" fill="#334155" font-size="13.5">商辦大樓、物流倉儲、資料中心、百貨商場</text>
+
+              <!-- 箭頭 1->2 -->
+              <line x1="246" y1="154" x2="246" y2="178" stroke="#059669" stroke-width="2.5"/>
+              <polygon points="246,184 239,174 253,174" fill="#059669"/>
+
+              <!-- 步驟 2 -->
+              <rect x="44" y="184" width="404" height="66" rx="11" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.5"/>
+              <text x="64" y="210" fill="#047857" font-size="14.5" font-weight="800">② 向企業與房客收取租金</text>
+              <text x="64" y="234" fill="#334155" font-size="13.5">租金可隨通膨調漲，現金流具實體資產支撐</text>
+
+              <!-- 箭頭 2->3 -->
+              <line x1="246" y1="250" x2="246" y2="274" stroke="#059669" stroke-width="2.5"/>
+              <polygon points="246,280 239,270 253,270" fill="#059669"/>
+
+              <!-- 步驟 3 -->
+              <rect x="44" y="280" width="404" height="58" rx="11" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
+              <text x="246" y="305" fill="#065f46" font-size="14.5" font-weight="800" text-anchor="middle">✅ 報酬來源：穩定租金 ＋ 房地產長期增值</text>
+              <text x="246" y="326" fill="#047857" font-size="13" text-anchor="middle">槓桿溫和（通常 &lt; 1 倍），長期具抗通膨體質</text>
+
+              <!-- 底部標記 -->
+              <text x="246" y="376" fill="#065f46" font-size="13.5" font-weight="800" text-anchor="middle">代表標的例：美國 VNQ 等權益型不動產 ETF</text>
+              <text x="246" y="396" fill="#475569" font-size="12.5" text-anchor="middle">（這才是大多數散戶腦中以為的 REITs）</text>
+            </g>
+
+            <!-- 中間 VS 徽章 -->
+            <circle cx="490" cy="215" r="24" fill="#0f172a"/>
+            <text x="490" y="221" fill="#fde68a" font-size="15" font-weight="900" text-anchor="middle">VS</text>
+
+            <!-- 右側：mREITs（00712 影子銀行） -->
+            <g id="group-mreit" style="transition: opacity 0.25s ease;">
+              <rect x="506" y="18" width="456" height="394" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+              <rect x="506" y="18" width="456" height="50" rx="14" fill="#dc2626"/>
+              <rect x="506" y="54" width="456" height="14" fill="#dc2626"/>
+              <text x="734" y="49" fill="#ffffff" font-size="17" font-weight="800" text-anchor="middle">🏦 mREITs（00712・高槓桿影子銀行）</text>
+
+              <!-- 步驟 1：借短資＋高槓桿 -->
+              <rect x="532" y="88" width="404" height="66" rx="11" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+              <text x="552" y="114" fill="#b91c1c" font-size="14.5" font-weight="800">① 借「短期低利資金」＋放大 6–9 倍槓桿</text>
+              <text x="552" y="138" fill="#334155" font-size="13.5">1 元本金借 5–8 元短期融資（附買回協議 Repo）</text>
+
+              <!-- 箭頭 1->2 -->
+              <line x1="734" y1="154" x2="734" y2="178" stroke="#dc2626" stroke-width="2.5"/>
+              <polygon points="734,184 727,174 741,174" fill="#dc2626"/>
+
+              <!-- 步驟 2：買長債 MBS -->
+              <rect x="532" y="184" width="404" height="66" rx="11" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+              <text x="552" y="210" fill="#b91c1c" font-size="14.5" font-weight="800">② 買進「長天期房貸債券（MBS）」</text>
+              <text x="552" y="234" fill="#334155" font-size="13.5">完全不買實體房子！只持有美國房貸打包成的債券</text>
+
+              <!-- 箭頭 2->3 -->
+              <line x1="734" y1="250" x2="734" y2="274" stroke="#dc2626" stroke-width="2.5"/>
+              <polygon points="734,280 727,270 741,270" fill="#dc2626"/>
+
+              <!-- 步驟 3：賺利差但也扛劇烈風險 -->
+              <rect x="532" y="280" width="404" height="58" rx="11" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+              <text x="734" y="305" fill="#991b1b" font-size="14.5" font-weight="800" text-anchor="middle">⚠️ 報酬來源：長短利率「利差」× 高倍數槓桿</text>
+              <text x="734" y="326" fill="#b91c1c" font-size="13" text-anchor="middle">一遇升息或流動性危機，立刻面臨追繳與砍倉！</text>
+
+              <!-- 底部標記 -->
+              <text x="734" y="376" fill="#991b1b" font-size="13.5" font-weight="800" text-anchor="middle">00712 核心成分股：NLY、AGNC 等美國 mREITs</text>
+              <text x="734" y="396" fill="#475569" font-size="12.5" text-anchor="middle">（前兩大持股合計常高達 35%–45% 以上）</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="kpi-grid kpi-grid-3">
+          <div class="kpi-box">
+            <div class="kpi-label">掛牌日期與發行價</div>
+            <div class="kpi-val">2017/08・20 元</div>
+            <div class="kpi-desc">2017/08/21 掛牌，近年多在個位數（約 6.7–9 元）徘徊。</div>
+          </div>
+          <div class="kpi-box coral">
+            <div class="kpi-label">底層公司典型槓桿</div>
+            <div class="kpi-val">6 ～ 9 倍</div>
+            <div class="kpi-desc">靠高槓桿把微薄的債券利差放大成帳面高配息。</div>
+          </div>
+          <div class="kpi-box amber">
+            <div class="kpi-label">內扣費率結構</div>
+            <div class="kpi-val">經理費 0.25–0.35%</div>
+            <div class="kpi-desc">加保管費 0.08–0.16% 與雜費，年總費用約 0.44%–0.9%。</div>
+          </div>
+        </div>
+
+        <div class="callout callout-coral">
+          <strong>一句話警示結論：</strong>買 00712 不是當房東，而是把錢交給借 6–9 倍短債買長債的「影子銀行」；只要金融市場劇烈震盪，被迫低價砍倉的本金就永遠回不來。
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節 2：圖表 2 互動式「升息／降息雙向夾殺（負凸性）模擬器」 -->
+    <section id="sec-simulator" class="section">
+      <div class="section-head">
+        <span class="section-kicker amber">原因二・負凸性陷阱</span>
+        <h2>升息重挫、降息也救不了：互動式「雙向夾殺」模擬器</h2>
+        <p>點選下方三種真實市場情境，或左右拖動利率滑桿，親眼看懂 mREITs「虧無下限、賺有天花板」的不對稱損益曲線。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title-row">
+          <h3>互動模擬：利率變動對 mREITs 淨值的非對稱衝擊</h3>
+          <span class="badge badge-amber" id="sim-mode-badge">當前情境：暴力升息</span>
+        </div>
+
+        <!-- 三個一鍵情境按鈕 -->
+        <div class="btn-row" role="group" aria-label="市場利率情境一鍵切換">
+          <button type="button" class="ctrl-btn is-danger is-active" id="btn-hike" data-preset="hike">📈 暴力升息（成本飆升＋債價重挫）</button>
+          <button type="button" class="ctrl-btn is-amber" id="btn-cut" data-preset="cut">📉 利率大降（屋主提前還款再融資）</button>
+          <button type="button" class="ctrl-btn is-danger" id="btn-crisis" data-preset="crisis">🌊 金融危機（被迫砍倉永久失血）</button>
+        </div>
+
+        <!-- 利率變動滑桿 -->
+        <div class="slider-panel">
+          <div class="slider-label">美國基準利率變動（Δr）：</div>
+          <div class="slider-wrap">
+            <span style="font-size:0.84rem; font-weight:700; color:#b45309;">-3.0% 降息</span>
+            <input type="range" id="rate-slider" min="-3.0" max="4.0" step="0.25" value="3.0" aria-label="美國基準利率變動滑桿">
+            <span style="font-size:0.84rem; font-weight:700; color:#b91c1c;">+4.0% 升息</span>
+          </div>
+          <div class="slider-val" id="rate-readout">+3.00%</div>
+        </div>
+
+        <!-- 互動 SVG 曲線圖 -->
+        <div class="svg-box">
+          <svg id="svg-convexity" viewBox="0 0 980 415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mREITs 負凸性不對稱損益曲線模擬圖">
+            <defs>
+              <linearGradient id="loss-zone" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ef4444" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="#ef4444" stop-opacity="0.03"/>
+              </linearGradient>
+              <linearGradient id="cap-zone" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.03"/>
+              </linearGradient>
+            </defs>
+
+            <rect x="0" y="0" width="980" height="415" rx="14" fill="#0b1220"/>
+
+            <!-- 區域底色：左降息天花板區 / 右升息重傷區 -->
+            <!-- Plot area: X from 90 to 920 (width 830, -3.0% to +4.0%, range=7.0%, zero at 90 + 3/7*830 = 445.7) -->
+            <!-- Plot Y: 62 to 342 (height 280, +30% at 62, 0% at 155, -60% at 342) -->
+            <rect x="90" y="62" width="356" height="280" fill="url(#cap-zone)"/>
+            <rect x="446" y="62" width="474" height="280" fill="url(#loss-zone)"/>
+
+            <!-- 水平網格線與 Y 軸刻度 -->
+            <g stroke="#1e293b" stroke-width="1">
+              <line x1="90" y1="62" x2="920" y2="62"/>
+              <line x1="90" y1="109" x2="920" y2="109"/>
+              <line x1="90" y1="155" x2="920" y2="155"/>
+              <line x1="90" y1="202" x2="920" y2="202"/>
+              <line x1="90" y1="248" x2="920" y2="248"/>
+              <line x1="90" y1="295" x2="920" y2="295"/>
+              <line x1="90" y1="342" x2="920" y2="342"/>
+            </g>
+
+            <!-- 零軸強調 -->
+            <line x1="90" y1="155" x2="920" y2="155" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/>
+            <line x1="446" y1="62" x2="446" y2="342" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/>
+
+            <!-- Y 軸數字 -->
+            <text x="80" y="67" fill="#6ee7b7" font-size="13" font-weight="700" text-anchor="end">+30%</text>
+            <text x="80" y="114" fill="#a7f3d0" font-size="13" text-anchor="end">+15%</text>
+            <text x="80" y="160" fill="#f8fafc" font-size="13" font-weight="800" text-anchor="end">0%</text>
+            <text x="80" y="207" fill="#fca5a5" font-size="13" text-anchor="end">-15%</text>
+            <text x="80" y="253" fill="#fca5a5" font-size="13" text-anchor="end">-30%</text>
+            <text x="80" y="300" fill="#f87171" font-size="13" text-anchor="end">-45%</text>
+            <text x="80" y="346" fill="#ef4444" font-size="13" font-weight="700" text-anchor="end">-60%</text>
+
+            <!-- X 軸刻度 -->
+            <text x="90" y="366" fill="#fde68a" font-size="13" font-weight="700" text-anchor="middle">-3.0%</text>
+            <text x="209" y="366" fill="#cbd5e1" font-size="13" text-anchor="middle">-2.0%</text>
+            <text x="327" y="366" fill="#cbd5e1" font-size="13" text-anchor="middle">-1.0%</text>
+            <text x="446" y="366" fill="#ffffff" font-size="13" font-weight="800" text-anchor="middle">0%（不變）</text>
+            <text x="564" y="366" fill="#cbd5e1" font-size="13" text-anchor="middle">+1.0%</text>
+            <text x="683" y="366" fill="#cbd5e1" font-size="13" text-anchor="middle">+2.0%</text>
+            <text x="801" y="366" fill="#fca5a5" font-size="13" text-anchor="middle">+3.0%</text>
+            <text x="920" y="366" fill="#ef4444" font-size="13" font-weight="700" text-anchor="middle">+4.0%</text>
+
+            <text x="505" y="396" fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">← 利率下降（降息再融資區）｜ 利率變動幅度（Δr） ｜ 利率上升（高槓桿重傷區）→</text>
+
+            <!-- 圖表上方區塊標題 -->
+            <text x="110" y="38" fill="#fde68a" font-size="14" font-weight="800">📉 降息天花板：屋主提前還款，漲幅受限</text>
+            <text x="905" y="38" fill="#fca5a5" font-size="14" font-weight="800" text-anchor="end">📈 升息重傷區：借款變貴＋債價崩跌</text>
+
+            <!-- 一般無提前還款債券對稱參考線（虛線） -->
+            <path id="ref-bond-path" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="7 6" opacity="0.75"/>
+            <text x="108" y="84" fill="#93c5fd" font-size="12.5" font-weight="700">--- 一般長債理論線（降息無天花板）</text>
+
+            <!-- 金融危機強制砍倉斷層線（僅危機模式顯示） -->
+            <path id="crisis-path" fill="none" stroke="#f43f5e" stroke-width="3.2" stroke-dasharray="8 5" opacity="0"/>
+            <g id="crisis-banner" opacity="0">
+              <rect x="498" y="88" width="398" height="54" rx="10" fill="#7f1d1d" fill-opacity="0.92" stroke="#fda4af" stroke-width="1.4"/>
+              <text x="697" y="111" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle">🌊 2008 / 2020 流動性枯竭：強制降槓桿砍倉</text>
+              <text x="697" y="131" fill="#fecaca" font-size="12.5" text-anchor="middle">就算事後大幅降息，已被低價賣出的本金也永遠回不來！</text>
+            </g>
+
+            <!-- mREITs 負凸性主曲線（JS 動態生成） -->
+            <path id="mreit-curve-path" fill="none" stroke="#fbbf24" stroke-width="4.2" stroke-linecap="round"/>
+
+            <!-- 動態指示線與標記點 -->
+            <line id="sim-guide-x" x1="801" y1="62" x2="801" y2="342" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4" opacity="0.65"/>
+            <circle id="sim-dot" cx="801" cy="276" r="8" fill="#ef4444" stroke="#ffffff" stroke-width="2.5"/>
+
+            <!-- 動態浮動提示框 -->
+            <g id="sim-tooltip" transform="translate(590, 214)">
+              <rect x="0" y="0" width="206" height="58" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+              <text id="tip-line1" x="103" y="24" fill="#fde68a" font-size="13.5" font-weight="800" text-anchor="middle">Δr = +3.00%</text>
+              <text id="tip-line2" x="103" y="45" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">淨值衝擊：約 -40%</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 動態讀數卡片 -->
+        <div class="kpi-grid">
+          <div class="kpi-box coral" id="kpi-nav-box">
+            <div class="kpi-label">模擬 mREITs 淨值變動</div>
+            <div class="kpi-val" id="kpi-nav-val">-40.5%</div>
+            <div class="kpi-desc" id="kpi-nav-desc">高槓桿放大債券跌價與利差縮水。</div>
+          </div>
+          <div class="kpi-box amber">
+            <div class="kpi-label">短期融資（Repo）成本</div>
+            <div class="kpi-val" id="kpi-cost-val">大幅飆升</div>
+            <div class="kpi-desc" id="kpi-cost-desc">借錢買債的利息支出暴增，直接壓縮利差。</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">屋主提前還款（再融資）</div>
+            <div class="kpi-val" id="kpi-prepay-val">偏低</div>
+            <div class="kpi-desc" id="kpi-prepay-desc">升息時屋主不願轉貸，但低利舊債市價重挫。</div>
+          </div>
+          <div class="kpi-box coral" id="kpi-diag-box">
+            <div class="kpi-label">長期結構診斷</div>
+            <div class="kpi-val" id="kpi-diag-val">嚴重失血</div>
+            <div class="kpi-desc" id="kpi-diag-desc">淨值重傷後，未來生息基數跟著永久縮小。</div>
+          </div>
+        </div>
+
+        <div class="callout callout-amber" id="sim-callout">
+          <strong>結構真相（負凸性）：</strong>升息時，短期借款成本飆升、手上的長天期房貸債同步重挫；降息時，美國屋主立刻轉貸提前還掉高利房貸，mREITs 只能被迫換買低利新債。結果就是<strong>「升息虧得多、降息賺得有限」</strong>，每走完一次利率循環，淨值就矮一截！
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節 3：圖表 3 高配息的幻覺——左手換右手＆30% 稅費漏斗 -->
+    <section id="sec-dividend" class="section">
+      <div class="section-head">
+        <span class="section-kicker">原因三＆四・高息幻覺</span>
+        <h2>「高配息的幻覺」：左手換右手＆ 30% 稅費漏斗圖</h2>
+        <p>帳面殖利率動輒 8%–12%，為什麼實際口袋與總報酬卻常常失望？點選下方試算條件，看懂每一層流失！</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title-row">
+          <h3>拆解：每 100 萬元投入 00712 的配息與本金流向</h3>
+          <span class="badge badge-coral">美國法規強制配出 ≥ 90% 收益</span>
+        </div>
+
+        <div class="btn-row" role="group" aria-label="切換帳面年化殖利率假設">
+          <button type="button" class="ctrl-btn" data-yield="8">假設帳面殖利率 8%</button>
+          <button type="button" class="ctrl-btn is-danger is-active" data-yield="10">假設帳面殖利率 10%（常見情境）</button>
+          <button type="button" class="ctrl-btn" data-yield="12">假設帳面殖利率 12%（高息誘因）</button>
+        </div>
+
+        <div class="svg-box">
+          <svg id="svg-funnel" viewBox="0 0 980 415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="00712 高配息 30% 美國預扣稅、內扣費與本金縮水漏斗圖">
+            <rect x="0" y="0" width="980" height="415" rx="14" fill="#f8fafc"/>
+
+            <!-- 頂部說明條 -->
+            <rect x="20" y="18" width="940" height="42" rx="10" fill="#0f172a"/>
+            <text id="funnel-title" x="490" y="44" fill="#fde68a" font-size="15" font-weight="800" text-anchor="middle">投入 100 萬元｜帳面年配息 100,000 元（10%）→ 層層扣除後真相</text>
+
+            <!-- 步驟 1：帳面配息 -->
+            <text x="28" y="102" fill="#0f172a" font-size="14.5" font-weight="800">① 帳面配息（無保留盈餘）</text>
+            <text x="28" y="122" fill="#64748b" font-size="12.5">美規定配 ≥90%，公司不留錢成長</text>
+            <rect x="280" y="80" width="520" height="48" rx="10" fill="#2563eb"/>
+            <text id="bar1-txt" x="540" y="110" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">100,000 元（100%）</text>
+            <text id="bar1-sub" x="816" y="110" fill="#1e40af" font-size="13.5" font-weight="800">帳面看起來很甜</text>
+
+            <!-- 步驟 2：扣 30% 美國預扣稅 -->
+            <text x="28" y="174" fill="#b91c1c" font-size="14.5" font-weight="800">② 美國股息預扣稅 -30%</text>
+            <text x="28" y="194" fill="#64748b" font-size="12.5">美國源頭直接扣走，台股散戶退不回</text>
+            <rect x="280" y="152" width="364" height="48" rx="10" fill="#3b82f6"/>
+            <rect x="644" y="152" width="156" height="48" rx="10" fill="#fee2e2" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="5 3"/>
+            <text id="bar2-keep" x="462" y="182" fill="#ffffff" font-size="15" font-weight="800" text-anchor="middle">剩 70,000 元（70%）</text>
+            <text id="bar2-loss" x="722" y="182" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">-30,000 元稅</text>
+            <text x="816" y="182" fill="#b91c1c" font-size="13.5" font-weight="800">第一刀直接砍三成</text>
+
+            <!-- 步驟 3：再扣經理＋保管＋雜費 -->
+            <text x="28" y="246" fill="#b45309" font-size="14.5" font-weight="800">③ 經理費與內扣雜費</text>
+            <text x="28" y="266" fill="#64748b" font-size="12.5">總費用約 0.44%–0.9%（以 0.65% 估）</text>
+            <rect x="280" y="224" width="330" height="48" rx="10" fill="#0ea5e9"/>
+            <rect x="610" y="224" width="34" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+            <rect x="652" y="232" width="148" height="32" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+            <text id="bar3-keep" x="445" y="254" fill="#ffffff" font-size="15" font-weight="800" text-anchor="middle">實質淨息約 63,500 元</text>
+            <text id="bar3-loss" x="726" y="253" fill="#b45309" font-size="13" font-weight="800" text-anchor="middle">內扣 -6,500 元／年</text>
+            <text x="816" y="254" fill="#b45309" font-size="13.5" font-weight="800">淨值天天被微幅扣血</text>
+
+            <!-- 步驟 4：收益平準金＋本金（淨值）縮水警示 -->
+            <text x="28" y="318" fill="#7f1d1d" font-size="14.5" font-weight="800">④ 平準金＆淨值縮水</text>
+            <text x="28" y="338" fill="#64748b" font-size="12.5">若含平準金＝拿回自己本金</text>
+            <rect x="280" y="296" width="520" height="54" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+            <text id="bar4-txt" x="540" y="320" fill="#991b1b" font-size="14.5" font-weight="800" text-anchor="middle">⚠️ 若當年股價下跌 10%～20%（-10萬～-20萬元）</text>
+            <text id="bar4-sub" x="540" y="341" fill="#7f1d1d" font-size="13.5" font-weight="700" text-anchor="middle">實拿 6.35 萬配息 − 15 萬價差虧損 ＝ 含息總報酬仍為負！</text>
+            <text x="816" y="329" fill="#991b1b" font-size="13.5" font-weight="800">賺了股息、賠了本金</text>
+
+            <!-- 底部註記 -->
+            <text x="490" y="392" fill="#475569" font-size="13" text-anchor="middle">※ 教學拆解示意：實際稅費、收益平準金比例與含息總報酬依各年度投信公告與市場走勢為準。</text>
+          </svg>
+        </div>
+
+        <div class="bullet-grid">
+          <div class="bullet-item">
+            <strong>1. 強制配 90% ＝ 沒錢長大</strong>
+            <span>美國 REITs 享有公司免稅優惠的代價，就是必須把 ≥ 90% 應稅收益配出，無法像一般企業把盈餘再投資擴大事業。</span>
+          </div>
+          <div class="bullet-item">
+            <strong>2. 收益平準金 ＝ 左手換右手</strong>
+            <span>當大量資金湧入或息收不足時，配息來源可能包含「收益平準金」，實質上是把你剛投入的本金切一塊發還給你。</span>
+          </div>
+          <div class="bullet-item">
+            <strong>3. 30% 稅損是永遠的硬傷</strong>
+            <span>殖利率越高、被美國預扣 30% 的金額就越痛；帳面 10% 先蒸發 3%，還沒算內扣費與淨值波動就先輸在起跑點。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 章節 4：圖表 4 為什麼不適合一般人？風險檢核紅綠燈 ＋ 對照表 -->
+    <section id="sec-checklist" class="section">
+      <div class="section-head">
+        <span class="section-kicker emerald">最終判斷與正確替代方案</span>
+        <h2>為什麼不適合一般人？風險紅綠燈 ＆ 與大盤指數完整對照</h2>
+        <p>客觀看待 00712 的定位：它不是「一定必賠」，但對絕大多數一般投資人來說，它是一場勝率極低的逆風局。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title-row">
+          <h3>圖解：一般投資人風險檢核紅綠燈（五項關鍵體檢）</h3>
+          <span class="badge badge-coral">4 顆紅燈・1 顆黃燈・0 顆綠燈</span>
+        </div>
+
+        <!-- SVG 4：風險檢核紅綠燈圖解 -->
+        <div class="svg-box">
+          <svg viewBox="0 0 980 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="00712 風險檢核五項紅綠燈圖解">
+            <rect x="0" y="0" width="980" height="330" rx="14" fill="#0b1220"/>
+            <text x="28" y="38" fill="#f8fafc" font-size="16.5" font-weight="800">00712 投資體檢表：一般人為何應該避開？</text>
+            <text x="952" y="38" fill="#fca5a5" font-size="13.5" font-weight="800" text-anchor="end">綜合評級：⚠️ 不適合一般投資人長期存股</text>
+
+            <!-- 卡片 1：紅燈 -->
+            <g transform="translate(24, 58)">
+              <rect width="176" height="248" rx="12" fill="#171923" stroke="#ef4444" stroke-width="1.8"/>
+              <rect x="46" y="18" width="84" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+              <circle cx="64" cy="35" r="9" fill="#ef4444"/>
+              <circle cx="88" cy="35" r="7" fill="#334155"/>
+              <circle cx="112" cy="35" r="7" fill="#334155"/>
+              <text x="88" y="76" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">🔴 紅燈・危險</text>
+              <text x="88" y="106" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">長期淨值成長</text>
+              <line x1="22" y1="122" x2="154" y2="122" stroke="#334155"/>
+              <text x="88" y="148" fill="#cbd5e1" font-size="13" text-anchor="middle">強制配 ≥90%</text>
+              <text x="88" y="170" fill="#cbd5e1" font-size="13" text-anchor="middle">無保留盈餘成長</text>
+              <text x="88" y="192" fill="#cbd5e1" font-size="13" text-anchor="middle">負凸性長期磨損</text>
+              <text x="88" y="228" fill="#f87171" font-size="13" font-weight="800" text-anchor="middle">20元 → 個位數</text>
+            </g>
+
+            <!-- 卡片 2：紅燈 -->
+            <g transform="translate(213, 58)">
+              <rect width="176" height="248" rx="12" fill="#171923" stroke="#ef4444" stroke-width="1.8"/>
+              <rect x="46" y="18" width="84" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+              <circle cx="64" cy="35" r="9" fill="#ef4444"/>
+              <circle cx="88" cy="35" r="7" fill="#334155"/>
+              <circle cx="112" cy="35" r="7" fill="#334155"/>
+              <text x="88" y="76" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">🔴 紅燈・高危</text>
+              <text x="88" y="106" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">槓桿與砍倉風險</text>
+              <line x1="22" y1="122" x2="154" y2="122" stroke="#334155"/>
+              <text x="88" y="148" fill="#cbd5e1" font-size="13" text-anchor="middle">6–9 倍高倍槓桿</text>
+              <text x="88" y="170" fill="#cbd5e1" font-size="13" text-anchor="middle">遇金融危機追繳</text>
+              <text x="88" y="192" fill="#cbd5e1" font-size="13" text-anchor="middle">被迫低價賣出</text>
+              <text x="88" y="228" fill="#f87171" font-size="13" font-weight="800" text-anchor="middle">本金永久失血</text>
+            </g>
+
+            <!-- 卡片 3：紅燈 -->
+            <g transform="translate(402, 58)">
+              <rect width="176" height="248" rx="12" fill="#171923" stroke="#ef4444" stroke-width="1.8"/>
+              <rect x="46" y="18" width="84" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+              <circle cx="64" cy="35" r="9" fill="#ef4444"/>
+              <circle cx="88" cy="35" r="7" fill="#334155"/>
+              <circle cx="112" cy="35" r="7" fill="#334155"/>
+              <text x="88" y="76" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">🔴 紅燈・損耗</text>
+              <text x="88" y="106" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">稅費與配息效率</text>
+              <line x1="22" y1="122" x2="154" y2="122" stroke="#334155"/>
+              <text x="88" y="148" fill="#cbd5e1" font-size="13" text-anchor="middle">美股息先扣 30%</text>
+              <text x="88" y="170" fill="#cbd5e1" font-size="13" text-anchor="middle">年總內扣較高</text>
+              <text x="88" y="192" fill="#cbd5e1" font-size="13" text-anchor="middle">含收益平準金</text>
+              <text x="88" y="228" fill="#f87171" font-size="13" font-weight="800" text-anchor="middle">實拿大幅打折</text>
+            </g>
+
+            <!-- 卡片 4：紅燈 -->
+            <g transform="translate(591, 58)">
+              <rect width="176" height="248" rx="12" fill="#171923" stroke="#ef4444" stroke-width="1.8"/>
+              <rect x="46" y="18" width="84" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+              <circle cx="64" cy="35" r="9" fill="#ef4444"/>
+              <circle cx="88" cy="35" r="7" fill="#334155"/>
+              <circle cx="112" cy="35" r="7" fill="#334155"/>
+              <text x="88" y="76" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">🔴 紅燈・高門檻</text>
+              <text x="88" y="106" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">一般人操作難度</text>
+              <line x1="22" y1="122" x2="154" y2="122" stroke="#334155"/>
+              <text x="88" y="148" fill="#cbd5e1" font-size="13" text-anchor="middle">需精準看懂 Fed</text>
+              <text x="88" y="170" fill="#cbd5e1" font-size="13" text-anchor="middle">與長短利差曲線</text>
+              <text x="88" y="192" fill="#cbd5e1" font-size="13" text-anchor="middle">散戶易套在高點</text>
+              <text x="88" y="228" fill="#f87171" font-size="13" font-weight="800" text-anchor="middle">完全不適合懶人</text>
+            </g>
+
+            <!-- 卡片 5：黃燈（客觀說明波段反彈條件） -->
+            <g transform="translate(780, 58)">
+              <rect width="176" height="248" rx="12" fill="#1c1912" stroke="#f59e0b" stroke-width="1.8"/>
+              <rect x="46" y="18" width="84" height="34" rx="17" fill="#0f172a" stroke="#334155"/>
+              <circle cx="64" cy="35" r="7" fill="#334155"/>
+              <circle cx="88" cy="35" r="9" fill="#f59e0b"/>
+              <circle cx="112" cy="35" r="7" fill="#334155"/>
+              <text x="88" y="76" fill="#fde68a" font-size="13" font-weight="800" text-anchor="middle">🟡 黃燈・限波段</text>
+              <text x="88" y="106" fill="#ffffff" font-size="15.5" font-weight="800" text-anchor="middle">唯一有利情境</text>
+              <line x1="22" y1="122" x2="154" y2="122" stroke="#334155"/>
+              <text x="88" y="148" fill="#cbd5e1" font-size="13" text-anchor="middle">利率溫和下行</text>
+              <text x="88" y="170" fill="#cbd5e1" font-size="13" text-anchor="middle">且長短利差擴大</text>
+              <text x="88" y="192" fill="#cbd5e1" font-size="13" text-anchor="middle">才可能有波段彈</text>
+              <text x="88" y="228" fill="#fbbf24" font-size="13" font-weight="800" text-anchor="middle">僅宜極小比例試水</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 對照表：00712 vs 廣泛大盤指數 -->
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較維度</th>
+                <th class="th-coral">⚠️ 00712 復華富時不動產（mREITs）</th>
+                <th class="th-emerald">✅ 廣泛大盤指數（0050 / VOO / VT）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>投資本質</td>
+                <td><span class="hl-coral">高槓桿利率套利工具</span>（借短買長房貸債 MBS）</td>
+                <td><span class="hl-emerald">廣泛企業股權</span>（台灣 50 強／美股 500 強／全球近萬家）</td>
+              </tr>
+              <tr>
+                <td>長期成長引擎</td>
+                <td><span class="hl-coral">幾乎沒有</span>（強制配出 ≥ 90%，無保留盈餘再投資）</td>
+                <td><span class="hl-emerald">企業獲利複利成長</span>＋指數自動汰弱留強</td>
+              </tr>
+              <tr>
+                <td>槓桿與危機韌性</td>
+                <td><span class="hl-coral">6–9 倍高槓桿</span>，金融危機被迫砍倉、淨值斷層回不來</td>
+                <td><span class="hl-emerald">1 倍現股無追繳</span>，挺過股災後隨經濟成長再創新高</td>
+              </tr>
+              <tr>
+                <td>稅費與內扣拖累</td>
+                <td>美國股息預扣 <span class="hl-coral">30%</span> ＋ 經理費 0.25%–0.35%（總內扣約 0.44%–0.9%）</td>
+                <td>極低內扣（VOO 僅 <span class="hl-emerald">0.03%</span>、VT 0.06%），股息佔比低、稅損小</td>
+              </tr>
+              <tr>
+                <td>給一般人的建議</td>
+                <td><span class="hl-coral">絕不適合當長期存股核心</span>，請勿被低價與高息吸引重壓</td>
+                <td><span class="hl-emerald">一般投資人最穩健核心配置</span>，長期定期買進並持有</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 客觀理性雙欄總結 -->
+        <div class="balance-grid">
+          <div class="balance-card coral-border">
+            <h3>🚫 為什麼絕不建議一般投資人買 00712？</h3>
+            <ul>
+              <li><strong>長期存股很難贏：</strong>結構上賺的是利差而非企業成長，每遇一次危機或升息循環，淨值就可能被永久削薄。</li>
+              <li><strong>容易誤判風險：</strong>看到「不動產」、「個位數股價」、「高配息」三詞，極易把它當成安全定存替代品而重壓。</li>
+              <li><strong>機會成本極高：</strong>同樣把資金放 5～10 年，持有廣泛低成本大盤 ETF 才能真正享受全球經濟複利。</li>
+            </ul>
+          </div>
+
+          <div class="balance-card amber-border">
+            <h3>⚖️ 保持理性客觀：它不是「必賠」，而是「工具用錯地方」</h3>
+            <ul>
+              <li><strong>何時可能表現不錯？</strong>在美國利率下行、殖利率曲線變陡（長短利差擴大）的階段，mREITs 仍可能出現波段反彈。</li>
+              <li><strong>正確的定位心態：</strong>它是高敏感度的「短期利率波段工具」，不是退休存股標的；一般人根本無須參與。</li>
+              <li><strong>萬一已持有或想嘗試？</strong>務必先檢視總報酬（含息而非只看配息），若真的看好利率循環，也只宜<strong>極小比例配置</strong>並設好停損紀律。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout callout-emerald">
+          <strong>一般投資人的正確下一步：</strong>把主力資金留給低成本、廣泛分散的大盤指數 ETF（如 <strong>0050 / VOO / VT</strong>），省去猜測美國利率與扛 6–9 倍槓桿的焦慮，讓時間真正站在你這一邊！
+        </div>
+      </div>
+    </section>
+
+    <!-- 參考來源 -->
+    <section id="sec-sources" class="section">
+      <div class="section-head">
+        <span class="section-kicker">延伸閱讀與查證來源</span>
+        <h2>參考資料（收錄專案查證文獻）</h2>
+        <p>以下為本頁整理 00712 結構、費率與歷史表現時參考之公開資訊與分析文章。</p>
+      </div>
+
+      <div class="card">
+        <div class="sources-grid">
+          <a class="source-link" href="https://www.twse.com.tw/zh/ETFortune/etfInfo/00712" target="_blank" rel="noopener noreferrer">
+            <div>
+              臺灣證券交易所 ETF 資訊：00712
+              <span class="src-meta">官方掛牌資料、追蹤指數與基本規格</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="source-link" href="https://www.esunsec.com.tw/article/post/170" target="_blank" rel="noopener noreferrer">
+            <div>
+              玉山證券：00712 復華富時不動產介紹
+              <span class="src-meta">成分股結構（NLY / AGNC）、費率級距與配息規則</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="source-link" href="https://www.cmoney.tw/notes/note-detail.aspx?nid=886079" target="_blank" rel="noopener noreferrer">
+            <div>
+              CMoney：低股價、高配息的 00712 值得買嗎？
+              <span class="src-meta">解析高配息迷思、平準金與含息報酬比較</span>
+            </div>
+            <span>↗</span>
+          </a>
+          <a class="source-link" href="https://uptogo.com.tw/?p=233492" target="_blank" rel="noopener noreferrer">
+            <div>
+              00712 為何一直跌？結構性原因剖析
+              <span class="src-meta">深入拆解 mREITs 槓桿運作與利率循環影響</span>
+            </div>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 延伸導覽 -->
+    <div class="next-nav">
+      <a class="next-btn secondary" href="03_etf-compare.html">← 回到 03：看懂 0050 / VOO / VT 正確核心配置</a>
+      <a class="next-btn primary" href="05_quiz.html">前往綜合小測驗，驗收投資觀念 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本頁面所有圖表、情境模擬、稅費試算與觀點整理皆僅供「投資理財教學與觀念研究」用途，不構成任何個別證券、ETF 或投資組合之買賣或放空建議。過去績效不代表未來表現，投資前請務必審慎評估自身風險承受度。
+      </div>
+      <div>投資教學・指數學派系列｜00712 mREITs 結構警示專頁｜全單檔靜態網頁，免安裝即可於瀏覽器互動操作</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ===== 1. 圖表 1：Equity REITs vs mREITs 聚焦切換 ===== */
+      var structBtns = document.querySelectorAll('[data-struct]');
+      var groupEquity = document.getElementById('group-equity');
+      var groupMreit = document.getElementById('group-mreit');
+
+      structBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-struct');
+          structBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+
+          if (mode === 'both') {
+            groupEquity.style.opacity = '1';
+            groupMreit.style.opacity = '1';
+          } else if (mode === 'equity') {
+            groupEquity.style.opacity = '1';
+            groupMreit.style.opacity = '0.24';
+          } else {
+            groupEquity.style.opacity = '0.24';
+            groupMreit.style.opacity = '1';
+          }
+        });
+      });
+
+      /* ===== 2. 圖表 2：互動式升息／降息雙向夾殺（負凸性）模擬器 ===== */
+      var slider = document.getElementById('rate-slider');
+      var rateReadout = document.getElementById('rate-readout');
+      var simModeBadge = document.getElementById('sim-mode-badge');
+      var presetBtns = document.querySelectorAll('[data-preset]');
+
+      var refBondPath = document.getElementById('ref-bond-path');
+      var mreitCurvePath = document.getElementById('mreit-curve-path');
+      var crisisPath = document.getElementById('crisis-path');
+      var crisisBanner = document.getElementById('crisis-banner');
+
+      var simGuideX = document.getElementById('sim-guide-x');
+      var simDot = document.getElementById('sim-dot');
+      var simTooltip = document.getElementById('sim-tooltip');
+      var tipLine1 = document.getElementById('tip-line1');
+      var tipLine2 = document.getElementById('tip-line2');
+
+      var kpiNavBox = document.getElementById('kpi-nav-box');
+      var kpiNavVal = document.getElementById('kpi-nav-val');
+      var kpiNavDesc = document.getElementById('kpi-nav-desc');
+      var kpiCostVal = document.getElementById('kpi-cost-val');
+      var kpiCostDesc = document.getElementById('kpi-cost-desc');
+      var kpiPrepayVal = document.getElementById('kpi-prepay-val');
+      var kpiPrepayDesc = document.getElementById('kpi-prepay-desc');
+      var kpiDiagBox = document.getElementById('kpi-diag-box');
+      var kpiDiagVal = document.getElementById('kpi-diag-val');
+      var kpiDiagDesc = document.getElementById('kpi-diag-desc');
+      var simCallout = document.getElementById('sim-callout');
+
+      var isCrisisMode = false;
+
+      // 座標轉換：r in [-3.0, +4.0] -> x in [90, 920]
+      // yPct in [+30, -60] -> y in [62, 342]
+      function mapX(r) {
+        return 90 + ((r + 3.0) / 7.0) * 830;
+      }
+      function mapY(pct) {
+        var clamped = Math.max(-60, Math.min(30, pct));
+        return 62 + ((30 - clamped) / 90) * 280;
+      }
+
+      // 負凸性教學模型（表現升息重傷、降息受屋主再融資天花板壓抑）
+      function calcMreitPct(r) {
+        if (r >= 0) {
+          // 升息：高槓桿導致加速下跌
+          return -(10.5 * r + 1.0 * r * r);
+        }
+        // 降息：提前還款壓抑漲幅，最多只小幅上漲約 +11% 就撞到天花板
+        var absR = Math.abs(r);
+        return 11.5 * (1 - Math.exp(-0.9 * absR));
+      }
+
+      // 一般無提前還款債券對稱參考線
+      function calcRefBondPct(r) {
+        return -9.2 * r;
+      }
+
+      // 建立靜態參考曲線與負凸性主曲線
+      function initCurves() {
+        var dRef = '';
+        var dMreit = '';
+        var dCrisis = '';
+        var steps = 70;
+        for (var i = 0; i <= steps; i++) {
+          var r = -3.0 + (7.0 * i) / steps;
+          var x = mapX(r).toFixed(1);
+          var yRef = mapY(calcRefBondPct(r)).toFixed(1);
+          var yM = mapY(calcMreitPct(r)).toFixed(1);
+          dRef += (i === 0 ? 'M' : 'L') + x + ',' + yRef + ' ';
+          dMreit += (i === 0 ? 'M' : 'L') + x + ',' + yM + ' ';
+
+          // 危機被迫砍倉後，淨值直接墜落 -45% ~ -52% 且降息也回不去
+          var yC = mapY(-48 + (r < 0 ? Math.abs(r) * 1.6 : -r * 2.5)).toFixed(1);
+          dCrisis += (i === 0 ? 'M' : 'L') + x + ',' + yC + ' ';
+        }
+        refBondPath.setAttribute('d', dRef.trim());
+        mreitCurvePath.setAttribute('d', dMreit.trim());
+        crisisPath.setAttribute('d', dCrisis.trim());
+      }
+
+      function updateSimulator(r, crisis) {
+        isCrisisMode = Boolean(crisis);
+        var sign = r > 0 ? '+' : '';
+        rateReadout.textContent = sign + r.toFixed(2) + '%';
+
+        var pct = isCrisisMode ? -48.0 : calcMreitPct(r);
+        var px = mapX(r);
+        var py = mapY(pct);
+
+        simGuideX.setAttribute('x1', px.toFixed(1));
+        simGuideX.setAttribute('x2', px.toFixed(1));
+        simDot.setAttribute('cx', px.toFixed(1));
+        simDot.setAttribute('cy', py.toFixed(1));
+
+        // 危機路徑顯隱
+        crisisPath.setAttribute('opacity', isCrisisMode ? '1' : '0');
+        crisisBanner.setAttribute('opacity', isCrisisMode ? '1' : '0');
+
+        // 調整提示框位置，避免超出畫布邊界
+        var tipX = px > 680 ? px - 222 : px + 16;
+        var tipY = py > 270 ? py - 70 : py - 24;
+        if (tipY < 68) tipY = 68;
+        simTooltip.setAttribute('transform', 'translate(' + tipX.toFixed(1) + ', ' + tipY.toFixed(1) + ')');
+
+        var pctSign = pct > 0 ? '+' : '';
+        tipLine1.textContent = isCrisisMode ? '🌊 金融危機（強制砍倉）' : ('利率變動 Δr = ' + sign + r.toFixed(2) + '%');
+        tipLine2.textContent = '模擬淨值衝擊：' + pctSign + pct.toFixed(1) + '%';
+
+        // 更新顏色與 KPI 卡片
+        if (isCrisisMode) {
+          simDot.setAttribute('fill', '#f43f5e');
+          simModeBadge.textContent = '當前情境：金融危機砍倉';
+          simModeBadge.className = 'badge badge-coral';
+          kpiNavBox.className = 'kpi-box coral';
+          kpiDiagBox.className = 'kpi-box coral';
+          kpiNavVal.textContent = '-48.0%（斷層）';
+          kpiNavDesc.textContent = '流動性枯竭引發 Margin Call，被迫在最低點賣出債券。';
+          kpiCostVal.textContent = '融資凍結';
+          kpiCostDesc.textContent = '銀行緊縮附買回額度，高槓桿被迫強制去槓桿。';
+          kpiPrepayVal.textContent = '市場恐慌';
+          kpiPrepayDesc.textContent = '就算聯準會隨後緊急降息，已實現的虧損也無法翻盤。';
+          kpiDiagVal.textContent = '永久性失血';
+          kpiDiagDesc.textContent = '2008 海嘯與 2020 疫情皆重演，是 00712 跌回不去的元兇。';
+          simCallout.className = 'callout callout-coral';
+          simCallout.innerHTML = '<strong>🌊 危機斷層警告：</strong>6–9 倍高槓桿在平時賺利差，但只要遇上 2008 金融海嘯或 2020 疫情這類流動性恐慌，mREITs 就會被迫在地板價砍倉變現，<strong>永久損失的本金就算後來大降息也再也漲不回來</strong>！';
+        } else if (r >= 0.5) {
+          simDot.setAttribute('fill', '#ef4444');
+          simModeBadge.textContent = '當前情境：升息重傷區';
+          simModeBadge.className = 'badge badge-coral';
+          kpiNavBox.className = 'kpi-box coral';
+          kpiDiagBox.className = 'kpi-box coral';
+          kpiNavVal.textContent = pct.toFixed(1) + '%';
+          kpiNavDesc.textContent = '高倍槓桿放大 MBS 債券跌價，淨值快速縮水。';
+          kpiCostVal.textContent = '大幅飆升';
+          kpiCostDesc.textContent = '短期借款（Repo）利率緊跟 Fed 上調，利差迅速被壓扁甚至倒掛。';
+          kpiPrepayVal.textContent = '偏低（鎖死低利債）';
+          kpiPrepayDesc.textContent = '屋主死守低利舊房貸不還，mREITs 被迫抱著貶值的低息長債。';
+          kpiDiagVal.textContent = '雙重打擊';
+          kpiDiagDesc.textContent = '借款變貴＋資產大跌，這正是 2022–2023 年暴力升息的真實寫照。';
+          simCallout.className = 'callout callout-coral';
+          simCallout.innerHTML = '<strong>📈 升息重傷解析：</strong>當聯準會快速升息，mREITs 借短期資金的成本立刻飆高，手上綁著低利率的長天期房貸債卻跌跌不休，<strong>6–9 倍槓桿把帳面虧損瞬間放大數倍</strong>。';
+        } else if (r <= -0.5) {
+          simDot.setAttribute('fill', '#f59e0b');
+          simModeBadge.textContent = '當前情境：降息天花板區';
+          simModeBadge.className = 'badge badge-amber';
+          kpiNavBox.className = 'kpi-box amber';
+          kpiDiagBox.className = 'kpi-box amber';
+          kpiNavVal.textContent = '+' + pct.toFixed(1) + '%（受限）';
+          kpiNavDesc.textContent = '漲幅遠低於一般長債，很快撞上提前還款天花板。';
+          kpiCostVal.textContent = '逐步下降';
+          kpiCostDesc.textContent = '短期借款成本變低，短期利差雖有望修復，但難彌補前次大跌。';
+          kpiPrepayVal.textContent = '急遽飆高 ⚠️';
+          kpiPrepayDesc.textContent = '美國屋主紛紛轉貸提前還清高利房貸，mREITs 只能改買低息新債。';
+          kpiDiagVal.textContent = '漲幅封頂';
+          kpiDiagDesc.textContent = '升息跌 -40%、降息頂多漲 +10%，長期複利必然往下滑。';
+          simCallout.className = 'callout callout-amber';
+          simCallout.innerHTML = '<strong>📉 降息也不一定救得了：</strong>利率一降，屋主就提前還款再融資（Refinance），把原本高利率的好房貸還掉；mREITs 收回現金後只能去買利率更低的新債，<strong>漲幅被硬生生封頂</strong>！';
+        } else {
+          simDot.setAttribute('fill', '#10b981');
+          simModeBadge.textContent = '當前情境：利率平穩區';
+          simModeBadge.className = 'badge badge-emerald';
+          kpiNavBox.className = 'kpi-box';
+          kpiDiagBox.className = 'kpi-box amber';
+          kpiNavVal.textContent = pctSign + pct.toFixed(1) + '%';
+          kpiNavDesc.textContent = '利率小幅震盪時淨值相對平穩，可正常賺取長短利差。';
+          kpiCostVal.textContent = '維持現狀';
+          kpiCostDesc.textContent = '須維持正斜率殖利率曲線（長率＞短率）才能賺錢。';
+          kpiPrepayVal.textContent = '正常水準';
+          kpiPrepayDesc.textContent = '但仍須面對每年 30% 股息預扣稅與經理保管費損耗。';
+          kpiDiagVal.textContent = '仍無成長動能';
+          kpiDiagDesc.textContent = '即使利率不動，強制配 90% 也讓它缺乏長期股價上漲引擎。';
+          simCallout.className = 'callout callout-amber';
+          simCallout.innerHTML = '<strong>⚖️ 平穩期提醒：</strong>唯有「利率溫和平穩或緩步下降、且長短利差維持寬闊」時，mREITs 才能喘口氣；但現實經濟必然經歷升息與景氣循環，長期持有仍難逃磨損。';
+        }
+      }
+
+      presetBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var preset = btn.getAttribute('data-preset');
+          presetBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+
+          if (preset === 'hike') {
+            slider.value = '3.0';
+            updateSimulator(3.0, false);
+          } else if (preset === 'cut') {
+            slider.value = '-2.5';
+            updateSimulator(-2.5, false);
+          } else if (preset === 'crisis') {
+            slider.value = '-1.5';
+            updateSimulator(-1.5, true);
+          }
+        });
+      });
+
+      slider.addEventListener('input', function () {
+        var val = parseFloat(slider.value);
+        presetBtns.forEach(function (b) { b.classList.remove('is-active'); });
+        if (val >= 0.5) {
+          document.getElementById('btn-hike').classList.add('is-active');
+        } else if (val <= -0.5) {
+          document.getElementById('btn-cut').classList.add('is-active');
+        }
+        updateSimulator(val, false);
+      });
+
+      initCurves();
+      updateSimulator(3.0, false);
+
+      /* ===== 3. 圖表 3：高配息 30% 稅費漏斗互動切換 ===== */
+      var yieldBtns = document.querySelectorAll('[data-yield]');
+      var funnelTitle = document.getElementById('funnel-title');
+      var bar1Txt = document.getElementById('bar1-txt');
+      var bar2Keep = document.getElementById('bar2-keep');
+      var bar2Loss = document.getElementById('bar2-loss');
+      var bar3Keep = document.getElementById('bar3-keep');
+      var bar4Sub = document.getElementById('bar4-sub');
+
+      function fmtNum(n) {
+        return Math.round(n).toLocaleString('zh-TW');
+      }
+
+      function updateFunnel(yPct) {
+        var gross = 1000000 * (yPct / 100);
+        var tax = gross * 0.30;
+        var afterTax = gross - tax;
+        var fee = 6500; // 100萬 × 0.65% 內扣費用估計
+        var netCash = afterTax - fee;
+        var netWan = (netCash / 10000).toFixed(2);
+
+        funnelTitle.textContent = '投入 100 萬元｜帳面年配息 ' + fmtNum(gross) + ' 元（' + yPct + '%）→ 層層扣除後真相';
+        bar1Txt.textContent = fmtNum(gross) + ' 元（100%）';
+        bar2Keep.textContent = '剩 ' + fmtNum(afterTax) + ' 元（70%）';
+        bar2Loss.textContent = '-' + fmtNum(tax) + ' 元稅';
+        bar3Keep.textContent = '實質淨息約 ' + fmtNum(netCash) + ' 元（' + (netCash / 10000).toFixed(2) + '%）';
+        bar4Sub.textContent = '實拿 ' + netWan + ' 萬配息 − 15 萬價差虧損 ＝ 含息總報酬仍為負！';
+      }
+
+      yieldBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var y = parseFloat(btn.getAttribute('data-yield'));
+          yieldBtns.forEach(function (b) {
+            b.classList.remove('is-active', 'is-danger');
+          });
+          btn.classList.add('is-active', 'is-danger');
+          updateFunnel(y);
+        });
+      });
+
+      updateFunnel(10);
+    })();
+  </script>
+</body>
+</html>
