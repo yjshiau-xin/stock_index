@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💬 投資金句｜傳世智慧與指數實戰心法｜投資教學</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --indigo-bg: #eef2ff;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列（11 顆連結） ===== */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 18px;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.02rem;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #2563eb);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 900;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 9px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    }
+    .nav-links a.nav-quiz {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .nav-links a.nav-quiz:hover {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fef3c7;
+    }
+
+    /* ===== Hero 區塊 ===== */
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(245, 158, 11, 0.2), transparent 46%),
+                  radial-gradient(circle at 12% 88%, rgba(16, 185, 129, 0.22), transparent 46%),
+                  linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      padding: 46px 20px 54px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.96fr 1.14fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.95rem, 3.3vw, 2.65rem);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #fde68a, #6ee7b7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: #cbd5e1;
+      margin: 0 0 22px;
+      max-width: 520px;
+    }
+    .hero-draw-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .hero-draw-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .hero-draw-btn {
+      appearance: none;
+      border: none;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .hero-draw-btn:hover { transform: translateY(-1px); }
+    .hero-draw-quote {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0 0 4px;
+    }
+    .hero-draw-note {
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      margin: 0;
+    }
+    .hero-visual {
+      background: rgba(11, 18, 32, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+    }
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== 主內容區 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    /* 分類篩選列 */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--navy-3);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .pill-btn:hover {
+      border-color: var(--navy-3);
+      color: var(--navy);
+    }
+    .pill-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+    }
+
+    /* 金句卡片 */
+    .quote-section {
+      margin-bottom: 34px;
+      scroll-margin-top: 84px;
+    }
+    .quote-section.hidden {
+      display: none;
+    }
+    .quote-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+    }
+    .quote-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .q-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .q-badge.em { background: var(--emerald-bg); color: var(--emerald); }
+    .q-badge.bl { background: var(--blue-bg); color: var(--blue); }
+    .q-badge.am { background: var(--amber-bg); color: var(--amber); }
+    .q-badge.in { background: var(--indigo-bg); color: var(--indigo); }
+    .q-badge.co { background: var(--coral-bg); color: var(--coral); }
+    .q-author {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .quote-banner {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      border-left: 6px solid #10b981;
+    }
+    .quote-banner.am { border-left-color: #f59e0b; }
+    .quote-banner.bl { border-left-color: #3b82f6; }
+    .quote-banner.co { border-left-color: #ef4444; }
+    .quote-banner.in { border-left-color: #818cf8; }
+    .quote-text {
+      margin: 0;
+      font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+      font-weight: 900;
+      line-height: 1.4;
+      color: #f8fafc;
+    }
+    .quote-sub {
+      margin: 6px 0 0;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    .svg-box {
+      background: #0b1220;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+    .svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .mini-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+    .mini-card.em { border-top: 4px solid #10b981; }
+    .mini-card.bl { border-top: 4px solid #3b82f6; }
+    .mini-card.am { border-top: 4px solid #f59e0b; }
+    .mini-card.co { border-top: 4px solid #ef4444; }
+    .mini-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.06rem;
+      color: var(--navy);
+    }
+    .mini-card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink-soft);
+      font-size: 0.94rem;
+    }
+    .mini-card li { margin-bottom: 5px; }
+
+    /* 底部課程導覽 */
+    .lesson-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+    .pager-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      transition: all 0.16s ease;
+    }
+    .pager-link:hover {
+      border-color: var(--navy);
+      transform: translateY(-1px);
+    }
+    .pager-link.next {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+    }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 28px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-disclaimer {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner, .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 全站共用頂部導覽列（11 顆連結） -->
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">🏠 首頁</a>
+        <a href="00_invest-basics.html">00 投資是什麼</a>
+        <a href="01_index-etf.html">01 什麼是指數ETF</a>
+        <a href="02_john-bogle.html">02 約翰・伯格</a>
+        <a href="03_voo-vs-brkb.html">03 VOO vs BRK.B</a>
+        <a href="04_etf-compare.html">04 0050 / VOO / VT</a>
+        <a href="05_asset-allocation.html">05 資產配置</a>
+        <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="00712-mreit.html">⚠️ 00712 陷阱</a>
+        <a href="quotes.html" class="active">💬 投資金句</a>
+        <a href="06_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero 區塊 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">💬 投資金句・寫在心底的 7 條鐵律</div>
+        <h1>看懂 <span>7 句傳世金句</span>，<br>把投資化繁為簡</h1>
+        <p class="hero-lead">
+          投資不需要複雜的公式與天天盯盤。這 7 句經典金句背後，濃縮了長期複利、熊市紀律、資本本質與巴菲特的風險底線。
+        </p>
+
+        <div class="hero-draw-box">
+          <div class="hero-draw-top">
+            <span style="font-size: 0.85rem; font-weight: 800; color: #fde68a;">🎲 今日一句投資提醒</span>
+            <button type="button" class="hero-draw-btn" id="btn-draw-quote">換一句金句 ↻</button>
+          </div>
+          <p class="hero-draw-quote" id="draw-quote-text">「複雜的事簡單做，簡單的事重複做。」</p>
+          <p class="hero-draw-note" id="draw-quote-note">行動心法：選對低成本大盤 ETF → 定期定額 → 長期抱住不動。</p>
+        </div>
+      </div>
+
+      <!-- SVG #1：Hero 投資金句三大支柱圖 -->
+      <div class="hero-visual" aria-label="7 句投資金句三大支柱圖">
+        <svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" role="img">
+          <rect width="560" height="340" rx="14" fill="#0b1220"/>
+          <text x="24" y="34" fill="#f8fafc" font-size="17" font-weight="800">7 句經典金句，構成指數投資的三大心法</text>
+          <text x="24" y="55" fill="#94a3b8" font-size="13">少一點預測與焦慮，多一點紀律與時間</text>
+
+          <rect x="24" y="76" width="512" height="72" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+          <text x="44" y="106" fill="#6ee7b7" font-size="15.5" font-weight="900">① 極簡與持有（金句 1・2）</text>
+          <text x="44" y="132" fill="#e2e8f0" font-size="13.5">複雜的事簡單做、簡單的事重複做 → 一股不賣，奇蹟自來</text>
+
+          <rect x="24" y="164" width="512" height="72" rx="12" fill="#132238" stroke="#3b82f6" stroke-width="1.8"/>
+          <text x="44" y="194" fill="#93c5fd" font-size="15.5" font-weight="900">② 留在場內與擁有資本（金句 3・4）</text>
+          <text x="44" y="220" fill="#e2e8f0" font-size="13.5">大跌時別空手（科斯托蘭尼）＋ 用股票擁有全球企業生產力</text>
+
+          <rect x="24" y="252" width="512" height="72" rx="12" fill="#2b1f0e" stroke="#f59e0b" stroke-width="1.8"/>
+          <text x="44" y="282" fill="#fde68a" font-size="15.5" font-weight="900">③ 巴菲特的三道防線（金句 5・6・7）</text>
+          <text x="44" y="308" fill="#e2e8f0" font-size="13.5">別人恐懼我貪婪 ＋ 永不虧錢 ＋ 潮水退去才知誰在裸泳</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="filter-bar">
+      <div class="btn-row" role="tablist" aria-label="金句分類篩選">
+        <button type="button" class="pill-btn active" data-filter="all">📚 全部 7 句</button>
+        <button type="button" class="pill-btn" data-filter="discipline">🔁 簡單重複與持有</button>
+        <button type="button" class="pill-btn" data-filter="market">🌾 熊市與資本本質</button>
+        <button type="button" class="pill-btn" data-filter="buffett">🏛️ 巴菲特智慧</button>
+      </div>
+      <span style="font-size: 0.9rem; color: var(--muted); font-weight: 700;">共 7 句精選・每句皆附圖解與行動提醒</span>
+    </div>
+
+    <!-- ========== 金句 1 ========== -->
+    <section class="quote-section" data-cat="discipline" id="quote-1">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge em">金句 01・行動哲學</span>
+          <span class="q-author">指數投資核心紀律</span>
+        </div>
+        <div class="quote-banner">
+          <p class="quote-text">「複雜的事簡單做，簡單的事重複做。」</p>
+          <p class="quote-sub">投資不是比誰算得最複雜，而是比誰能把正確且簡單的事堅持 20 年。</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="複雜的事簡單做與簡單的事重複做流程圖">
+            <rect width="920" height="220" rx="12" fill="#0b1220"/>
+            <rect x="24" y="32" width="248" height="156" rx="12" fill="#231218" stroke="#ef4444" stroke-width="1.8"/>
+            <text x="148" y="64" fill="#fca5a5" font-size="15.5" font-weight="900" text-anchor="middle">❌ 複雜的散戶日常</text>
+            <text x="148" y="96" fill="#cbd5e1" font-size="13" text-anchor="middle">• 每天追新聞、猜高低點</text>
+            <text x="148" y="122" fill="#cbd5e1" font-size="13" text-anchor="middle">• 畫滿線圖、頻繁換股</text>
+            <text x="148" y="150" fill="#fca5a5" font-size="13" font-weight="700" text-anchor="middle">高成本＋高焦慮，常輸大盤</text>
+
+            <path d="M286,110 L338,110" stroke="#10b981" stroke-width="4"/>
+            <polygon points="346,110 334,103 334,117" fill="#10b981"/>
+            <text x="314" y="96" fill="#6ee7b7" font-size="12.5" font-weight="800" text-anchor="middle">化繁為簡</text>
+
+            <rect x="356" y="32" width="540" height="156" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="2"/>
+            <text x="626" y="64" fill="#6ee7b7" font-size="16" font-weight="900" text-anchor="middle">✅ 簡單三步・重複做 20 年</text>
+            <rect x="378" y="84" width="154" height="78" rx="10" fill="#132238" stroke="#3b82f6"/>
+            <text x="455" y="114" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="middle">1. 選對大盤</text>
+            <text x="455" y="140" fill="#cbd5e1" font-size="12" text-anchor="middle">0050 / VOO / VT</text>
+
+            <rect x="548" y="84" width="154" height="78" rx="10" fill="#132238" stroke="#10b981"/>
+            <text x="625" y="114" fill="#6ee7b7" font-size="14" font-weight="800" text-anchor="middle">2. 定期投入</text>
+            <text x="625" y="140" fill="#cbd5e1" font-size="12" text-anchor="middle">發薪自動扣款買進</text>
+
+            <rect x="718" y="84" width="156" height="78" rx="10" fill="#132238" stroke="#f59e0b"/>
+            <text x="796" y="114" fill="#fde68a" font-size="14" font-weight="800" text-anchor="middle">3. 專心生活</text>
+            <text x="796" y="140" fill="#cbd5e1" font-size="12" text-anchor="middle">把時間留給工作與家人</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card em">
+            <h3>為什麼這句話這麼準？</h3>
+            <ul>
+              <li>金融市場資訊量爆炸，但真正決定長期報酬的往往只有「低成本、分散、時間」。</li>
+              <li>把自動化定期定額設定好，就已經贏過 80% 整天殺進殺出的投資人。</li>
+            </ul>
+          </div>
+          <div class="mini-card bl">
+            <h3>今天就能做的事</h3>
+            <ul>
+              <li>用一個核心市值型 ETF 當主力，減少不必要的頻繁調整與情緒干擾。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 2 ========== -->
+    <section class="quote-section" data-cat="discipline" id="quote-2">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge em">金句 02・長期複利</span>
+          <span class="q-author">抱住大盤的心法</span>
+        </div>
+        <div class="quote-banner">
+          <p class="quote-text">「一股不賣，奇蹟自來。」</p>
+          <p class="quote-sub">（重要前提：買進的是「分散全市場的市值型指數」，而不是單一地雷股！）</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一股不賣與頻繁進出的長期複利差距圖">
+            <rect width="920" height="240" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#f8fafc" font-size="16.5" font-weight="800">為什麼很多人買過好 ETF，最後卻沒賺到錢？</text>
+            <g stroke="#1e293b" stroke-width="1">
+              <line x1="64" y1="70" x2="580" y2="70"/>
+              <line x1="64" y1="130" x2="580" y2="130"/>
+              <line x1="64" y1="190" x2="580" y2="190"/>
+            </g>
+            <!-- 抱到底指數曲線 -->
+            <path d="M68,186 C150,174 210,164 260,172 C320,152 380,126 440,104 C500,82 545,62 576,48" fill="none" stroke="#10b981" stroke-width="4.2" stroke-linecap="round"/>
+            <circle cx="576" cy="48" r="6" fill="#10b981" stroke="#fff" stroke-width="2"/>
+            <!-- 頻繁進出曲線 -->
+            <path d="M68,186 L150,174 L210,164 L260,172 L290,172 L360,156 L420,160 L500,144 L576,138" fill="none" stroke="#f87171" stroke-width="3" stroke-dasharray="6 4"/>
+            <text x="260" y="198" fill="#fca5a5" font-size="12" font-weight="700" text-anchor="middle">小跌嚇到賣掉・錯失主升段</text>
+
+            <rect x="610" y="54" width="286" height="68" rx="12" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+            <text x="628" y="82" fill="#6ee7b7" font-size="14.5" font-weight="900">✅ 買進大盤・一股不賣</text>
+            <text x="628" y="106" fill="#e2e8f0" font-size="13">完整吃下複利雪球後段的指數爆發力</text>
+
+            <rect x="610" y="136" width="286" height="68" rx="12" fill="#231218" stroke="#ef4444" stroke-width="1.6"/>
+            <text x="628" y="164" fill="#fca5a5" font-size="14.5" font-weight="900">⚠️ 切記前提：不能抱錯標的</text>
+            <text x="628" y="188" fill="#cbd5e1" font-size="12.5">單一個股可能下市；大盤會自動汰弱留強</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card em">
+            <h3>複利需要時間發酵</h3>
+            <ul>
+              <li>投資報酬的後 10 年，往往貢獻超過一半的總獲利；太早獲利了結反而打斷雪球。</li>
+            </ul>
+          </div>
+          <div class="mini-card co">
+            <h3>安全邊界提醒</h3>
+            <ul>
+              <li>「一股不賣」僅適用於廣泛分散的大盤指數（如 VOO / VT / 0050），<strong>不適用於單一投機股或會結構性下墜的工具</strong>。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 3 ========== -->
+    <section class="quote-section" data-cat="market" id="quote-3">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge am">金句 03・熊市紀律</span>
+          <span class="q-author">安德烈・科斯托蘭尼（André Kostolany）</span>
+        </div>
+        <div class="quote-banner am">
+          <p class="quote-text">「小麥下跌時你沒有小麥，當小麥上漲時你也不會有。」</p>
+          <p class="quote-sub">德國股神經典名言：沒有人在低谷撐得住，就不配在高峰享受收成。</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="科斯托蘭尼小麥名言與股市反彈時機圖">
+            <rect width="920" height="240" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#fde68a" font-size="16.5" font-weight="800">🌾 為什麼「等跌完再買」幾乎不可能成功？</text>
+            <!-- V型反轉路徑 -->
+            <path d="M56,74 L170,86 L280,186 L390,94 L530,66" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="280" cy="186" r="7" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+            <text x="280" y="212" fill="#fca5a5" font-size="13" font-weight="800" text-anchor="middle">極度恐慌谷底：沒人敢買，甚至砍在這裡</text>
+            <circle cx="390" cy="94" r="6" fill="#10b981" stroke="#fff" stroke-width="2"/>
+            <text x="415" y="114" fill="#6ee7b7" font-size="13" font-weight="800">最猛反彈往往在幾天內突然發生！</text>
+
+            <rect x="576" y="54" width="320" height="152" rx="12" fill="#132238" stroke="#f59e0b" stroke-width="1.8"/>
+            <text x="596" y="84" fill="#fde68a" font-size="15" font-weight="900">💡 科斯托蘭尼的真意</text>
+            <text x="596" y="114" fill="#e2e8f0" font-size="13.5">• 股災時大家都想先賣、等低點再買回</text>
+            <text x="596" y="140" fill="#e2e8f0" font-size="13.5">• 結果反彈來得又急又猛，來不及上車</text>
+            <text x="596" y="168" fill="#6ee7b7" font-size="13.5" font-weight="800">• 保持「在場內」+ 留足急用金撐過冬天</text>
+            <text x="596" y="192" fill="#94a3b8" font-size="12">（才不會在最便宜的時候被迫賣掉小麥）</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card am">
+            <h3>如何做到「下跌時還留有小麥」？</h3>
+            <ul>
+              <li>只用「10 年用不到的閒錢」投資，急用金放定存，跌 40% 也不用被迫賣股換生活費。</li>
+            </ul>
+          </div>
+          <div class="mini-card bl">
+            <h3>複習對應課程</h3>
+            <ul>
+              <li>可對照 <a href="03_voo-vs-brkb.html" style="color: var(--blue); font-weight: 800;">03 VOO vs BRK.B</a> 的股災回撤與復原月數，親眼看懂每次大跌後如何重返前高。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 4 ========== -->
+    <section class="quote-section" data-cat="market" id="quote-4">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge in">金句 04・資本主義本質</span>
+          <span class="q-author">對應第 00 課三大引擎</span>
+        </div>
+        <div class="quote-banner in">
+          <p class="quote-text">「買股票是剝削沒買股票的人的勞動力。」</p>
+          <p class="quote-sub">用犀利的語言點破現實：只靠「勞力」領薪水有 24 小時上限；買進「股權（資本）」才能共享整個社會的生產力！</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="純靠勞力與同時擁有資本的差異圖解">
+            <rect width="920" height="240" rx="12" fill="#0b1220"/>
+            <rect x="26" y="34" width="418" height="174" rx="14" fill="#132238" stroke="#3b82f6" stroke-width="1.8"/>
+            <text x="48" y="68" fill="#93c5fd" font-size="16" font-weight="900">💪 只賣勞力（完全不投資）</text>
+            <text x="48" y="100" fill="#e2e8f0" font-size="14">• 每天最多工作 24 小時，收入有天花板</text>
+            <text x="48" y="128" fill="#e2e8f0" font-size="14">• 企業靠 AI 與自動化越賺錢，薪水未必同步漲</text>
+            <text x="48" y="158" fill="#fca5a5" font-size="14" font-weight="700">• 存款若放現金，還要被通膨慢慢吃掉購買力</text>
+            <text x="48" y="186" fill="#94a3b8" font-size="12.5">→ 就像只當顧客與員工，沒參與分紅</text>
+
+            <rect x="476" y="34" width="418" height="174" rx="14" fill="#0d2b22" stroke="#10b981" stroke-width="2"/>
+            <text x="498" y="68" fill="#6ee7b7" font-size="16" font-weight="900">⚙️ 勞力 ＋ 資本（買大盤 ETF 當股東）</text>
+            <text x="498" y="100" fill="#e2e8f0" font-size="14">• 年輕靠勞力存下本金，轉成企業股權</text>
+            <text x="498" y="128" fill="#e2e8f0" font-size="14">• 全世界頂尖公司 24 小時運作，你一起分利潤</text>
+            <text x="498" y="158" fill="#6ee7b7" font-size="14" font-weight="800">• 讓「資本」替你工作，真正跑贏通膨！</text>
+            <text x="498" y="186" fill="#a7f3d0" font-size="12.5">→ 人人幾千元買 ETF 就能成為資本的一份子</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card bl">
+            <h3>別誤解字面意思</h3>
+            <ul>
+              <li>這不是叫人不工作或欺負他人，而是提醒：<strong>在資本主義社會裡，不持有生產性資產會非常吃虧</strong>。</li>
+            </ul>
+          </div>
+          <div class="mini-card em">
+            <h3>指數 ETF 讓門檻歸零</h3>
+            <ul>
+              <li>過去只有富豪能開工廠；現在一般上班族與學生買進 0050 / VOO / VT，就能用小錢當全球好企業的小股東。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 5（巴菲特 1） ========== -->
+    <section class="quote-section" data-cat="buffett" id="quote-5">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge am">金句 05・巴菲特名言 ①</span>
+          <span class="q-author">華倫・巴菲特（Warren Buffett）</span>
+        </div>
+        <div class="quote-banner am">
+          <p class="quote-text">「別人恐懼時我貪婪，別人貪婪時我恐懼。」</p>
+          <p class="quote-sub">Be fearful when others are greedy, and greedy when others are fearful.</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="巴菲特貪婪與恐懼市場情緒鐘擺圖">
+            <rect width="920" height="230" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#f8fafc" font-size="16.5" font-weight="800">情緒鐘擺：新聞越興奮越要小心，市場越絕望往往越便宜</text>
+
+            <rect x="26" y="58" width="414" height="146" rx="14" fill="#231218" stroke="#ef4444" stroke-width="1.8"/>
+            <text x="48" y="90" fill="#fca5a5" font-size="16" font-weight="900">🔥 當身邊每個人都「極度貪婪」時</text>
+            <text x="48" y="120" fill="#e2e8f0" font-size="13.5">• 菜市場、群組都在報明牌、借錢開槓桿</text>
+            <text x="48" y="146" fill="#e2e8f0" font-size="13.5">• 股價已預支未來多年成長，容錯率極低</text>
+            <text x="48" y="178" fill="#fde68a" font-size="14" font-weight="800">✅ 保持「恐懼（冷靜）」：不追高、不槓桿、照紀律再平衡</text>
+
+            <rect x="480" y="58" width="414" height="146" rx="14" fill="#0d2b22" stroke="#10b981" stroke-width="2"/>
+            <text x="502" y="90" fill="#6ee7b7" font-size="16" font-weight="900">❄️ 當頭條新聞都「極度恐懼」時</text>
+            <text x="502" y="120" fill="#e2e8f0" font-size="13.5">• 股災崩跌 30%～40%，大家搶著認賠停損</text>
+            <text x="502" y="146" fill="#e2e8f0" font-size="13.5">• 好公司卻被打折賤賣，長期預期報酬反而升高</text>
+            <text x="502" y="178" fill="#6ee7b7" font-size="14" font-weight="800">✅ 適度「貪婪（勇敢）」：繼續定期定額甚至逢低多買幾股</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card am">
+            <h3>定期定額就是自動逆向操作</h3>
+            <ul>
+              <li>下跌時同樣金額會買到「更多股數」，上漲時買到較少股數，無須猜底也能享受低檔撿便宜。</li>
+            </ul>
+          </div>
+          <div class="mini-card em">
+            <h3>股債再平衡的威力</h3>
+            <ul>
+              <li>股市大跌時把抗跌的債券賣出一點、補買跌深的大盤股票，正是這句話的制度化實踐。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 6（巴菲特 2） ========== -->
+    <section class="quote-section" data-cat="buffett" id="quote-6">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge co">金句 06・巴菲特名言 ②</span>
+          <span class="q-author">華倫・巴菲特（Warren Buffett）</span>
+        </div>
+        <div class="quote-banner co">
+          <p class="quote-text">「第一條規則：永遠不要虧錢；第二條規則：永遠不要忘記第一條規則。」</p>
+          <p class="quote-sub">Rule No.1: Never lose money. Rule No.2: Never forget Rule No.1.</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="虧損與回本所需漲幅的數學不對稱圖">
+            <rect width="920" height="250" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#f8fafc" font-size="16.5" font-weight="800">數學真相：為什麼巴菲特最忌諱「永久性大虧」？因為回本難度不成比例！</text>
+
+            <!-- 4 條不對稱比較 -->
+            <g transform="translate(26, 62)">
+              <text x="0" y="20" fill="#cbd5e1" font-size="14.5" font-weight="800">虧損 -10%（100萬→90萬）</text>
+              <rect x="240" y="6" width="56" height="20" rx="6" fill="#3b82f6"/>
+              <text x="308" y="21" fill="#93c5fd" font-size="14" font-weight="800">只需漲 +11.1% 回本</text>
+
+              <text x="0" y="62" fill="#fde68a" font-size="14.5" font-weight="800">虧損 -25%（100萬→75萬）</text>
+              <rect x="240" y="48" width="120" height="20" rx="6" fill="#f59e0b"/>
+              <text x="372" y="63" fill="#fde68a" font-size="14" font-weight="800">需要漲 +33.3% 回本</text>
+
+              <text x="0" y="104" fill="#fca5a5" font-size="14.5" font-weight="800">虧損 -50%（100萬→50萬）</text>
+              <rect x="240" y="90" width="240" height="20" rx="6" fill="#f97316"/>
+              <text x="492" y="105" fill="#fdba74" font-size="14" font-weight="800">需要翻倍漲 +100% 才回本！</text>
+
+              <text x="0" y="146" fill="#fecaca" font-size="14.5" font-weight="900">虧損 -80%（100萬→20萬）</text>
+              <rect x="240" y="132" width="460" height="20" rx="6" fill="#ef4444"/>
+              <text x="712" y="147" fill="#fecaca" font-size="14.5" font-weight="900">必須暴漲 +400% 才回本！</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card co">
+            <h3>不是不能帳面波動，而是別「永久虧損」</h3>
+            <ul>
+              <li>大盤正常的熊市震盪終會修復；真正的永久虧損來自：<strong>開高槓桿斷頭（如亂用槓桿／SSO 遇到失落十年）</strong>、重壓倒閉個股，或買進<strong>長期本金耗損的陷阱（如 00712）</strong>。</li>
+            </ul>
+          </div>
+          <div class="mini-card em">
+            <h3>守住第一條規則的 3 個方法</h3>
+            <ul>
+              <li>1. 不借錢投資、不用融資。<br>2. 買分散全球或大盤的市值型 ETF。<br>3. 做好 <a href="05_asset-allocation.html" style="color: var(--emerald); font-weight: 800;">05 資產配置</a>，別把身家全壓單一賭注。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 金句 7（巴菲特 3） ========== -->
+    <section class="quote-section" data-cat="buffett" id="quote-7">
+      <div class="quote-card">
+        <div class="quote-head">
+          <span class="q-badge bl">金句 07・巴菲特名言 ③</span>
+          <span class="q-author">華倫・巴菲特（Warren Buffett）</span>
+        </div>
+        <div class="quote-banner bl">
+          <p class="quote-text">「直到潮水退去，才知道誰在裸泳。」</p>
+          <p class="quote-sub">Only when the tide goes out do you discover who’s been swimming naked.</p>
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 920 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="漲潮牛市掩蓋風險與退潮熊市現形圖">
+            <rect width="920" height="240" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#f8fafc" font-size="16.5" font-weight="800">牛市會掩蓋所有缺點；唯有升息與熊市來臨時，資產體質才會現出原形</text>
+
+            <rect x="26" y="58" width="414" height="156" rx="14" fill="#132238" stroke="#3b82f6" stroke-width="1.8"/>
+            <text x="48" y="90" fill="#93c5fd" font-size="16" font-weight="900">🌊 漲潮期（牛市大晴天・看似人人股神）</text>
+            <text x="48" y="122" fill="#e2e8f0" font-size="13.5">• 借錢開槓桿、買 2 倍 ETF、高息 mREITs 看似都賺</text>
+            <text x="48" y="148" fill="#e2e8f0" font-size="13.5">• 資金寬鬆、大家都在水上漂，看不出誰沒穿泳褲</text>
+            <text x="48" y="182" fill="#fde68a" font-size="13.5" font-weight="700">⚠️ 誤把「牛市運氣」當成自己的投資實力</text>
+
+            <rect x="480" y="58" width="414" height="156" rx="14" fill="#231218" stroke="#ef4444" stroke-width="1.8"/>
+            <text x="502" y="90" fill="#fca5a5" font-size="16" font-weight="900">🏖️ 退潮期（升息／股災來臨・立刻現形）</text>
+            <text x="502" y="122" fill="#fecaca" font-size="13.5">• 融資與高槓桿遇到大跌：斷頭出場、波動耗損重傷</text>
+            <text x="502" y="148" fill="#fecaca" font-size="13.5">• 00712 高槓桿影子銀行：升息夾殺、淨值跌落個位數</text>
+            <text x="502" y="182" fill="#6ee7b7" font-size="13.5" font-weight="800">✅ 穿好泳褲的人：分散大盤 ＋ 資產配置 ＋ 零負債</text>
+          </svg>
+        </div>
+
+        <div class="grid-2">
+          <div class="mini-card bl">
+            <h3>不要在漲潮時羨慕「裸泳的人」</h3>
+            <ul>
+              <li>多頭年看到別人靠槓桿或高息商品翻倍，很容易心動跟進；但只要遇到一次 2008 或 2022 級別的退潮，高風險結構就會一次性歸零或腰斬。</li>
+            </ul>
+          </div>
+          <div class="mini-card em">
+            <h3>如何確定自己穿好了泳褲？</h3>
+            <ul>
+              <li>遠離 <a href="00712-mreit.html" style="color: var(--coral); font-weight: 800;">00712 陷阱</a> 與不當槓桿（<a href="sso-vs-voo.html" style="color: var(--amber); font-weight: 800;">SSO 實證</a>），用低成本市值型 ETF 搭配股債與急用金！</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部課程導覽 -->
+    <nav class="lesson-pager" aria-label="課程前後頁切換">
+      <a class="pager-link" href="00712-mreit.html">← 上一頁：⚠️ 00712 陷阱警示</a>
+      <a class="pager-link next" href="06_quiz.html">下一頁：⭐ 綜合小測驗（50 題） →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本頁所整理之投資金句與圖解分析皆僅供「投資理財觀念教學」用途，不構成任何個別標的買賣建議。實務投資請務必考量自身風險承受度、資產配置與長期財務規劃。
+      </div>
+      <div>投資教學・指數學派系列｜💬 投資金句（全單檔離線可互動）</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var QUOTES_LIST = [
+        {
+          text: '「複雜的事簡單做，簡單的事重複做。」',
+          note: '行動心法：選對低成本大盤 ETF → 定期定額 → 長期抱住不動。'
+        },
+        {
+          text: '「一股不賣，奇蹟自來。」',
+          note: '前提是買進分散的市值型大盤（0050 / VOO / VT），別抱單一地雷股！'
+        },
+        {
+          text: '「小麥下跌時你沒有小麥，當小麥上漲時你也不會有。」—— 科斯托蘭尼',
+          note: '留足急用金再投資，股災時才不會被迫賣在谷底而錯過反彈。'
+        },
+        {
+          text: '「買股票是剝削沒買股票的人的勞動力。」',
+          note: '年輕靠勞力存本金，儘早轉成大盤 ETF 成為「資本的一份子」。'
+        },
+        {
+          text: '「別人恐懼時我貪婪，別人貪婪時我恐懼。」—— 巴菲特',
+          note: '定期定額與股債再平衡，就是最穩健的自動逆向紀律。'
+        },
+        {
+          text: '「第一條規則：永遠不要虧錢；第二條規則：永遠不要忘記第一條規則。」—— 巴菲特',
+          note: '遠離高槓桿斷頭與本金耗損陷阱，虧 80% 需要漲 400% 才能回本！'
+        },
+        {
+          text: '「直到潮水退去，才知道誰在裸泳。」—— 巴菲特',
+          note: '牛市會掩蓋風險，唯有保持低槓桿、分散大盤與資產配置，退潮才站得穩！'
+        }
+      ];
+
+      var drawIdx = 0;
+      var btnDraw = document.getElementById('btn-draw-quote');
+      var drawQuoteText = document.getElementById('draw-quote-text');
+      var drawQuoteNote = document.getElementById('draw-quote-note');
+
+      btnDraw.addEventListener('click', function () {
+        drawIdx = (drawIdx + 1) % QUOTES_LIST.length;
+        drawQuoteText.textContent = QUOTES_LIST[drawIdx].text;
+        drawQuoteNote.textContent = QUOTES_LIST[drawIdx].note;
+      });
+
+      var filterBtns = document.querySelectorAll('[data-filter]');
+      var quoteSections = document.querySelectorAll('.quote-section');
+
+      for (var i = 0; i < filterBtns.length; i++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var cat = btn.getAttribute('data-filter');
+            for (var j = 0; j < filterBtns.length; j++) filterBtns[j].classList.remove('active');
+            btn.classList.add('active');
+            for (var k = 0; k < quoteSections.length; k++) {
+              var sec = quoteSections[k];
+              if (cat === 'all' || sec.getAttribute('data-cat') === cat) {
+                sec.classList.remove('hidden');
+              } else {
+                sec.classList.add('hidden');
+              }
+            }
+          });
+        })(filterBtns[i]);
+      }
+    })();
+  </script>
+</body>
+</html>
