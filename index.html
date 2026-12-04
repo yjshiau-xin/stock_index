@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="wf-large-font">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -423,6 +423,294 @@
       .hero-pillars { grid-template-columns: 1fr; }
     }
   </style>
+<!-- WF_WIDESCREEN_STYLE_START -->
+  <style id="wf-widescreen-css">
+    /* ===== 寬螢幕課堂教學版 ＋ 左欄導覽 ＋ 投影大字模式（預設開啟） ===== */
+    html.wf-large-font {
+      font-size: 21px !important;
+    }
+    body.wf-wide-ready {
+      padding-left: 288px;
+      transition: padding-left 0.22s ease;
+    }
+    body.wf-wide-ready.wf-collapsed {
+      padding-left: 0;
+    }
+    body.wf-wide-ready .site-nav {
+      display: none !important;
+    }
+    body.wf-wide-ready .hero-inner,
+    body.wf-wide-ready .container,
+    body.wf-wide-ready .footer-inner {
+      max-width: 1620px !important;
+      width: 100%;
+    }
+    body.wf-wide-ready .container {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+    body.wf-wide-ready .hero {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+    body.wf-wide-ready .site-footer {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+
+    /* 左側固定導覽欄（字級採固定 px，不受大字模式影響） */
+    .wf-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 288px;
+      z-index: 900;
+      background: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      box-shadow: 2px 0 18px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      font-size: 14px;
+      line-height: 1.45;
+      color: #0f172a;
+      transition: transform 0.22s ease;
+    }
+    body.wf-collapsed .wf-sidebar {
+      transform: translateX(-100%);
+    }
+
+    .wf-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 18px 16px;
+      border-bottom: 1px solid #f1f5f9;
+      text-decoration: none;
+      color: inherit;
+    }
+    .wf-brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0d9488, #2563eb);
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+    }
+    .wf-brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .wf-brand-sub {
+      font-size: 12.5px;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .wf-controls {
+      padding: 14px 16px 16px;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .wf-ctrl-btn {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      border: 1.5px solid #e2e8f0;
+      background: #ffffff;
+      color: #334155;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .wf-ctrl-btn:hover {
+      border-color: #94a3b8;
+      background: #f8fafc;
+    }
+    .wf-ctrl-btn.is-on {
+      background: #0f766e;
+      border-color: #0f766e;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.26);
+    }
+    .wf-ctrl-btn.is-on:hover {
+      background: #115e59;
+      border-color: #115e59;
+    }
+    .wf-ctrl-state {
+      font-size: 12px;
+      font-weight: 700;
+      opacity: 0.88;
+    }
+
+    .wf-group {
+      padding: 14px 14px 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .wf-group:last-child {
+      border-bottom: none;
+      padding-bottom: 24px;
+    }
+    .wf-group-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #64748b;
+      letter-spacing: 0.04em;
+      padding: 0 8px 8px;
+    }
+
+    .wf-toc-list,
+    .wf-course-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .wf-toc-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .wf-toc-link:hover {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wf-toc-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      flex-shrink: 0;
+    }
+    .wf-toc-link.is-active {
+      background: #ecfdf5;
+      border-color: #99f6e4;
+      color: #0f766e;
+      font-weight: 800;
+    }
+    .wf-toc-link.is-active .wf-toc-dot {
+      background: #0f766e;
+    }
+
+    .wf-course-link {
+      display: flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+    }
+    .wf-course-link:hover {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wf-course-link.is-active {
+      background: #eef2ff;
+      border-color: #c7d2fe;
+      color: #1d4ed8;
+      font-weight: 800;
+    }
+
+    /* 收合後浮動展開按鈕 */
+    .wf-expand-btn {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      z-index: 910;
+      appearance: none;
+      display: none;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: 11px;
+      border: 1.5px solid #cbd5e1;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 800;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+      cursor: pointer;
+    }
+    .wf-expand-btn:hover {
+      background: #ffffff;
+      border-color: #0f766e;
+      color: #0f766e;
+    }
+    body.wf-collapsed .wf-expand-btn {
+      display: inline-flex;
+    }
+
+    /* 手機／平板抽屜模式 */
+    .wf-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      z-index: 890;
+    }
+    @media (max-width: 1024px) {
+      body.wf-wide-ready {
+        padding-left: 0 !important;
+      }
+      body.wf-wide-ready .container,
+      body.wf-wide-ready .hero,
+      body.wf-wide-ready .site-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      .wf-sidebar {
+        transform: translateX(-100%);
+      }
+      body.wf-mobile-open .wf-sidebar {
+        transform: translateX(0);
+      }
+      body.wf-mobile-open .wf-backdrop {
+        display: block;
+      }
+      .wf-expand-btn {
+        display: inline-flex;
+      }
+      body.wf-mobile-open .wf-expand-btn {
+        display: none;
+      }
+    }
+  </style>
+<!-- WF_WIDESCREEN_STYLE_END -->
 </head>
 <body>
   <nav class="site-nav" aria-label="主要導覽">
@@ -1001,5 +1289,210 @@
       <div>投資教學・指數學派系列｜全單檔靜態網頁，免安裝即可於瀏覽器閱讀與互動</div>
     </div>
   </footer>
+<!-- WF_WIDESCREEN_SCRIPT_START -->
+  <script id="wf-widescreen-js">
+    (function () {
+      'use strict';
+      if (document.getElementById('wf-sidebar')) return;
+
+      var LS_FONT = 'agy_wf_large_font';
+      var LS_SIDEBAR = 'agy_wf_sidebar_collapsed';
+
+      // 預設開啟投影大字模式（除非使用者明確關閉過）
+      var savedFont = null;
+      try { savedFont = localStorage.getItem(LS_FONT); } catch (e) {}
+      var isLarge = (savedFont === null) ? true : (savedFont === '1');
+      document.documentElement.classList.toggle('wf-large-font', isLarge);
+
+      var savedCollapsed = false;
+      try { savedCollapsed = (localStorage.getItem(LS_SIDEBAR) === '1'); } catch (e) {}
+
+      document.body.classList.add('wf-wide-ready');
+      if (savedCollapsed && window.innerWidth > 1024) {
+        document.body.classList.add('wf-collapsed');
+      }
+
+      // 擷取既有導覽列連結（單一事實來源）
+      var navBrand = document.querySelector('.site-nav .nav-brand');
+      var homeHref = navBrand ? navBrand.getAttribute('href') : 'index.html';
+      var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.site-nav .nav-links a'));
+
+      // 收集本課章節
+      var tocItems = [];
+      var heroEl = document.querySelector('header.hero') || document.querySelector('header');
+      if (heroEl) {
+        if (!heroEl.id) heroEl.id = 'wf-top-hero';
+        var heroH1 = heroEl.querySelector('h1');
+        var heroTxt = heroH1 ? heroH1.textContent.replace(/\s+/g, ' ').trim() : '導論總覽';
+        if (heroTxt.length > 12) heroTxt = heroTxt.slice(0, 12) + '…';
+        tocItems.push({ id: heroEl.id, label: '00 導論・' + heroTxt, el: heroEl });
+      }
+
+      var sections = Array.prototype.slice.call(document.querySelectorAll('main section'));
+      for (var i = 0; i < sections.length; i++) {
+        var sec = sections[i];
+        if (!sec.id) sec.id = 'wf-sec-' + (i + 1);
+        var label = '';
+        var kicker = sec.querySelector('.kicker, .section-kicker, .q-badge');
+        var h2 = sec.querySelector('h2');
+        var qText = sec.querySelector('.quote-text');
+        if (h2) {
+          var h2Txt = h2.textContent.replace(/\s+/g, ' ').trim();
+          var shortH2 = h2Txt.split('：')[0].split('？')[0].trim();
+          if (shortH2.length > 14) shortH2 = shortH2.slice(0, 14) + '…';
+          if (kicker) {
+            var kTxt = kicker.textContent.replace(/\s+/g, ' ').trim().split('・')[0].trim();
+            if (kTxt.length <= 10 && shortH2.indexOf(kTxt) === -1) {
+              label = kTxt + '・' + shortH2;
+            } else {
+              label = shortH2;
+            }
+          } else {
+            label = shortH2;
+          }
+        } else if (qText) {
+          var qt = qText.textContent.replace(/[「」\s]+/g, '').trim();
+          if (qt.length > 12) qt = qt.slice(0, 12) + '…';
+          var kq = kicker ? kicker.textContent.split('・')[0].trim() : ('金句 ' + (i + 1));
+          label = kq + '・' + qt;
+        } else {
+          var aria = sec.getAttribute('aria-label') || ('章節 ' + (i + 1));
+          label = aria.length > 15 ? aria.slice(0, 15) + '…' : aria;
+        }
+        if (label.length > 20) label = label.slice(0, 20) + '…';
+        tocItems.push({ id: sec.id, label: label, el: sec });
+      }
+
+      // 建立左欄 DOM
+      var aside = document.createElement('aside');
+      aside.id = 'wf-sidebar';
+      aside.className = 'wf-sidebar';
+      aside.setAttribute('aria-label', '寬螢幕課堂側邊導覽');
+
+      var tocHtml = tocItems.map(function (item, idx) {
+        return '<a class="wf-toc-link' + (idx === 0 ? ' is-active' : '') + '" href="#' + item.id + '" data-toc-id="' + item.id + '">' +
+               '<span class="wf-toc-dot"></span><span>' + item.label + '</span></a>';
+      }).join('');
+
+      var courseHtml = navAnchors.map(function (a) {
+        var isAct = a.classList.contains('active');
+        return '<a class="wf-course-link' + (isAct ? ' is-active' : '') + '" href="' + a.getAttribute('href') + '">' +
+               a.textContent.trim() + '</a>';
+      }).join('');
+
+      aside.innerHTML =
+        '<a class="wf-brand" href="' + homeHref + '">' +
+          '<span class="wf-brand-badge">指</span>' +
+          '<div>' +
+            '<div class="wf-brand-title">投資教學・指數學派</div>' +
+            '<div class="wf-brand-sub">寬螢幕課堂教學版</div>' +
+          '</div>' +
+        '</a>' +
+        '<div class="wf-controls">' +
+          '<button type="button" class="wf-ctrl-btn' + (isLarge ? ' is-on' : '') + '" id="wf-btn-font" aria-pressed="' + (isLarge ? 'true' : 'false') + '">' +
+            '<span>📽️ 投影大字模式</span>' +
+            '<span class="wf-ctrl-state" id="wf-font-state">' + (isLarge ? '開啟中' : '標準字') + '</span>' +
+          '</button>' +
+          '<button type="button" class="wf-ctrl-btn" id="wf-btn-toggle">' +
+            '<span>◧ 收合側欄</span>' +
+            '<span class="wf-ctrl-state">全寬畫布</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="wf-group">' +
+          '<div class="wf-group-title">本課章節導覽</div>' +
+          '<div class="wf-toc-list" id="wf-toc-list">' + tocHtml + '</div>' +
+        '</div>' +
+        '<div class="wf-group">' +
+          '<div class="wf-group-title">系列課程選單</div>' +
+          '<div class="wf-course-list" id="wf-course-list">' + courseHtml + '</div>' +
+        '</div>';
+
+      var expandBtn = document.createElement('button');
+      expandBtn.type = 'button';
+      expandBtn.id = 'wf-expand-btn';
+      expandBtn.className = 'wf-expand-btn';
+      expandBtn.innerHTML = '◨ 展開側欄';
+
+      var backdrop = document.createElement('div');
+      backdrop.className = 'wf-backdrop';
+      backdrop.id = 'wf-backdrop';
+
+      document.body.insertBefore(backdrop, document.body.firstChild);
+      document.body.insertBefore(expandBtn, document.body.firstChild);
+      document.body.insertBefore(aside, document.body.firstChild);
+
+      // 投影大字模式切換
+      var btnFont = document.getElementById('wf-btn-font');
+      var fontState = document.getElementById('wf-font-state');
+      btnFont.addEventListener('click', function () {
+        isLarge = !isLarge;
+        document.documentElement.classList.toggle('wf-large-font', isLarge);
+        btnFont.classList.toggle('is-on', isLarge);
+        btnFont.setAttribute('aria-pressed', isLarge ? 'true' : 'false');
+        fontState.textContent = isLarge ? '開啟中' : '標準字';
+        try { localStorage.setItem(LS_FONT, isLarge ? '1' : '0'); } catch (e) {}
+      });
+
+      // 收合／展開側欄
+      var btnToggle = document.getElementById('wf-btn-toggle');
+      btnToggle.addEventListener('click', function () {
+        if (window.innerWidth <= 1024) {
+          document.body.classList.remove('wf-mobile-open');
+        } else {
+          document.body.classList.add('wf-collapsed');
+          try { localStorage.setItem(LS_SIDEBAR, '1'); } catch (e) {}
+        }
+      });
+      expandBtn.addEventListener('click', function () {
+        if (window.innerWidth <= 1024) {
+          document.body.classList.add('wf-mobile-open');
+        } else {
+          document.body.classList.remove('wf-collapsed');
+          try { localStorage.setItem(LS_SIDEBAR, '0'); } catch (e) {}
+        }
+      });
+      backdrop.addEventListener('click', function () {
+        document.body.classList.remove('wf-mobile-open');
+      });
+
+      // 點擊章節連結（手機自動收起抽屜）
+      var tocLinks = Array.prototype.slice.call(aside.querySelectorAll('.wf-toc-link'));
+      function setActiveToc(id) {
+        for (var k = 0; k < tocLinks.length; k++) {
+          tocLinks[k].classList.toggle('is-active', tocLinks[k].getAttribute('data-toc-id') === id);
+        }
+      }
+      for (var t = 0; t < tocLinks.length; t++) {
+        (function (lnk) {
+          lnk.addEventListener('click', function () {
+            setActiveToc(lnk.getAttribute('data-toc-id'));
+            document.body.classList.remove('wf-mobile-open');
+          });
+        })(tocLinks[t]);
+      }
+
+      // ScrollSpy 自動追蹤目前章節
+      var ticking = false;
+      function updateScrollSpy() {
+        ticking = false;
+        var currentId = tocItems.length ? tocItems[0].id : '';
+        var offset = 140;
+        for (var s = 0; s < tocItems.length; s++) {
+          var rect = tocItems[s].el.getBoundingClientRect();
+          if (rect.top <= offset) {
+            currentId = tocItems[s].id;
+          }
+        }
+        if (currentId) setActiveToc(currentId);
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollSpy);
+        }
+      }, { passive: true });
+    })();
+  </script>
+<!-- WF_WIDESCREEN_SCRIPT_END -->
 </body>
 </html>
