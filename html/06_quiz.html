@@ -1426,6 +1426,7 @@
         </div>
 
         <div class="action-btns">
+          <button type="button" class="btn-shuffle" id="btn-sound" aria-pressed="true">🔊 音效：開</button>
           <button type="button" class="btn-shuffle" id="btn-shuffle">🔀 重新打亂再測一次</button>
           <a class="btn-view-summary" href="#radar-summary">📡 看雷達圖 ↓</a>
         </div>
@@ -1459,7 +1460,7 @@
 
         <div class="q-footer">
           <button type="button" class="q-nav-btn" id="btn-prev">← 上一題</button>
-          <span class="kbd-hint">⌨️ 快捷鍵：1～4 作答・Enter 下一題</span>
+          <span class="kbd-hint" id="kbd-hint">⌨️ 快捷鍵：1～4 作答・Enter 下一題（答題後 3 秒自動跳題）</span>
           <button type="button" class="q-nav-btn primary" id="btn-next">下一題 →</button>
         </div>
       </div>
@@ -2417,6 +2418,105 @@
       var btnPrev = document.getElementById('btn-prev');
       var btnNext = document.getElementById('btn-next');
       var btnShuffle = document.getElementById('btn-shuffle');
+      var btnSound = document.getElementById('btn-sound');
+      var kbdHint = document.getElementById('kbd-hint');
+
+      var soundEnabled = true;
+      var audioCtx = null;
+
+      function playQuizSound(isCorrect) {
+        if (!soundEnabled) return;
+        try {
+          var Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+
+          var now = audioCtx.currentTime;
+          var notes = isCorrect
+            ? [
+                { freq: 523.25, start: 0,    dur: 0.11, type: 'triangle', vol: 0.16 },
+                { freq: 659.25, start: 0.08, dur: 0.12, type: 'triangle', vol: 0.16 },
+                { freq: 783.99, start: 0.16, dur: 0.22, type: 'triangle', vol: 0.18 }
+              ]
+            : [
+                { freq: 246.94, start: 0,    dur: 0.14, type: 'sawtooth', vol: 0.08 },
+                { freq: 185.00, start: 0.11, dur: 0.24, type: 'triangle', vol: 0.12 }
+              ];
+
+          for (var n = 0; n < notes.length; n++) {
+            var spec = notes[n];
+            var osc = audioCtx.createOscillator();
+            var gain = audioCtx.createGain();
+            osc.type = spec.type;
+            osc.frequency.setValueAtTime(spec.freq, now + spec.start);
+            gain.gain.setValueAtTime(0.001, now + spec.start);
+            gain.gain.exponentialRampToValueAtTime(spec.vol, now + spec.start + 0.015);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + spec.start + spec.dur);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + spec.start);
+            osc.stop(now + spec.start + spec.dur + 0.02);
+          }
+        } catch (e) {}
+      }
+
+      if (btnSound) {
+        btnSound.addEventListener('click', function () {
+          soundEnabled = !soundEnabled;
+          btnSound.textContent = soundEnabled ? '🔊 音效：開' : '🔇 音效：關';
+          btnSound.setAttribute('aria-pressed', soundEnabled ? 'true' : 'false');
+        });
+      }
+
+      var autoNextTimer = null;
+      var autoNextInterval = null;
+      var DEFAULT_HINT = '⌨️ 快捷鍵：1～4 作答・Enter 下一題（答題後 3 秒自動跳題）';
+
+      function clearAutoNext() {
+        if (autoNextTimer) {
+          clearTimeout(autoNextTimer);
+          autoNextTimer = null;
+        }
+        if (autoNextInterval) {
+          clearInterval(autoNextInterval);
+          autoNextInterval = null;
+        }
+        if (kbdHint) kbdHint.textContent = DEFAULT_HINT;
+      }
+
+      function scheduleAutoNext() {
+        clearAutoNext();
+        var list = getActiveList();
+        var isLast = (state.currentIndex >= list.length - 1);
+        var remain = 3;
+        if (kbdHint) {
+          kbdHint.textContent = isLast
+            ? ('⏱️ ' + remain + ' 秒後自動前往八軸雷達圖…')
+            : ('⏱️ ' + remain + ' 秒後自動跳下一題…');
+        }
+        autoNextInterval = setInterval(function () {
+          remain -= 1;
+          if (remain > 0 && kbdHint) {
+            kbdHint.textContent = isLast
+              ? ('⏱️ ' + remain + ' 秒後自動前往八軸雷達圖…')
+              : ('⏱️ ' + remain + ' 秒後自動跳下一題…');
+          }
+        }, 1000);
+        autoNextTimer = setTimeout(function () {
+          clearAutoNext();
+          var curList = getActiveList();
+          if (state.currentIndex < curList.length - 1) {
+            state.currentIndex += 1;
+            renderQuestionArea();
+          } else {
+            var sumSec = document.getElementById('radar-summary');
+            if (sumSec && sumSec.scrollIntoView) {
+              sumSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        }, 3000);
+      }
 
       var radarSvg = document.getElementById('radar-svg');
       var matrixSvg = document.getElementById('matrix-svg');
@@ -2516,6 +2616,7 @@
               btn.classList.add('is-current');
             }
             btn.addEventListener('click', function () {
+              clearAutoNext();
               state.currentIndex = idx;
               renderQuestionArea();
             });
@@ -2603,6 +2704,8 @@
           isCorrect: isCorrect
         };
         renderAll();
+        playQuizSound(isCorrect);
+        scheduleAutoNext();
       }
 
       function escapeHtml(str) {
@@ -2796,6 +2899,7 @@
           }
         }
         if (foundIdx !== -1) {
+          clearAutoNext();
           state.currentIndex = foundIdx;
           renderQuestionArea();
           var ws = document.getElementById('quiz-workspace');
@@ -2933,6 +3037,7 @@
       for (var t = 0; t < modeTabs.length; t++) {
         (function (tab) {
           tab.addEventListener('click', function () {
+            clearAutoNext();
             state.mode = tab.getAttribute('data-mode');
             state.currentIndex = 0;
             syncModeTabs();
@@ -2942,6 +3047,7 @@
       }
 
       btnPrev.addEventListener('click', function () {
+        clearAutoNext();
         if (state.currentIndex > 0) {
           state.currentIndex -= 1;
           renderQuestionArea();
@@ -2949,6 +3055,7 @@
       });
 
       btnNext.addEventListener('click', function () {
+        clearAutoNext();
         var list = getActiveList();
         if (state.currentIndex < list.length - 1) {
           state.currentIndex += 1;
@@ -2962,6 +3069,7 @@
       });
 
       btnShuffle.addEventListener('click', function () {
+        clearAutoNext();
         state.deck = cloneAndBuildDeck(true);
         state.answers = {};
         state.currentIndex = 0;
@@ -2980,6 +3088,7 @@
             handleSelectOption(q, idx);
           }
         } else if (ev.key === 'Enter' && state.answers[q.id]) {
+          clearAutoNext();
           if (state.currentIndex < list.length - 1) {
             state.currentIndex += 1;
             renderQuestionArea();
