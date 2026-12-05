@@ -347,6 +347,20 @@
       color: var(--ink-soft);
       flex: 1;
     }
+    .topic-card .card-list {
+      margin: 0 0 14px;
+      padding-left: 1.15em;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .topic-card .card-list li + li {
+      margin-top: 6px;
+    }
+    .topic-card .card-list strong {
+      color: var(--navy);
+    }
     .card-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1238,44 +1252,47 @@
         </div>
       </a>
 
-      <!-- 推薦書單（5+1 本指數經典 ＆ 2 本交易震撼教育） -->
+      <!-- 推薦書單（5+1 本指數經典 ＆ 2 本實戰警示） -->
       <a class="topic-card" href="html/books.html">
         <div class="card-thumb">
-          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="推薦書單：5+1本指數經典與2本震撼教育縮圖">
+          <svg viewBox="0 0 440 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="推薦書單：5+1本指數經典與2本實戰警示縮圖">
             <rect width="440" height="185" rx="10" fill="#0b1220"/>
-            <text x="20" y="28" fill="#f8fafc" font-size="15.5" font-weight="800">5＋1 本指數經典 ＆ 2 本震撼教育</text>
-            <!-- 5 本正道卡片 -->
+            <text x="20" y="28" fill="#f8fafc" font-size="15.5" font-weight="800">5＋1 本指數經典 ＆ 2 本實戰警示</text>
+            <!-- 5+1 本正道卡片 -->
             <g transform="translate(20, 44)">
               <rect width="254" height="124" rx="8" fill="#0d2b22" stroke="#10b981" stroke-width="1.2"/>
-              <text x="14" y="24" fill="#6ee7b7" font-size="13.5" font-weight="800">📘 指數正道：心態・低成本・0050</text>
-              <text x="14" y="46" fill="#e2e8f0" font-size="11.5">• 《約翰伯格投資常識》柏格低成本</text>
-              <text x="14" y="66" fill="#e2e8f0" font-size="11.5">• 《漫步華爾街》隨機漫步與效率市場</text>
-              <text x="14" y="86" fill="#e2e8f0" font-size="11.5">• 《投資金律》資產配置四大支柱</text>
-              <text x="14" y="106" fill="#fde68a" font-size="11.5">• 《長期買進》0050／大盤實戰心法</text>
+              <text x="12" y="24" fill="#6ee7b7" font-size="13" font-weight="800">📘 指數正道（5＋P.S. 1 本）</text>
+              <text x="12" y="46" fill="#e2e8f0" font-size="11">• 《致富心態》・《持續買進》</text>
+              <text x="12" y="66" fill="#e2e8f0" font-size="11">• 《約翰伯格投資常識》・《漫步華爾街》</text>
+              <text x="12" y="86" fill="#fde68a" font-size="11">• 《長期買進》周冠男 0050 實戰</text>
+              <text x="12" y="106" fill="#a7f3d0" font-size="11">• P.S.《指數致富》周歧原實務</text>
             </g>
-            <!-- 2 本警示卡片 -->
+            <!-- 2 本實戰警示卡片 -->
             <g transform="translate(284, 44)">
               <rect width="136" height="124" rx="8" fill="#2a1216" stroke="#ef4444" stroke-width="1.2"/>
-              <text x="10" y="24" fill="#fca5a5" font-size="13" font-weight="800">🔥 震撼教育</text>
-              <text x="10" y="48" fill="#fecaca" font-size="11">• 《股票作手回憶錄》</text>
-              <text x="16" y="66" fill="#cbd5e1" font-size="10.5">李佛摩悲劇宿命</text>
-              <text x="10" y="88" fill="#fecaca" font-size="11">• 《專職期貨交易者》</text>
-              <text x="16" y="106" fill="#cbd5e1" font-size="10.5">巨人傑極致代價</text>
+              <text x="10" y="24" fill="#fca5a5" font-size="12.5" font-weight="800">🔥 實戰警示（2 本）</text>
+              <text x="10" y="48" fill="#fecaca" font-size="10.8">• 《股票作手回憶錄》</text>
+              <text x="16" y="66" fill="#cbd5e1" font-size="10.5">李佛摩・破產代價</text>
+              <text x="10" y="88" fill="#fecaca" font-size="10.8">• 《巨人思維》</text>
+              <text x="16" y="106" fill="#cbd5e1" font-size="10.5">巨人傑・期貨修羅場</text>
             </g>
           </svg>
         </div>
         <div class="card-body">
           <div class="card-meta">
-            <span class="badge badge-emerald">經典與震撼教育</span>
+            <span class="badge badge-emerald">5＋1 本指數經典 ＆ 2 本實戰警示</span>
             <span class="card-num">READING・5＋1＋2 本</span>
           </div>
-          <h3>📚 推薦書單：5＋1 本指數經典 ＆ 2 本交易修羅場</h3>
-          <p>精選 5 本指數正道經典（伯格、漫步華爾街、投資金律、勝券在握、長期買進）＋延伸《指數致富》；另加映李佛摩與巨人傑 2 本震撼教育，親眼看懂個股與期貨交易有多難！</p>
+          <h3>📚 推薦書單：5＋1 本指數經典 ＆ 2 本個股期貨警示</h3>
+          <ul class="card-list">
+            <li><strong>指數正道（5＋P.S. 1 本）：</strong>《致富心態》、《約翰柏格投資常識》、《漫步華爾街》、《持續買進》、《長期買進》（周冠男，0050 實戰）＋ P.S.《指數致富》（周歧原）。</li>
+            <li><strong>實戰警示（2 本）：</strong>《股票作手回憶錄》（李佛摩，個股與槓桿破產代價）、《巨人思維》（巨人傑，台股短線與期貨修羅場）。</li>
+          </ul>
           <div class="card-tags">
-            <span>約翰伯格經典</span>
-            <span>長期買進0050</span>
-            <span>李佛摩警示</span>
-            <span>巨人傑真實代價</span>
+            <span>長期買進 0050</span>
+            <span>P.S. 指數致富</span>
+            <span>李佛摩</span>
+            <span>巨人傑</span>
           </div>
           <span class="card-cta">查看書單 →</span>
         </div>
