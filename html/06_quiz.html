@@ -52,7 +52,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ===== 全站共用頂部導覽列（7 顆連結） ===== */
+    /* ===== 全站共用頂部導覽列（12 個連結） ===== */
     .site-nav {
       position: sticky;
       top: 0;
@@ -1399,7 +1399,7 @@
 <!-- WF_WIDESCREEN_STYLE_END -->
 </head>
 <body>
-  <!-- 全站共用頂部導覽列（8 顆連結） -->
+  <!-- 全站共用頂部導覽列（12 個連結） -->
   <nav class="site-nav" aria-label="主要導覽">
     <div class="nav-inner">
       <a class="nav-brand" href="../index.html">
@@ -2717,7 +2717,7 @@
          測驗狀態（單一事實來源）
       ========================================================= */
       var state = {
-        mode: 'all',          // 'all' | 'bogle' | 'voo' | 'etf' | 'sso' | 'mreit'
+        mode: 'all',          // 'all' | 'basics' | 'indexEtf' | 'bogle' | 'voo' | 'etf' | 'alloc' | 'sso' | 'mreit' | 'quotes'
         currentIndex: 0,
         deck: [],
         answers: {}
@@ -3154,7 +3154,7 @@
           };
         }
 
-        // 三層同心六邊形網格（33% / 66% / 100%）
+        // 三層同心九邊形網格（33% / 66% / 100%）
         var rings = [0.333, 0.666, 1.0];
         var gridSvg = '';
         for (var rIdx = 0; rIdx < rings.length; rIdx++) {
@@ -3168,7 +3168,7 @@
                      '" stroke-dasharray="' + (rIdx === 2 ? 'none' : '4 3') + '"/>';
         }
 
-        // 6 條輻射軸線
+        // 9 條輻射軸線
         var axisLinesSvg = '';
         for (var ai = 0; ai < axes.length; ai++) {
           var endP = polar(axes[ai].angleDeg, maxR);

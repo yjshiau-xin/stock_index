@@ -1709,26 +1709,42 @@
         })(pickBtns[i]);
       }
 
-      /* ===== 2. 書單分類篩選 ===== */
+      /* ===== 2. 書單分類篩選與跳轉連動 ===== */
       var filterBtns = document.querySelectorAll('[data-filter]');
       var bookCards = document.querySelectorAll('.book-card');
+
+      function applyFilter(cat) {
+        for (var j = 0; j < filterBtns.length; j++) {
+          var isAct = filterBtns[j].getAttribute('data-filter') === cat;
+          filterBtns[j].classList.toggle('active', isAct);
+        }
+        for (var k = 0; k < bookCards.length; k++) {
+          var card = bookCards[k];
+          if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        }
+      }
 
       for (var f = 0; f < filterBtns.length; f++) {
         (function (btn) {
           btn.addEventListener('click', function () {
-            var cat = btn.getAttribute('data-filter');
-            for (var j = 0; j < filterBtns.length; j++) filterBtns[j].classList.remove('active');
-            btn.classList.add('active');
-            for (var k = 0; k < bookCards.length; k++) {
-              var card = bookCards[k];
-              if (cat === 'all' || card.getAttribute('data-cat') === cat) {
-                card.classList.remove('hidden');
-              } else {
-                card.classList.add('hidden');
-              }
-            }
+            applyFilter(btn.getAttribute('data-filter'));
           });
         })(filterBtns[f]);
+      }
+
+      if (pickJump) {
+        pickJump.addEventListener('click', function () {
+          var href = pickJump.getAttribute('href');
+          if (!href || href.charAt(0) !== '#') return;
+          var target = document.getElementById(href.slice(1));
+          if (target && target.classList.contains('hidden')) {
+            applyFilter('all');
+          }
+        });
       }
     })();
   </script>
