@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="wf-large-font">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 推薦書單｜5＋1 本指數經典 ＆ 2 本個股期貨震撼教育｜投資教學</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --navy-3: #334155;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --emerald: #059669;
+      --emerald-bg: #ecfdf5;
+      --amber: #d97706;
+      --amber-bg: #fffbeb;
+      --coral: #dc2626;
+      --coral-bg: #fef2f2;
+      --blue: #2563eb;
+      --blue-bg: #eff6ff;
+      --indigo: #4f46e5;
+      --indigo-bg: #eef2ff;
+      --teal: #0d9488;
+      --teal-bg: #f0fdfa;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 全站共用頂部導覽列 ===== */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 18px;
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.02rem;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10b981, #2563eb);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 900;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      padding: 8px 0;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 9px;
+      transition: background 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+    .nav-links a.active {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+    }
+    .nav-links a.nav-quiz {
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .nav-links a.nav-quiz:hover {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fef3c7;
+    }
+
+    /* ===== Hero 區塊 ===== */
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(16, 185, 129, 0.2), transparent 46%),
+                  radial-gradient(circle at 12% 88%, rgba(220, 38, 38, 0.18), transparent 46%),
+                  linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      padding: 46px 20px 54px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.96fr 1.14fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.95rem, 3.3vw, 2.65rem);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #6ee7b7, #fde68a, #fca5a5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: #cbd5e1;
+      margin: 0 0 22px;
+      max-width: 530px;
+    }
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .hero-kpi {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .hero-kpi strong {
+      display: block;
+      font-size: 1.02rem;
+      color: #6ee7b7;
+      margin-bottom: 2px;
+    }
+    .hero-kpi.amber strong {
+      color: #fde68a;
+    }
+    .hero-kpi.warn strong {
+      color: #fca5a5;
+    }
+    .hero-kpi span {
+      font-size: 0.82rem;
+      color: #e2e8f0;
+    }
+    .hero-visual {
+      background: rgba(11, 18, 32, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+    }
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ===== 主內容區 ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .section {
+      margin-bottom: 42px;
+      scroll-margin-top: 84px;
+    }
+    .section-head {
+      margin-bottom: 18px;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .kicker-em { background: var(--emerald-bg); color: var(--emerald); }
+    .kicker-bl { background: var(--blue-bg); color: var(--blue); }
+    .kicker-am { background: var(--amber-bg); color: var(--amber); }
+    .kicker-in { background: var(--indigo-bg); color: var(--indigo); }
+    .kicker-co { background: var(--coral-bg); color: var(--coral); }
+    .section-head h2 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+    }
+
+    /* 一句話重點盒 */
+    .oneliner {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--emerald-bg);
+      border: 1.5px solid #a7f3d0;
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: #065f46;
+      font-size: 1rem;
+    }
+    .oneliner.coral {
+      background: var(--coral-bg);
+      border-color: #fecaca;
+      color: #991b1b;
+    }
+    .oneliner.blue {
+      background: var(--blue-bg);
+      border-color: #bfdbfe;
+      color: #1e40af;
+    }
+    .oneliner.amber {
+      background: var(--amber-bg);
+      border-color: #fde68a;
+      color: #92400e;
+    }
+    .oneliner-icon {
+      font-size: 1.45rem;
+      flex-shrink: 0;
+    }
+
+    /* 互動按鈕群組 */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .pill-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--navy-3);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .pill-btn:hover {
+      border-color: var(--navy-3);
+      color: var(--navy);
+    }
+    .pill-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+    }
+    .pill-btn.danger.active {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      border-color: #dc2626;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(220, 38, 38, 0.28);
+    }
+
+    /* 互動選書結果箱 */
+    .pick-result {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 20px 24px;
+      border-left: 6px solid #10b981;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 20px;
+      align-items: center;
+    }
+    .pick-result.is-warn {
+      border-left-color: #ef4444;
+    }
+    .pick-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.22);
+      color: #6ee7b7;
+      margin-bottom: 8px;
+    }
+    .pick-result.is-warn .pick-badge {
+      background: rgba(239, 68, 68, 0.24);
+      color: #fca5a5;
+    }
+    .pick-result h3 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      color: #ffffff;
+    }
+    .pick-result p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+    .pick-action {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .pick-jump {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 9px 14px;
+      border-radius: 10px;
+      transition: transform 0.15s ease;
+    }
+    .pick-result.is-warn .pick-jump {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+    }
+    .pick-jump:hover { transform: translateY(-1px); }
+
+    .svg-box {
+      background: #0b1220;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+    .svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* 書單卡片網格 */
+    .book-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      border-left: 6px solid var(--emerald);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .book-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.09);
+    }
+    .book-card.blue { border-left-color: var(--blue); }
+    .book-card.indigo { border-left-color: var(--indigo); }
+    .book-card.amber { border-left-color: var(--amber); }
+    .book-card.teal { border-left-color: var(--teal); }
+    .book-card.ps-card {
+      border: 1.5px dashed #6366f1;
+      border-left: 6px solid var(--indigo);
+      background: linear-gradient(180deg, #ffffff 0%, #f5f7ff 100%);
+    }
+    .book-card.coral {
+      border-left-color: var(--coral);
+      background: linear-gradient(180deg, #ffffff 0%, #fff9f9 100%);
+    }
+    .book-card.hidden {
+      display: none;
+    }
+
+    .book-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .book-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .book-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .book-num {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 900;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: var(--emerald-bg);
+      color: var(--emerald);
+    }
+    .book-card.blue .book-num { background: var(--blue-bg); color: var(--blue); }
+    .book-card.indigo .book-num,
+    .book-card.ps-card .book-num { background: var(--indigo-bg); color: var(--indigo); }
+    .book-card.amber .book-num { background: var(--amber-bg); color: var(--amber); }
+    .book-card.teal .book-num { background: var(--teal-bg); color: var(--teal); }
+    .book-card.coral .book-num { background: var(--coral-bg); color: var(--coral); }
+
+    .book-level {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .book-card h3 {
+      margin: 4px 0 0;
+      font-size: clamp(1.28rem, 2vw, 1.52rem);
+      color: var(--navy);
+      line-height: 1.32;
+    }
+    .book-en {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .book-lesson-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 6px 13px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      color: var(--navy);
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .book-lesson-link:hover {
+      border-color: var(--navy);
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .book-quote {
+      background: var(--navy);
+      border-radius: 12px;
+      padding: 13px 18px;
+      margin-bottom: 16px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #fde68a;
+    }
+    .book-card.ps-card .book-quote {
+      background: #1e1b4b;
+      border: 1px solid rgba(129, 140, 248, 0.45);
+      color: #e0e7ff;
+    }
+    .book-card.coral .book-quote {
+      background: #2b1218;
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fecaca;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .mini-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 15px 18px;
+    }
+    .mini-card.em { border-top: 4px solid #10b981; }
+    .mini-card.bl { border-top: 4px solid #3b82f6; }
+    .mini-card.in { border-top: 4px solid #6366f1; }
+    .mini-card.am { border-top: 4px solid #f59e0b; }
+    .mini-card.co { border-top: 4px solid #ef4444; }
+    .mini-card h4 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+    .mini-card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--ink-soft);
+      font-size: 0.93rem;
+    }
+    .mini-card li { margin-bottom: 5px; }
+
+    /* 比較表 */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-top: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      font-size: 0.93rem;
+    }
+    th, td {
+      padding: 13px 15px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    .tag-good {
+      display: inline-block;
+      background: var(--emerald-bg);
+      color: var(--emerald);
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+    .tag-ps {
+      display: inline-block;
+      background: var(--indigo-bg);
+      color: var(--indigo);
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+    .tag-bad {
+      display: inline-block;
+      background: var(--coral-bg);
+      color: var(--coral);
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+
+    /* 警示分界橫幅 */
+    .reality-banner {
+      background: linear-gradient(135deg, #2b1218 0%, #0f172a 100%);
+      color: #f8fafc;
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      border: 1.5px solid rgba(239, 68, 68, 0.5);
+      margin-bottom: 22px;
+    }
+    .reality-banner h3 {
+      margin: 0 0 8px;
+      font-size: 1.32rem;
+      color: #fca5a5;
+    }
+    .reality-banner p {
+      margin: 0;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+    }
+
+    /* 底部課程導覽 */
+    .lesson-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+    .pager-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      transition: all 0.16s ease;
+    }
+    .pager-link:hover {
+      border-color: var(--navy);
+      transform: translateY(-1px);
+    }
+    .pager-link.next {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+    }
+
+    /* ===== 全站共用頁尾 ===== */
+    .site-footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      padding: 28px 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.18);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-disclaimer {
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner, .grid-2, .grid-3, .pick-result { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .hero-kpis { grid-template-columns: 1fr; }
+    }
+  </style>
+<!-- WF_WIDESCREEN_STYLE_START -->
+  <style id="wf-widescreen-css">
+    /* ===== 寬螢幕課堂教學版 ＋ 左欄導覽 ＋ 投影大字模式（預設開啟） ===== */
+    html.wf-large-font {
+      font-size: 21px !important;
+    }
+    body.wf-wide-ready {
+      padding-left: 288px;
+      transition: padding-left 0.22s ease;
+    }
+    body.wf-wide-ready.wf-collapsed {
+      padding-left: 0;
+    }
+    body.wf-wide-ready .site-nav {
+      display: none !important;
+    }
+    body.wf-wide-ready .hero-inner,
+    body.wf-wide-ready .container,
+    body.wf-wide-ready .footer-inner {
+      max-width: 1620px !important;
+      width: 100%;
+    }
+    body.wf-wide-ready .container {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+    body.wf-wide-ready .hero {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+    body.wf-wide-ready .site-footer {
+      padding-left: 36px;
+      padding-right: 36px;
+    }
+
+    /* 左側固定導覽欄（字級採固定 px，不受大字模式影響） */
+    .wf-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 288px;
+      z-index: 900;
+      background: #ffffff;
+      border-right: 1px solid #e2e8f0;
+      box-shadow: 2px 0 18px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      font-size: 14px;
+      line-height: 1.45;
+      color: #0f172a;
+      transition: transform 0.22s ease;
+    }
+    body.wf-collapsed .wf-sidebar {
+      transform: translateX(-100%);
+    }
+
+    .wf-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 18px 16px;
+      border-bottom: 1px solid #f1f5f9;
+      text-decoration: none;
+      color: inherit;
+    }
+    .wf-brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0d9488, #2563eb);
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+    }
+    .wf-brand-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+    }
+    .wf-brand-sub {
+      font-size: 12.5px;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .wf-controls {
+      padding: 14px 16px 16px;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .wf-ctrl-btn {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      border: 1.5px solid #e2e8f0;
+      background: #ffffff;
+      color: #334155;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .wf-ctrl-btn:hover {
+      border-color: #94a3b8;
+      background: #f8fafc;
+    }
+    .wf-ctrl-btn.is-on {
+      background: #0f766e;
+      border-color: #0f766e;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.26);
+    }
+    .wf-ctrl-btn.is-on:hover {
+      background: #115e59;
+      border-color: #115e59;
+    }
+    .wf-ctrl-state {
+      font-size: 12px;
+      font-weight: 700;
+      opacity: 0.88;
+    }
+
+    .wf-group {
+      padding: 14px 14px 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .wf-group:last-child {
+      border-bottom: none;
+      padding-bottom: 24px;
+    }
+    .wf-group-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #64748b;
+      letter-spacing: 0.04em;
+      padding: 0 8px 8px;
+    }
+
+    .wf-toc-list,
+    .wf-course-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .wf-toc-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .wf-toc-link:hover {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wf-toc-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      flex-shrink: 0;
+    }
+    .wf-toc-link.is-active {
+      background: #ecfdf5;
+      border-color: #99f6e4;
+      color: #0f766e;
+      font-weight: 800;
+    }
+    .wf-toc-link.is-active .wf-toc-dot {
+      background: #0f766e;
+    }
+
+    .wf-course-link {
+      display: flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      color: #334155;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+    }
+    .wf-course-link:hover {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wf-course-link.is-active {
+      background: #eef2ff;
+      border-color: #c7d2fe;
+      color: #1d4ed8;
+      font-weight: 800;
+    }
+
+    /* 收合後浮動展開按鈕 */
+    .wf-expand-btn {
+      position: fixed;
+      top: 14px;
+      left: 14px;
+      z-index: 910;
+      appearance: none;
+      display: none;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: 11px;
+      border: 1.5px solid #cbd5e1;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      color: #0f172a;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 800;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+      cursor: pointer;
+    }
+    .wf-expand-btn:hover {
+      background: #ffffff;
+      border-color: #0f766e;
+      color: #0f766e;
+    }
+    body.wf-collapsed .wf-expand-btn {
+      display: inline-flex;
+    }
+
+    /* 手機／平板抽屜模式 */
+    .wf-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      z-index: 890;
+    }
+    @media (max-width: 1024px) {
+      body.wf-wide-ready {
+        padding-left: 0 !important;
+      }
+      body.wf-wide-ready .container,
+      body.wf-wide-ready .hero,
+      body.wf-wide-ready .site-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      .wf-sidebar {
+        transform: translateX(-100%);
+      }
+      body.wf-mobile-open .wf-sidebar {
+        transform: translateX(0);
+      }
+      body.wf-mobile-open .wf-backdrop {
+        display: block;
+      }
+      .wf-expand-btn {
+        display: inline-flex;
+      }
+      body.wf-mobile-open .wf-expand-btn {
+        display: none;
+      }
+    }
+  </style>
+<!-- WF_WIDESCREEN_STYLE_END -->
+</head>
+<body>
+  <!-- 全站共用頂部導覽列 -->
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-brand-badge">指</span>
+        <span>投資教學・指數學派</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">🏠 首頁</a>
+        <a href="00_invest-basics.html">00 投資是什麼</a>
+        <a href="01_index-etf.html">01 什麼是指數ETF</a>
+        <a href="02_john-bogle.html">02 約翰・伯格</a>
+        <a href="03_voo-vs-brkb.html">03 VOO vs BRK.B</a>
+        <a href="04_etf-compare.html">04 0050 / VOO / VT</a>
+        <a href="05_asset-allocation.html">05 資產配置</a>
+        <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
+        <a href="00712-mreit.html">⚠️ 00712 陷阱</a>
+        <a href="quotes.html">💬 投資金句</a>
+        <a href="books.html" class="active">📚 推薦書單</a>
+        <a href="06_quiz.html" class="nav-quiz">⭐ 小測驗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero 區塊 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">📚 必讀書單・5 本指數經典（＋P.S. 1 本）＋ 2 本實戰震撼教育</div>
+        <h1>看懂 <span>5＋1 本指數正道</span><br>與 2 本交易修羅場</h1>
+        <p class="hero-lead">
+          5 本指數必讀（含 0050 實戰代表作<strong>《長期買進》</strong>）加上 P.S. 延伸<strong>《指數致富》</strong>，幫你打通台美大盤投資；另加映<strong>李佛摩</strong>與<strong>巨人傑</strong> 2 本震撼教育，親眼看懂個股與期貨有多難！
+        </p>
+        <div class="hero-kpis">
+          <div class="hero-kpi">
+            <strong>📘 5 本正道經典</strong>
+            <span>心態・低成本・數據・0050</span>
+          </div>
+          <div class="hero-kpi amber">
+            <strong>📌 P.S. 1 本延伸</strong>
+            <span>周歧原《指數致富》補強</span>
+          </div>
+          <div class="hero-kpi warn">
+            <strong>🔥 2 本震撼教育</strong>
+            <span>李佛摩 ＆ 巨人傑真實代價</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SVG #1：Hero 書單架構全景圖 -->
+      <div class="hero-visual" aria-label="推薦書單全景架構圖：5 本指數經典、P.S. 1 本延伸對比 2 本個股與期貨實戰">
+        <svg viewBox="0 0 560 404" xmlns="http://www.w3.org/2000/svg" role="img">
+          <rect width="560" height="404" rx="14" fill="#0b1220"/>
+          <text x="24" y="34" fill="#f8fafc" font-size="17" font-weight="800">一圖秒懂：為什麼這份書單要「正反一起讀」？</text>
+          <text x="24" y="55" fill="#94a3b8" font-size="13">既要學會正確的台美指數方法，也要看清高難度戰場的真實殘酷</text>
+
+          <!-- 上半部：5 本指數正道 -->
+          <rect x="22" y="72" width="516" height="130" rx="14" fill="#0d2b22" stroke="#10b981" stroke-width="1.8"/>
+          <text x="40" y="98" fill="#6ee7b7" font-size="14.5" font-weight="900">✅ 正道建基｜5 本指數學派必讀（多數人的最佳解）</text>
+          <g transform="translate(38, 112)">
+            <rect x="0" y="0" width="90" height="74" rx="9" fill="#132238" stroke="#34d399"/>
+            <text x="45" y="24" fill="#6ee7b7" font-size="11.5" font-weight="800" text-anchor="middle">① 心態</text>
+            <text x="45" y="45" fill="#f8fafc" font-size="12.5" font-weight="800" text-anchor="middle">致富心態</text>
+            <text x="45" y="63" fill="#94a3b8" font-size="11" text-anchor="middle">行為大於智商</text>
+
+            <rect x="98" y="0" width="90" height="74" rx="9" fill="#132238" stroke="#34d399"/>
+            <text x="143" y="24" fill="#6ee7b7" font-size="11.5" font-weight="800" text-anchor="middle">② 聖經</text>
+            <text x="143" y="45" fill="#f8fafc" font-size="12" font-weight="800" text-anchor="middle">柏格投資常識</text>
+            <text x="143" y="63" fill="#94a3b8" font-size="11" text-anchor="middle">低成本鐵律</text>
+
+            <rect x="196" y="0" width="90" height="74" rx="9" fill="#132238" stroke="#60a5fa"/>
+            <text x="241" y="24" fill="#93c5fd" font-size="11.5" font-weight="800" text-anchor="middle">③ 實證</text>
+            <text x="241" y="45" fill="#f8fafc" font-size="12" font-weight="800" text-anchor="middle">漫步華爾街</text>
+            <text x="241" y="63" fill="#94a3b8" font-size="11" text-anchor="middle">破除選股迷思</text>
+
+            <rect x="294" y="0" width="90" height="74" rx="9" fill="#132238" stroke="#fbbf24"/>
+            <text x="339" y="24" fill="#fde68a" font-size="11.5" font-weight="800" text-anchor="middle">④ 執行</text>
+            <text x="339" y="45" fill="#f8fafc" font-size="12.5" font-weight="800" text-anchor="middle">持續買進</text>
+            <text x="339" y="63" fill="#94a3b8" font-size="11" text-anchor="middle">數據實戰指南</text>
+
+            <rect x="392" y="0" width="92" height="74" rx="9" fill="#132238" stroke="#2dd4bf"/>
+            <text x="438" y="24" fill="#5eead4" font-size="11.5" font-weight="800" text-anchor="middle">⑤ 0050</text>
+            <text x="438" y="45" fill="#f8fafc" font-size="12.5" font-weight="800" text-anchor="middle">長期買進</text>
+            <text x="438" y="63" fill="#94a3b8" font-size="11" text-anchor="middle">周冠男・台股</text>
+          </g>
+
+          <!-- 中段：P.S. 加碼 1 本 -->
+          <rect x="22" y="212" width="516" height="44" rx="11" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="6 4"/>
+          <text x="40" y="239" fill="#e0e7ff" font-size="13.5" font-weight="800">📌 P.S. 加碼延伸｜《指數致富》（周歧原）— 台灣人視角的台美指數實務總整理</text>
+
+          <!-- 下半部：2 本高難度實戰 -->
+          <rect x="22" y="268" width="516" height="120" rx="14" fill="#2b1218" stroke="#ef4444" stroke-width="1.8"/>
+          <text x="40" y="294" fill="#fca5a5" font-size="14.5" font-weight="900">⚠️ 實戰警示｜2 本名著看清「個股 ＆ 期貨」有多難</text>
+
+          <rect x="38" y="307" width="234" height="68" rx="10" fill="#1a121b" stroke="#f87171"/>
+          <text x="52" y="331" fill="#fecaca" font-size="13.5" font-weight="900">⑥ 股票作手回憶錄（李佛摩）</text>
+          <text x="52" y="350" fill="#cbd5e1" font-size="12">百年天才仍四度破產：揭開</text>
+          <text x="52" y="366" fill="#fca5a5" font-size="12" font-weight="700">個股投機、人性與槓桿反噬</text>
+
+          <rect x="288" y="307" width="234" height="68" rx="10" fill="#1a121b" stroke="#fb923c"/>
+          <text x="302" y="331" fill="#fed7aa" font-size="13.5" font-weight="900">⑦ 巨人思維（巨人傑）</text>
+          <text x="302" y="350" fill="#cbd5e1" font-size="12">台灣頂尖大戶親述：期貨與短線</text>
+          <text x="302" y="366" fill="#fdba74" font-size="12" font-weight="700">是比職業運動還卷的極限競技</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ========== UNIT 01：互動選書與總覽 ========== -->
+    <section class="section" id="book-picker">
+      <div class="section-head">
+        <span class="kicker kicker-bl">UNIT 01・3 秒挑出你的第一本</span>
+        <h2>你現在最想解決哪個問題？點一下直接推薦</h2>
+        <p>不必一次買齊全部書單，依照你現在的狀態挑 1 本開始讀，吸收效果最好。</p>
+      </div>
+
+      <div class="card">
+        <div class="btn-row" role="tablist" aria-label="閱讀情境快速推薦">
+          <button type="button" class="pill-btn active" data-pick="beginner">🌱 剛起步，想建立正確金錢觀</button>
+          <button type="button" class="pill-btn" data-pick="lowcost">✂️ 想搞懂為何低成本指數能贏專家</button>
+          <button type="button" class="pill-btn" data-pick="action">📅 糾結「該等低點還是現在買」</button>
+          <button type="button" class="pill-btn" data-pick="tw0050">🇹🇼 想看台灣 0050 實戰與在地指南</button>
+          <button type="button" class="pill-btn danger" data-pick="trading">🔥 手癢想炒個股、做當沖或期貨</button>
+        </div>
+
+        <div class="pick-result" id="pick-result" aria-live="polite">
+          <div>
+            <span class="pick-badge" id="pick-badge">首推入門書・閱讀門檻最低</span>
+            <h3 id="pick-title">《致富心態》（The Psychology of Money）</h3>
+            <p id="pick-desc">沒有難懂的財報公式，全書用 18 個精彩故事讓你秒懂：投資贏家靠的不是最高智商，而是「活在場內夠久」與控制貪婪恐懼。</p>
+          </div>
+          <div class="pick-action">
+            <div style="font-size: 0.86rem; color: #94a3b8; font-weight: 700;" id="pick-meta">作者：摩根・豪瑟｜對應：第 00 課、投資金句</div>
+            <a class="pick-jump" id="pick-jump" href="#book-1">直接看本書導讀 ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== UNIT 02：5 本指數學派推薦書單 ＋ P.S. 1 本 ========== -->
+    <section class="section" id="index-books">
+      <div class="section-head">
+        <span class="kicker kicker-em">UNIT 02・指數正道必讀（5 本 ＋ P.S. 1 本）</span>
+        <h2>打造穩健財富骨幹：5 本指數經典 ＋ P.S. 在地實戰</h2>
+        <p>從國際經典一路銜接到台灣最接地氣的 0050 實戰與指數化操作，與本站課程完全呼應。</p>
+      </div>
+
+      <div class="oneliner">
+        <span class="oneliner-icon">📘</span>
+        <span>這幾本書有一個共通結論：一般投資人不需要打敗市場，只要用極低成本「擁有整個市場（如 0050 / VOO / VT）」並長期堅持，就能擊敗絕大多數專業經理人。</span>
+      </div>
+
+      <!-- 篩選列 -->
+      <div class="btn-row" role="tablist" aria-label="書單篩選">
+        <button type="button" class="pill-btn active" data-filter="all">📚 顯示全部書單（8 本）</button>
+        <button type="button" class="pill-btn" data-filter="index">✅ 只看指數正道（5＋P.S. 1 本）</button>
+        <button type="button" class="pill-btn danger" data-filter="hard">⚠️ 只看個股／期貨警示（2 本）</button>
+      </div>
+
+      <div class="book-stack">
+        <!-- 書 1 -->
+        <article class="book-card" data-cat="index" id="book-1">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">必讀 01・心態啟蒙</span>
+                <span class="book-level">閱讀難度：★☆☆☆☆（國小國中生也能聽懂故事）</span>
+              </div>
+              <h3>《致富心態》</h3>
+              <span class="book-en">The Psychology of Money｜作者：摩根・豪瑟（Morgan Housel）</span>
+            </div>
+            <a class="book-lesson-link" href="00_invest-basics.html">🔗 對應：00 投資是什麼</a>
+          </div>
+
+          <div class="book-quote">💬 核心啟發：「理財成果與你的聰明才智關聯不大，關鍵在於你如何控制自己的行為。」</div>
+
+          <div class="grid-2">
+            <div class="mini-card em">
+              <h4>這本書能幫你建立什麼？</h4>
+              <ul>
+                <li><strong>複利靠時間而非暴利</strong>：巴菲特超過 9 成財富是在 65 歲後累積，重點是「長期留在場內」。</li>
+                <li><strong>保留安全邊際</strong>：留足現金與退路，才不會在股災時被迫賣在最低點。</li>
+                <li><strong>懂得「知足」</strong>：避免為了賺不需要的錢，去冒承擔不起的槓桿風險。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>最適合誰先讀？</h4>
+              <ul>
+                <li>完全沒有財經背景的新手、學生或親子共讀。</li>
+                <li>每次看到股市大漲就想追、大跌就想賣，總覺得「心態穩不住」的投資人。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 書 2 -->
+        <article class="book-card blue" data-cat="index" id="book-2">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">必讀 02・指數聖經</span>
+                <span class="book-level">閱讀難度：★★☆☆☆（數字直白、邏輯鋒利）</span>
+              </div>
+              <h3>《約翰柏格投資常識》</h3>
+              <span class="book-en">The Little Book of Common Sense Investing｜作者：約翰・伯格（John C. Bogle）</span>
+            </div>
+            <a class="book-lesson-link" href="02_john-bogle.html">🔗 對應：02 約翰・伯格</a>
+          </div>
+
+          <div class="book-quote">💬 核心啟發：「別在草堆裡找針，直接買下整座草堆——而且要選內扣費最低的那一座！」</div>
+
+          <div class="grid-2">
+            <div class="mini-card em">
+              <h4>這本書能幫你建立什麼？</h4>
+              <ul>
+                <li><strong>成本重要假說（CMH）</strong>：用國中算術證明，所有投資人的總報酬扣掉高費用後，整體必定輸給大盤。</li>
+                <li><strong>徹底看懂內扣費殺傷力</strong>：1%～2% 的年費經過 30 年複利，足以吃掉近三到四成資產。</li>
+                <li><strong>分辨真指數與偽包裝</strong>：遠離高費率主動基金、流行主題型與頻繁換股的產品。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>最適合誰先讀？</h4>
+              <ul>
+                <li>還在猶豫「主動基金經理人這麼專業，為什麼不能打敗大盤？」的人。</li>
+                <li>想從指數基金創始人親口理解 VOO / VT / 0050 核心信仰的讀者。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 書 3 -->
+        <article class="book-card indigo" data-cat="index" id="book-3">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">必讀 03・經典實證</span>
+                <span class="book-level">閱讀難度：★★★☆☆（份量紮實、案例豐富）</span>
+              </div>
+              <h3>《漫步華爾街》</h3>
+              <span class="book-en">A Random Walk Down Wall Street｜作者：墨頓・墨基爾（Burton G. Malkiel）</span>
+            </div>
+            <a class="book-lesson-link" href="01_index-etf.html">🔗 對應：01 什麼是指數 ETF</a>
+          </div>
+
+          <div class="book-quote">💬 核心啟發：「矇住眼睛的猴子朝財經報紙射飛鏢挑出的股票，表現常與華爾街專家不相上下。」</div>
+
+          <div class="grid-2">
+            <div class="mini-card em">
+              <h4>這本書能幫你建立什麼？</h4>
+              <ul>
+                <li><strong>百年泡沫史一次看懂</strong>：從鬱金香狂熱、南海泡沫、2000 網路泡沫到加密貨幣，看穿人類貪婪如何重複。</li>
+                <li><strong>檢驗技術分析與基本面</strong>：用大量實證說明為何短期股價難以穩定預測，線圖與明牌常是事後諸葛。</li>
+                <li><strong>生命週期配置藍圖</strong>：依 20 歲、40 歲、60 歲以上提供具體的股債配置思考框架。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>最適合誰先讀？</h4>
+              <ul>
+                <li>對 K 線、技術指標、財經名嘴明牌仍抱有幻想，想看硬派學術實證的人。</li>
+                <li>想一次打通金融史、市場效率與指數投資脈絡的進階讀者。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 書 4 -->
+        <article class="book-card amber" data-cat="index" id="book-4">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">必讀 04・數據執行</span>
+                <span class="book-level">閱讀難度：★★☆☆☆（圖表超多、問題超貼近現實）</span>
+              </div>
+              <h3>《持續買進》</h3>
+              <span class="book-en">Just Keep Buying｜作者：尼克・馬朱利（Nick Maggiulli）</span>
+            </div>
+            <a class="book-lesson-link" href="03_voo-vs-brkb.html">🔗 對應：03 VOO vs BRK.B</a>
+          </div>
+
+          <div class="book-quote">💬 核心啟發：「就算你是能預知未來低點的『上帝』，空手等股災逢低買進，長期竟然也常輸給每個月持續買進！」</div>
+
+          <div class="grid-2">
+            <div class="mini-card em">
+              <h4>這本書能幫你建立什麼？</h4>
+              <ul>
+                <li><strong>存錢 vs 投資的黃金分界</strong>：年輕資金少時專注提高本業收入；資產滾大後交給市場複利。</li>
+                <li><strong>破解「等低點再買」迷思</strong>：用百年美股回測證明，空手等待崩盤錯過的漲幅與股息，代價遠比買在高點更大。</li>
+                <li><strong>單筆投入 vs 分批進場</strong>：用數據告訴你資金到位時何時該早買、以及心理承受不住時如何折衷。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>最適合誰先讀？</h4>
+              <ul>
+                <li>已經認同 0050 / VOO / VT，但每次看到「股市創歷史新高」就遲遲不敢下單的人。</li>
+                <li>喜歡用現代統計數據解決生活理財難題（買房、存退休金、何時該賣股）的上班族。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 書 5：0050 系列《長期買進》周冠男 -->
+        <article class="book-card teal" data-cat="index" id="book-5">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">必讀 05・0050 台灣實戰</span>
+                <span class="book-level">閱讀難度：★★☆☆☆（台灣觀點、幽默好讀）</span>
+              </div>
+              <h3>《長期買進》</h3>
+              <span class="book-en">財金教授周冠男的 42 堂自制力投資課｜作者：周冠男（政大財管特聘教授）</span>
+            </div>
+            <a class="book-lesson-link" href="04_etf-compare.html">🔗 對應：04 0050 / VOO / VT</a>
+          </div>
+
+          <div class="book-quote">💬 核心啟發：「正確的投資方法其實很無聊——買進 0050 這類市值型大盤 ETF，然後忘記密碼、用自制力戰勝想亂動的手！」</div>
+
+          <div class="grid-2">
+            <div class="mini-card em">
+              <h4>這本書能幫你建立什麼？</h4>
+              <ul>
+                <li><strong>0050 長期持有實證</strong>：用台灣股市真實數據與財金學術研究，證明買進 0050 並長期抱住「躺著就贏」多數選股策略。</li>
+                <li><strong>拆解高股息迷思</strong>：點破「配息只是左手換右手」、殖利率不等於總報酬，避免為了領息犧牲長期複利成長。</li>
+                <li><strong>克服行為財務偏誤</strong>：用 42 堂短課直擊台灣散戶最常犯的過度自信、處置效應（賺一點就跑、賠錢死抱）與擇時幻覺。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>最適合誰先讀？</h4>
+              <ul>
+                <li>想把書本知識直接落地在台灣市場、以 <strong>0050（或 006208）</strong>作為主力標的的讀者。</li>
+                <li>身邊親友都在搶買高股息 ETF，想用財金教授的嚴謹邏輯搞懂「市值型 vs 高股息」差異的人。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- P.S. 加碼 1 本：《指數致富》周歧原 -->
+        <article class="book-card ps-card" data-cat="index" id="book-ps">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">📌 P.S. 加碼推薦・在地實務指南</span>
+                <span class="book-level">閱讀難度：★★☆☆☆（系統化整理、貼近台灣讀者）</span>
+              </div>
+              <h3>P.S.《指數致富》</h3>
+              <span class="book-en">作者：周歧原｜專為台灣投資人整理的台美指數化投資實戰指南</span>
+            </div>
+            <a class="book-lesson-link" href="05_asset-allocation.html">🔗 對應：04 ETF 比較 ＆ 05 資產配置</a>
+          </div>
+
+          <div class="book-quote">📌 P.S. 延伸亮點：「把華爾街的指數學派理論，翻譯成台灣投資人打開券商 App 就能照做的完整地圖！」</div>
+
+          <div class="grid-2">
+            <div class="mini-card in">
+              <h4>為什麼特別 P.S. 推薦這一本？</h4>
+              <ul>
+                <li><strong>補齊在地操作細節</strong>：國外經典（如伯格、墨基爾）多以美國退休帳戶為例；本書從台灣投資人的角度切入，串聯台股與美股大盤 ETF 的配置思維。</li>
+                <li><strong>破除台灣常見投資迷思</strong>：系統化整理被動投資與主動選股、存股的關鍵差別，強化長期抱緊指數的信心。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>適合怎麼搭配閱讀？</h4>
+              <ul>
+                <li>讀完上面 5 本經典後，拿這本當作<strong>「台灣實務總複習」</strong>，把觀念轉化成具體的長期紀律。</li>
+                <li>也很適合送給想入門指數投資、但覺得外國翻譯書語氣偏硬的親友當第一本讀物。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== UNIT 03：特別加映 2 本——李佛摩與巨人傑（個股與期貨的難度） ========== -->
+    <section class="section" id="trading-reality">
+      <div class="section-head">
+        <span class="kicker kicker-co">UNIT 03・特別加映 2 本：個股與期貨的真實難度</span>
+        <h2>為什麼不建議一般人靠「選個股、做期貨」致富？</h2>
+        <p>與其空口說「主動交易很難」，不如直接讀古今兩位頂尖高手的真實紀錄：<strong>傑西・李佛摩</strong>與<strong>巨人傑</strong>。</p>
+      </div>
+
+      <div class="reality-banner">
+        <h3>⚠️ 閱讀這 2 本書的目的：不是要你模仿他們，而是要你「敬畏市場」</h3>
+        <p>
+          很多人看完指數投資會覺得「年化 8%～10% 太慢了，不如自己挑飆股或做台指期賺更快」。這兩本書赤裸呈現了<strong>站在金字塔頂端 0.1% 的交易天才</strong>，背後付出的破產代價、極限工時與心理折磨——讀完你會更珍惜「低成本買下大盤」有多輕鬆珍貴！
+        </p>
+      </div>
+
+      <!-- SVG #2：指數投資 vs 個股/期貨競技場 核心難度對照圖 -->
+      <div class="card" style="margin-bottom: 24px;">
+        <div class="oneliner coral">
+          <span class="oneliner-icon">🥊</span>
+          <span>殘酷真相：買指數 ETF 是「搭上全球經濟順風車」；做個股短線與期貨是「走進奧運級拳擊台」，對手是全球機構與每天復盤 12 小時的職業高手！</span>
+        </div>
+
+        <div class="svg-box" style="margin-bottom: 0;">
+          <svg viewBox="0 0 920 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="指數投資與個股期貨交易難度四維度對照圖">
+            <rect width="920" height="355" rx="12" fill="#0b1220"/>
+            <text x="26" y="34" fill="#f8fafc" font-size="18" font-weight="800">一場截然不同的遊戲：指數 ETF vs 個股／期貨短線交易</text>
+            <text x="26" y="56" fill="#94a3b8" font-size="13">從遊戲規則、對手強度、心理考驗到時間成本，一眼看懂難度落差</text>
+
+            <!-- 左欄：指數 ETF -->
+            <rect x="24" y="74" width="424" height="258" rx="14" fill="#0d2b22" stroke="#10b981" stroke-width="2"/>
+            <text x="46" y="106" fill="#6ee7b7" font-size="16.5" font-weight="900">✅ 指數 ETF 投資（0050 / VOO / VT）</text>
+
+            <rect x="44" y="122" width="384" height="42" rx="9" fill="#132238" stroke="#10b981" stroke-opacity="0.45"/>
+            <text x="58" y="148" fill="#e2e8f0" font-size="13.5"><tspan fill="#6ee7b7" font-weight="800">① 正和遊戲：</tspan>共享全球企業獲利，餅越做越大</text>
+
+            <rect x="44" y="172" width="384" height="42" rx="9" fill="#132238" stroke="#10b981" stroke-opacity="0.45"/>
+            <text x="58" y="198" fill="#e2e8f0" font-size="13.5"><tspan fill="#6ee7b7" font-weight="800">② 不必打敗任何人：</tspan>直接拿走全市場平均報酬</text>
+
+            <rect x="44" y="222" width="384" height="42" rx="9" fill="#132238" stroke="#10b981" stroke-opacity="0.45"/>
+            <text x="58" y="248" fill="#e2e8f0" font-size="13.5"><tspan fill="#6ee7b7" font-weight="800">③ 無槓桿斷頭：</tspan>遇股災忍住不賣，用時間換復原</text>
+
+            <rect x="44" y="272" width="384" height="42" rx="9" fill="#132238" stroke="#10b981" stroke-opacity="0.45"/>
+            <text x="58" y="298" fill="#e2e8f0" font-size="13.5"><tspan fill="#6ee7b7" font-weight="800">④ 時間極省：</tspan>每月設定自動扣款，專心本業生活</text>
+
+            <!-- 中間 VS -->
+            <circle cx="460" cy="203" r="21" fill="#f59e0b" stroke="#0b1220" stroke-width="4"/>
+            <text x="460" y="209" fill="#0f172a" font-size="13.5" font-weight="900" text-anchor="middle">VS</text>
+
+            <!-- 右欄：個股短線與期貨 -->
+            <rect x="472" y="74" width="424" height="258" rx="14" fill="#2b1218" stroke="#ef4444" stroke-width="2"/>
+            <text x="494" y="106" fill="#fca5a5" font-size="16.5" font-weight="900">🔥 個股投機 ＆ 期貨交易（李佛摩／巨人傑戰場）</text>
+
+            <rect x="492" y="122" width="384" height="42" rx="9" fill="#1a121b" stroke="#ef4444" stroke-opacity="0.5"/>
+            <text x="506" y="148" fill="#e2e8f0" font-size="13.5"><tspan fill="#fca5a5" font-weight="800">① 零和／負和：</tspan>期貨扣稅費後，賺的全是別人虧的</text>
+
+            <rect x="492" y="172" width="384" height="42" rx="9" fill="#1a121b" stroke="#ef4444" stroke-opacity="0.5"/>
+            <text x="506" y="198" fill="#e2e8f0" font-size="13.5"><tspan fill="#fca5a5" font-weight="800">② 地獄級對手：</tspan>高頻量化、外資法人、職業專職高手</text>
+
+            <rect x="492" y="222" width="384" height="42" rx="9" fill="#1a121b" stroke="#ef4444" stroke-opacity="0.5"/>
+            <text x="506" y="248" fill="#e2e8f0" font-size="13.5"><tspan fill="#fca5a5" font-weight="800">③ 槓桿與人性：</tspan>一次失控不停損就斷頭歸零（四度破產）</text>
+
+            <rect x="492" y="272" width="384" height="42" rx="9" fill="#1a121b" stroke="#ef4444" stroke-opacity="0.5"/>
+            <text x="506" y="298" fill="#e2e8f0" font-size="13.5"><tspan fill="#fca5a5" font-weight="800">④ 極限工時：</tspan>天天盯盤＋盤後高強度復盤，難以兼職</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="book-stack">
+        <!-- 加映書 6：李佛摩 -->
+        <article class="book-card coral" data-cat="hard" id="book-6">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">警示 01・個股與槓桿警世經典</span>
+                <span class="book-level">難度警示：個股投機 ＆ 槓桿人性考驗</span>
+              </div>
+              <h3>《股票作手回憶錄》（傑西・李佛摩傳奇）</h3>
+              <span class="book-en">Reminiscences of a Stock Operator｜作者：愛德溫・勒菲弗（Edwin Lefèvre）</span>
+            </div>
+            <a class="book-lesson-link" href="quotes.html">🔗 對應：💬 投資金句（裸泳與虧損）</a>
+          </div>
+
+          <div class="book-quote">⚠️ 震撼現實：「連百年一見的天才作手李佛摩，一生都歷經四度破產——打敗他的往往不是行情，而是失控的人性與槓桿。」</div>
+
+          <div class="grid-3">
+            <div class="mini-card co">
+              <h4>1. 天賦頂天仍四度破產</h4>
+              <ul>
+                <li>李佛摩曾在 1929 年大崩盤精準放空狂賺 1 億美元（華爾街傳奇），卻仍多次因過度自信、重倉槓桿與違背自己紀律而破產歸零。</li>
+              </ul>
+            </div>
+            <div class="mini-card am">
+              <h4>2. 個股投機的真實難處</h4>
+              <ul>
+                <li><strong>看對方向還不夠</strong>，進場時機錯了照樣被洗出場。</li>
+                <li>消息面、主力洗盤、流動性危機與「凹單不認賠」的人性弱點，百年來從未改變。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>3. 指數投資人讀完的收穫</h4>
+              <ul>
+                <li>徹底戒掉「我是天選之人、能靠內線或盤感翻十倍」的幻覺。</li>
+                <li>懂得以制度化指數 ETF 保護自己，遠離融資與情緒化追高殺低。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 加映書 7：巨人傑 -->
+        <article class="book-card coral" data-cat="hard" id="book-7">
+          <div class="book-top">
+            <div class="book-title-wrap">
+              <div class="book-meta-row">
+                <span class="book-num">警示 02・台股與期貨實戰真相</span>
+                <span class="book-level">難度警示：期貨零和戰場 ＆ 職業級競爭</span>
+              </div>
+              <h3>《巨人思維》（台灣頂尖交易員・巨人傑）</h3>
+              <span class="book-en">作者：巨人傑｜從小資金一路打進台股與期貨頂尖大戶的真實血淚與紀律</span>
+            </div>
+            <a class="book-lesson-link" href="sso-vs-voo.html">🔗 對應：⚡ SSO 槓桿風險實證</a>
+          </div>
+
+          <div class="book-quote">⚠️ 震撼現實：「市場沒有輕鬆致富的聖杯！短線個股與期貨是職業級競技，當你沒花上萬小時驗證策略就下場，你就是別人的提款機。」</div>
+
+          <div class="grid-3">
+            <div class="mini-card co">
+              <h4>1. 期貨與當沖有多殘酷？</h4>
+              <ul>
+                <li>期貨是標準<strong>負和遊戲</strong>（多空相殺再扣手續費與期交稅），且自帶高倍槓桿，方向看錯若不秒砍停損，虧損會瞬間失控。</li>
+              </ul>
+            </div>
+            <div class="mini-card am">
+              <h4>2. 頂尖贏家背後付出什麼？</h4>
+              <ul>
+                <li>巨人傑書中強調：他靠的是<strong>極致自律、長期高強度復盤、逐筆檢討籌碼與盤面微結構</strong>，不斷淘汰失效策略，絕非靠運氣或幾招指標。</li>
+              </ul>
+            </div>
+            <div class="mini-card bl">
+              <h4>3. 一般上班族讀完的收穫</h4>
+              <ul>
+                <li>認清「下班滑手機看兩眼 K 線就想打敗專職高手」有多不切實際。</li>
+                <li>與其在期貨市場當職業選手的對手，不如乖乖把時間投資本業、資金放進大盤 ETF！</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== UNIT 04：全書單總整理速查表 ========== -->
+    <section class="section" id="summary-table">
+      <div class="section-head">
+        <span class="kicker kicker-in">UNIT 04・全書單一表總覽</span>
+        <h2>5＋1 本指數正道 ＆ 2 本實戰警示速查表</h2>
+        <p>收藏這張表，照順序讀完就擁有完整的台美指數投資防禦網。</p>
+      </div>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>順序</th>
+                <th>書名／作者</th>
+                <th>類型定位</th>
+                <th>核心解決的問題</th>
+                <th>對應本站課程</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>01</strong></td>
+                <td><strong>《致富心態》</strong><br><span style="color:var(--muted); font-size:0.85rem;">摩根・豪瑟</span></td>
+                <td><span class="tag-good">指數正道・心態</span></td>
+                <td>克服貪婪與恐慌，理解時間與安全邊際</td>
+                <td><a href="00_invest-basics.html" style="color:var(--blue); font-weight:700;">00 投資是什麼</a></td>
+              </tr>
+              <tr>
+                <td><strong>02</strong></td>
+                <td><strong>《約翰柏格投資常識》</strong><br><span style="color:var(--muted); font-size:0.85rem;">約翰・伯格</span></td>
+                <td><span class="tag-good">指數正道・聖經</span></td>
+                <td>用算術證明低費用大盤為何完勝高費主動</td>
+                <td><a href="02_john-bogle.html" style="color:var(--blue); font-weight:700;">02 約翰・伯格</a></td>
+              </tr>
+              <tr>
+                <td><strong>03</strong></td>
+                <td><strong>《漫步華爾街》</strong><br><span style="color:var(--muted); font-size:0.85rem;">墨頓・墨基爾</span></td>
+                <td><span class="tag-good">指數正道・實證</span></td>
+                <td>破除技術線圖與明牌迷思，看懂百年泡沫史</td>
+                <td><a href="01_index-etf.html" style="color:var(--blue); font-weight:700;">01 什麼是指數 ETF</a></td>
+              </tr>
+              <tr>
+                <td><strong>04</strong></td>
+                <td><strong>《持續買進》</strong><br><span style="color:var(--muted); font-size:0.85rem;">尼克・馬朱利</span></td>
+                <td><span class="tag-good">指數正道・執行</span></td>
+                <td>解決「該等低點還是現在買」的實戰糾結</td>
+                <td><a href="03_voo-vs-brkb.html" style="color:var(--blue); font-weight:700;">03 VOO vs BRK.B</a></td>
+              </tr>
+              <tr>
+                <td><strong>05</strong></td>
+                <td><strong>《長期買進》</strong><br><span style="color:var(--muted); font-size:0.85rem;">周冠男（0050 系列）</span></td>
+                <td><span class="tag-good">指數正道・0050</span></td>
+                <td>財金學者實證 0050 長抱威力、破解高股息與行為偏誤</td>
+                <td><a href="04_etf-compare.html" style="color:var(--blue); font-weight:700;">04 0050/VOO/VT</a></td>
+              </tr>
+              <tr>
+                <td><strong>P.S.</strong></td>
+                <td><strong>《指數致富》</strong><br><span style="color:var(--muted); font-size:0.85rem;">周歧原</span></td>
+                <td><span class="tag-ps">P.S. 加碼・在地實務</span></td>
+                <td>台灣人視角的台美指數實務總整理與操作補強</td>
+                <td><a href="05_asset-allocation.html" style="color:var(--indigo); font-weight:700;">05 資產配置</a></td>
+              </tr>
+              <tr>
+                <td><strong>警示 1</strong></td>
+                <td><strong>《股票作手回憶錄》</strong><br><span style="color:var(--muted); font-size:0.85rem;">傑西・李佛摩傳奇</span></td>
+                <td><span class="tag-bad">高難度警示・個股</span></td>
+                <td>見證百年天才四度破產，敬畏個股與槓桿風險</td>
+                <td><a href="quotes.html" style="color:var(--coral); font-weight:700;">💬 投資金句</a></td>
+              </tr>
+              <tr>
+                <td><strong>警示 2</strong></td>
+                <td><strong>《巨人思維》</strong><br><span style="color:var(--muted); font-size:0.85rem;">巨人傑</span></td>
+                <td><span class="tag-bad">高難度警示・期貨</span></td>
+                <td>看清台股短線與期貨是職業級零和修羅場</td>
+                <td><a href="sso-vs-voo.html" style="color:var(--coral); font-weight:700;">⚡ SSO vs VOO</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="oneliner amber" style="margin-top: 20px; margin-bottom: 0;">
+          <span class="oneliner-icon">💡</span>
+          <span>最後一句提醒：讀李佛摩與巨人傑，能讓你打從心底尊敬專業交易者的極致付出，同時也徹底明白——對有本業、有家庭的一般人而言，<strong>老老實實買進低成本大盤 ETF（如 0050 / VOO / VT），才是勝率最高的人生選擇</strong>。</span>
+        </div>
+      </div>
+
+      <!-- 底部課程導覽 -->
+      <nav class="lesson-pager" aria-label="課程前後頁切換">
+        <a class="pager-link" href="quotes.html">← 上一頁：💬 投資金句</a>
+        <a class="pager-link" href="../index.html">🏠 返回課程首頁</a>
+        <a class="pager-link next" href="06_quiz.html">下一頁：⭐ 綜合小測驗 →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-disclaimer">
+        ⚠️ 風險提示：本頁推薦書單與觀念整理皆僅供「投資理財閱讀與觀念研究」用途，不構成任何個別證券、期貨、ETF 或投資組合之買賣建議。期貨與槓桿商品具高度虧損風險，投資前請務必審慎評估自身風險承受度。
+      </div>
+      <div>投資教學・指數學派系列｜📚 推薦書單（5＋1 本指數經典 ＆ 2 本個股期貨警示｜全單檔離線可互動）</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ===== 1. 互動選書推薦器 ===== */
+      var PICKS = {
+        beginner: {
+          badge: '首推入門書・閱讀門檻最低',
+          title: '《致富心態》（The Psychology of Money）',
+          desc: '沒有難懂的財報公式，全書用 18 個精彩故事讓你秒懂：投資贏家靠的不是最高智商，而是「活在場內夠久」與控制貪婪恐懼。',
+          meta: '作者：摩根・豪瑟｜對應：第 00 課、投資金句',
+          href: '#book-1',
+          warn: false
+        },
+        lowcost: {
+          badge: '指數學派聖經・必讀經典',
+          title: '《約翰柏格投資常識》＋《漫步華爾街》',
+          desc: '先讀伯格看懂「內扣費吃掉複利」的數學鐵律，再讀墨基爾用半世紀實證破除技術分析與明星基金迷思，信仰一次到位！',
+          meta: '作者：約翰・伯格／墨頓・墨基爾｜對應：第 01、02 課',
+          href: '#book-2',
+          warn: false
+        },
+        action: {
+          badge: '現代數據派・解決下單焦慮',
+          title: '《持續買進》（Just Keep Buying）',
+          desc: '老是怕買在高點、想空手等崩盤再進場？作者用百年數據直接算給你看，為什麼「有錢就買、持續買進」連上帝都難打敗。',
+          meta: '作者：尼克・馬朱利｜對應：第 03、04 課',
+          href: '#book-4',
+          warn: false
+        },
+        tw0050: {
+          badge: '台灣在地實戰・0050 必讀組合',
+          title: '《長期買進》（周冠男）＋ P.S.《指數致富》（周歧原）',
+          desc: '先跟政大周冠男教授用 0050 實證克服行為偏誤、破解高股息迷思，再搭配周歧原《指數致富》補強台美指數實務，落地零障礙！',
+          meta: '作者：周冠男／周歧原｜對應：第 04 課 0050/VOO/VT',
+          href: '#book-5',
+          warn: false
+        },
+        trading: {
+          badge: '⚠️ 醒腦必讀・先看清戰場難度再決定',
+          title: '《股票作手回憶錄》（李佛摩）＋《巨人思維》（巨人傑）',
+          desc: '下單炒短線或進期貨前請先讀完這兩本：看懂百年天才為何四度破產、台灣頂尖高手背後付出多少極限復盤工時，就能清醒評估自己是否該進場！',
+          meta: '聚焦主題：個股投機與期貨零和戰場的真實門檻',
+          href: '#book-6',
+          warn: true
+        }
+      };
+
+      var pickBtns = document.querySelectorAll('[data-pick]');
+      var pickBox = document.getElementById('pick-result');
+      var pickBadge = document.getElementById('pick-badge');
+      var pickTitle = document.getElementById('pick-title');
+      var pickDesc = document.getElementById('pick-desc');
+      var pickMeta = document.getElementById('pick-meta');
+      var pickJump = document.getElementById('pick-jump');
+
+      for (var i = 0; i < pickBtns.length; i++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var key = btn.getAttribute('data-pick');
+            var item = PICKS[key];
+            if (!item) return;
+            for (var j = 0; j < pickBtns.length; j++) pickBtns[j].classList.remove('active');
+            btn.classList.add('active');
+            pickBox.classList.toggle('is-warn', !!item.warn);
+            pickBadge.textContent = item.badge;
+            pickTitle.textContent = item.title;
+            pickDesc.textContent = item.desc;
+            pickMeta.textContent = item.meta;
+            pickJump.setAttribute('href', item.href);
+          });
+        })(pickBtns[i]);
+      }
+
+      /* ===== 2. 書單分類篩選 ===== */
+      var filterBtns = document.querySelectorAll('[data-filter]');
+      var bookCards = document.querySelectorAll('.book-card');
+
+      for (var f = 0; f < filterBtns.length; f++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var cat = btn.getAttribute('data-filter');
+            for (var j = 0; j < filterBtns.length; j++) filterBtns[j].classList.remove('active');
+            btn.classList.add('active');
+            for (var k = 0; k < bookCards.length; k++) {
+              var card = bookCards[k];
+              if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+                card.classList.remove('hidden');
+              } else {
+                card.classList.add('hidden');
+              }
+            }
+          });
+        })(filterBtns[f]);
+      }
+    })();
+  </script>
+<!-- WF_WIDESCREEN_SCRIPT_START -->
+  <script id="wf-widescreen-js">
+    (function () {
+      'use strict';
+      if (document.getElementById('wf-sidebar')) return;
+
+      var LS_FONT = 'agy_wf_large_font';
+      var LS_SIDEBAR = 'agy_wf_sidebar_collapsed';
+
+      // 預設開啟投影大字模式（除非使用者明確關閉過）
+      var savedFont = null;
+      try { savedFont = localStorage.getItem(LS_FONT); } catch (e) {}
+      var isLarge = (savedFont === null) ? true : (savedFont === '1');
+      document.documentElement.classList.toggle('wf-large-font', isLarge);
+
+      var savedCollapsed = false;
+      try { savedCollapsed = (localStorage.getItem(LS_SIDEBAR) === '1'); } catch (e) {}
+
+      document.body.classList.add('wf-wide-ready');
+      if (savedCollapsed && window.innerWidth > 1024) {
+        document.body.classList.add('wf-collapsed');
+      }
+
+      // 擷取既有導覽列連結（單一事實來源）
+      var navBrand = document.querySelector('.site-nav .nav-brand');
+      var homeHref = navBrand ? navBrand.getAttribute('href') : 'index.html';
+      var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.site-nav .nav-links a'));
+
+      // 收集本課章節
+      var tocItems = [];
+      var heroEl = document.querySelector('header.hero') || document.querySelector('header');
+      if (heroEl) {
+        if (!heroEl.id) heroEl.id = 'wf-top-hero';
+        var heroH1 = heroEl.querySelector('h1');
+        var heroTxt = heroH1 ? heroH1.textContent.replace(/\s+/g, ' ').trim() : '導論總覽';
+        if (heroTxt.length > 12) heroTxt = heroTxt.slice(0, 12) + '…';
+        tocItems.push({ id: heroEl.id, label: '00 導論・' + heroTxt, el: heroEl });
+      }
+
+      var sections = Array.prototype.slice.call(document.querySelectorAll('main section'));
+      for (var i = 0; i < sections.length; i++) {
+        var sec = sections[i];
+        if (!sec.id) sec.id = 'wf-sec-' + (i + 1);
+        var label = '';
+        var kicker = sec.querySelector('.kicker, .section-kicker, .q-badge');
+        var h2 = sec.querySelector('h2');
+        var qText = sec.querySelector('.quote-text');
+        if (h2) {
+          var h2Txt = h2.textContent.replace(/\s+/g, ' ').trim();
+          var shortH2 = h2Txt.split('：')[0].split('？')[0].trim();
+          if (shortH2.length > 14) shortH2 = shortH2.slice(0, 14) + '…';
+          if (kicker) {
+            var kTxt = kicker.textContent.replace(/\s+/g, ' ').trim().split('・')[0].trim();
+            if (kTxt.length <= 10 && shortH2.indexOf(kTxt) === -1) {
+              label = kTxt + '・' + shortH2;
+            } else {
+              label = shortH2;
+            }
+          } else {
+            label = shortH2;
+          }
+        } else if (qText) {
+          var qt = qText.textContent.replace(/[「」\s]+/g, '').trim();
+          if (qt.length > 12) qt = qt.slice(0, 12) + '…';
+          var kq = kicker ? kicker.textContent.split('・')[0].trim() : ('金句 ' + (i + 1));
+          label = kq + '・' + qt;
+        } else {
+          var aria = sec.getAttribute('aria-label') || ('章節 ' + (i + 1));
+          label = aria.length > 15 ? aria.slice(0, 15) + '…' : aria;
+        }
+        if (label.length > 20) label = label.slice(0, 20) + '…';
+        tocItems.push({ id: sec.id, label: label, el: sec });
+      }
+
+      // 建立左欄 DOM
+      var aside = document.createElement('aside');
+      aside.id = 'wf-sidebar';
+      aside.className = 'wf-sidebar';
+      aside.setAttribute('aria-label', '寬螢幕課堂側邊導覽');
+
+      var tocHtml = tocItems.map(function (item, idx) {
+        return '<a class="wf-toc-link' + (idx === 0 ? ' is-active' : '') + '" href="#' + item.id + '" data-toc-id="' + item.id + '">' +
+               '<span class="wf-toc-dot"></span><span>' + item.label + '</span></a>';
+      }).join('');
+
+      var courseHtml = navAnchors.map(function (a) {
+        var isAct = a.classList.contains('active');
+        return '<a class="wf-course-link' + (isAct ? ' is-active' : '') + '" href="' + a.getAttribute('href') + '">' +
+               a.textContent.trim() + '</a>';
+      }).join('');
+
+      aside.innerHTML =
+        '<a class="wf-brand" href="' + homeHref + '">' +
+          '<span class="wf-brand-badge">指</span>' +
+          '<div>' +
+            '<div class="wf-brand-title">投資教學・指數學派</div>' +
+            '<div class="wf-brand-sub">寬螢幕課堂教學版</div>' +
+          '</div>' +
+        '</a>' +
+        '<div class="wf-controls">' +
+          '<button type="button" class="wf-ctrl-btn' + (isLarge ? ' is-on' : '') + '" id="wf-btn-font" aria-pressed="' + (isLarge ? 'true' : 'false') + '">' +
+            '<span>📽️ 投影大字模式</span>' +
+            '<span class="wf-ctrl-state" id="wf-font-state">' + (isLarge ? '開啟中' : '標準字') + '</span>' +
+          '</button>' +
+          '<button type="button" class="wf-ctrl-btn" id="wf-btn-toggle">' +
+            '<span>◧ 收合側欄</span>' +
+            '<span class="wf-ctrl-state">全寬畫布</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="wf-group">' +
+          '<div class="wf-group-title">本課章節導覽</div>' +
+          '<div class="wf-toc-list" id="wf-toc-list">' + tocHtml + '</div>' +
+        '</div>' +
+        '<div class="wf-group">' +
+          '<div class="wf-group-title">系列課程選單</div>' +
+          '<div class="wf-course-list" id="wf-course-list">' + courseHtml + '</div>' +
+        '</div>';
+
+      var expandBtn = document.createElement('button');
+      expandBtn.type = 'button';
+      expandBtn.id = 'wf-expand-btn';
+      expandBtn.className = 'wf-expand-btn';
+      expandBtn.innerHTML = '◨ 展開側欄';
+
+      var backdrop = document.createElement('div');
+      backdrop.className = 'wf-backdrop';
+      backdrop.id = 'wf-backdrop';
+
+      document.body.insertBefore(backdrop, document.body.firstChild);
+      document.body.insertBefore(expandBtn, document.body.firstChild);
+      document.body.insertBefore(aside, document.body.firstChild);
+
+      // 投影大字模式切換
+      var btnFont = document.getElementById('wf-btn-font');
+      var fontState = document.getElementById('wf-font-state');
+      btnFont.addEventListener('click', function () {
+        isLarge = !isLarge;
+        document.documentElement.classList.toggle('wf-large-font', isLarge);
+        btnFont.classList.toggle('is-on', isLarge);
+        btnFont.setAttribute('aria-pressed', isLarge ? 'true' : 'false');
+        fontState.textContent = isLarge ? '開啟中' : '標準字';
+        try { localStorage.setItem(LS_FONT, isLarge ? '1' : '0'); } catch (e) {}
+      });
+
+      // 收合／展開側欄
+      var btnToggle = document.getElementById('wf-btn-toggle');
+      btnToggle.addEventListener('click', function () {
+        if (window.innerWidth <= 1024) {
+          document.body.classList.remove('wf-mobile-open');
+        } else {
+          document.body.classList.add('wf-collapsed');
+          try { localStorage.setItem(LS_SIDEBAR, '1'); } catch (e) {}
+        }
+      });
+      expandBtn.addEventListener('click', function () {
+        if (window.innerWidth <= 1024) {
+          document.body.classList.add('wf-mobile-open');
+        } else {
+          document.body.classList.remove('wf-collapsed');
+          try { localStorage.setItem(LS_SIDEBAR, '0'); } catch (e) {}
+        }
+      });
+      backdrop.addEventListener('click', function () {
+        document.body.classList.remove('wf-mobile-open');
+      });
+
+      // 點擊章節連結（手機自動收起抽屜）
+      var tocLinks = Array.prototype.slice.call(aside.querySelectorAll('.wf-toc-link'));
+      function setActiveToc(id) {
+        for (var k = 0; k < tocLinks.length; k++) {
+          tocLinks[k].classList.toggle('is-active', tocLinks[k].getAttribute('data-toc-id') === id);
+        }
+      }
+      for (var t = 0; t < tocLinks.length; t++) {
+        (function (lnk) {
+          lnk.addEventListener('click', function () {
+            setActiveToc(lnk.getAttribute('data-toc-id'));
+            document.body.classList.remove('wf-mobile-open');
+          });
+        })(tocLinks[t]);
+      }
+
+      // ScrollSpy 自動追蹤目前章節
+      var ticking = false;
+      function updateScrollSpy() {
+        ticking = false;
+        var currentId = tocItems.length ? tocItems[0].id : '';
+        var offset = 140;
+        for (var s = 0; s < tocItems.length; s++) {
+          var rect = tocItems[s].el.getBoundingClientRect();
+          if (rect.top <= offset) {
+            currentId = tocItems[s].id;
+          }
+        }
+        if (currentId) setActiveToc(currentId);
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollSpy);
+        }
+      }, { passive: true });
+    })();
+  </script>
+<!-- WF_WIDESCREEN_SCRIPT_END -->
+</body>
+</html>

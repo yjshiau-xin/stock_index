@@ -186,7 +186,7 @@
     }
     .hero-stats {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 9px;
       margin-bottom: 22px;
     }
@@ -197,6 +197,7 @@
       padding: 9px 11px;
     }
     .hero-stat.tl { border-top: 3px solid #14b8a6; }
+    .hero-stat.cy { border-top: 3px solid #06b6d4; }
     .hero-stat.em { border-top: 3px solid #10b981; }
     .hero-stat.bl { border-top: 3px solid #3b82f6; }
     .hero-stat.am { border-top: 3px solid #f59e0b; }
@@ -388,7 +389,7 @@
     /* 6 欄格線：上排 3 格各 span 2，下排 2 格各 span 3 */
     .topic-bars {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
     }
     .topic-bar-item {
@@ -416,6 +417,7 @@
       white-space: nowrap;
     }
     .tb-score.tl { color: #5eead4; }
+    .tb-score.cy { color: #22d3ee; }
     .tb-score.em { color: #6ee7b7; }
     .tb-score.bl { color: #93c5fd; }
     .tb-score.am { color: #fde68a; }
@@ -436,6 +438,7 @@
       transition: width 0.28s ease;
     }
     .tb-fill.tl { background: linear-gradient(90deg, #0d9488, #2dd4bf); }
+    .tb-fill.cy { background: linear-gradient(90deg, #0891b2, #22d3ee); }
     .tb-fill.em { background: linear-gradient(90deg, #059669, #34d399); }
     .tb-fill.bl { background: linear-gradient(90deg, #2563eb, #60a5fa); }
     .tb-fill.am { background: linear-gradient(90deg, #d97706, #fbbf24); }
@@ -655,6 +658,7 @@
       border-radius: 999px;
     }
     .q-topic-pill.tl { background: #f0fdfa; color: #0f766e; }
+    .q-topic-pill.cy { background: #ecfeff; color: #0e7490; }
     .q-topic-pill.em { background: var(--emerald-bg); color: var(--emerald); }
     .q-topic-pill.bl { background: var(--blue-bg); color: var(--blue); }
     .q-topic-pill.am { background: var(--amber-bg); color: var(--amber); }
@@ -867,7 +871,7 @@
       color: var(--muted);
     }
 
-    /* ===== 成績總覽與五軸雷達圖 ===== */
+    /* ===== 成績總覽與九軸雷達圖 ===== */
     .summary-grid {
       display: grid;
       grid-template-columns: 1.08fr 1fr;
@@ -987,7 +991,7 @@
       color: var(--blue);
     }
 
-    /* 33 題戰績熱圖 SVG 卡 */
+    /* 56 題戰績熱圖 SVG 卡 */
     .matrix-card {
       background: var(--surface-soft);
       border: 1px solid var(--border);
@@ -1413,6 +1417,7 @@
         <a href="sso-vs-voo.html">⚡ SSO vs VOO</a>
         <a href="00712-mreit.html">⚠️ 00712 陷阱</a>
         <a href="quotes.html">💬 投資金句</a>
+        <a href="books.html">📚 推薦書單</a>
         <a href="06_quiz.html" class="active nav-quiz">⭐ 小測驗</a>
       </div>
     </div>
@@ -1422,54 +1427,58 @@
   <header class="hero">
     <div class="hero-inner">
       <div>
-        <div class="eyebrow">⭐ 學習驗收・8 大模組 × 50 題滿分挑戰</div>
-        <h1>指數學派綜合小測驗<br><span>即時評分 × 八軸能力雷達</span></h1>
+        <div class="eyebrow">⭐ 學習驗收・9 大模組 × 56 題滿分挑戰</div>
+        <h1>指數學派綜合小測驗<br><span>即時評分 × 九軸能力雷達</span></h1>
         <p class="hero-lead">
-          完整涵蓋第 00 課起點入門、第 02～05 核心課、SSO 槓桿、00712 避坑與投資金句。每題皆附一句精準解析與複習連結。
+          完整涵蓋第 00～01 入門課、第 02～05 核心課、SSO 槓桿、00712 避坑與投資金句。每題皆附一句精準解析與複習連結。
         </p>
         <div class="hero-stats">
           <div class="hero-stat tl">
             <strong>⓪ 8 題</strong>
             <span>00 投資入門</span>
           </div>
+          <div class="hero-stat cy">
+            <strong>① 6 題</strong>
+            <span>01 指數 ETF</span>
+          </div>
           <div class="hero-stat em">
-            <strong>① 7 題</strong>
+            <strong>② 7 題</strong>
             <span>伯格低成本</span>
           </div>
           <div class="hero-stat bl">
-            <strong>② 7 題</strong>
+            <strong>③ 7 題</strong>
             <span>VOO vs BRK</span>
           </div>
           <div class="hero-stat am">
-            <strong>③ 7 題</strong>
+            <strong>④ 7 題</strong>
             <span>0050/VOO/VT</span>
           </div>
           <div class="hero-stat in">
-            <strong>④ 6 題</strong>
+            <strong>⑤ 6 題</strong>
             <span>五大資產配置</span>
           </div>
           <div class="hero-stat so">
-            <strong>⑤ 6 題</strong>
+            <strong>⑥ 6 題</strong>
             <span>SSO 槓桿耗損</span>
           </div>
           <div class="hero-stat co">
-            <strong>⑥ 6 題</strong>
+            <strong>⑦ 6 題</strong>
             <span>00712 避坑</span>
           </div>
           <div class="hero-stat sk">
-            <strong>⑦ 3 題</strong>
+            <strong>⑧ 3 題</strong>
             <span>💬 投資金句</span>
           </div>
         </div>
         <div class="hero-actions">
-          <a class="hero-cta" href="#quiz-workspace">🚀 開始 50 題挑戰 →</a>
-          <a class="hero-cta-ghost" href="#radar-summary">📡 看八軸雷達圖</a>
+          <a class="hero-cta" href="#quiz-workspace">🚀 開始 56 題挑戰 →</a>
+          <a class="hero-cta-ghost" href="#radar-summary">📡 看九軸雷達圖</a>
         </div>
       </div>
 
-      <!-- SVG 1：Hero 測驗能力架構圖（8 大模組 × 50 題） -->
-      <div class="hero-visual" aria-label="指數學派八大知識模組與 50 題架構圖">
-        <svg viewBox="0 0 600 540" xmlns="http://www.w3.org/2000/svg" role="img">
+      <!-- SVG 1：Hero 測驗能力架構圖（9 大模組 × 56 題） -->
+      <div class="hero-visual" aria-label="指數學派九大知識模組與 56 題架構圖">
+        <svg viewBox="0 0 600 584" xmlns="http://www.w3.org/2000/svg" role="img">
           <defs>
             <linearGradient id="qz-core" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stop-color="#14b8a6"/>
@@ -1477,84 +1486,92 @@
               <stop offset="100%" stop-color="#0ea5e9"/>
             </linearGradient>
           </defs>
-          <rect width="600" height="540" rx="14" fill="#0b1220"/>
-          <text x="22" y="30" fill="#f8fafc" font-size="16.5" font-weight="800">測驗架構：8 大知識模組 × 50 題</text>
-          <text x="22" y="50" fill="#94a3b8" font-size="12.5">入門 8 題＋核心 27 題＋風險 12 題＋金句 3 題，即時重繪八軸雷達</text>
+          <rect width="600" height="584" rx="14" fill="#0b1220"/>
+          <text x="22" y="30" fill="#f8fafc" font-size="16.5" font-weight="800">測驗架構：9 大知識模組 × 56 題</text>
+          <text x="22" y="50" fill="#94a3b8" font-size="12.5">入門 14 題＋核心 27 題＋風險 12 題＋金句 3 題，即時重繪九軸雷達</text>
 
-          <!-- 8 條匯聚虛線 -->
-          <path d="M352,86 C382,86 382,236 412,236" fill="none" stroke="#14b8a6" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,142 C382,142 382,248 412,248" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,198 C382,198 382,260 412,260" fill="none" stroke="#3b82f6" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,254 C382,254 382,272 412,272" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,310 C382,310 382,286 412,286" fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,366 C382,366 382,300 412,300" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,422 C382,422 382,314 412,314" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-dasharray="5 4"/>
-          <path d="M352,478 C382,478 382,328 412,328" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <!-- 9 條匯聚虛線 -->
+          <path d="M352,85 C382,85 382,250 412,250" fill="none" stroke="#14b8a6" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,139 C382,139 382,262 412,262" fill="none" stroke="#06b6d4" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,193 C382,193 382,274 412,274" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,247 C382,247 382,286 412,286" fill="none" stroke="#3b82f6" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,301 C382,301 382,298 412,298" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,355 C382,355 382,312 412,312" fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,409 C382,409 382,326 412,326" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,463 C382,463 382,340 412,340" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-dasharray="5 4"/>
+          <path d="M352,517 C382,517 382,354 412,354" fill="none" stroke="#0ea5e9" stroke-width="2.2" stroke-dasharray="5 4"/>
 
           <!-- 模組 ⓪ -->
-          <rect x="20" y="64" width="332" height="46" rx="10" fill="#0d292b" stroke="#14b8a6" stroke-width="1.5"/>
-          <rect x="30" y="75" width="46" height="24" rx="12" fill="#14b8a6"/>
-          <text x="53" y="92" fill="#042f2e" font-size="12.5" font-weight="900" text-anchor="middle">8 題</text>
-          <text x="86" y="84" fill="#5eead4" font-size="13.5" font-weight="800">⓪ 投資入門基礎（00 課）</text>
-          <text x="86" y="102" fill="#cbd5e1" font-size="12">珍奶小股東・三大引擎・通膨・72 法則</text>
+          <rect x="20" y="64" width="332" height="44" rx="10" fill="#0d292b" stroke="#14b8a6" stroke-width="1.5"/>
+          <rect x="30" y="74" width="46" height="24" rx="12" fill="#14b8a6"/>
+          <text x="53" y="91" fill="#042f2e" font-size="12.5" font-weight="900" text-anchor="middle">8 題</text>
+          <text x="86" y="83" fill="#5eead4" font-size="13.5" font-weight="800">⓪ 投資入門基礎（00 課）</text>
+          <text x="86" y="100" fill="#cbd5e1" font-size="11.5">珍奶小股東・三大引擎・通膨・72 法則</text>
 
           <!-- 模組 ① -->
-          <rect x="20" y="120" width="332" height="46" rx="10" fill="#0d2b22" stroke="#10b981" stroke-width="1.5"/>
-          <rect x="30" y="131" width="46" height="24" rx="12" fill="#10b981"/>
-          <text x="53" y="148" fill="#052e16" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
-          <text x="86" y="140" fill="#6ee7b7" font-size="13.5" font-weight="800">① 低成本理念（02 課）</text>
-          <text x="86" y="158" fill="#cbd5e1" font-size="12">共同持有・CMH・SPIVA・SPY</text>
+          <rect x="20" y="118" width="332" height="44" rx="10" fill="#0b2833" stroke="#06b6d4" stroke-width="1.5"/>
+          <rect x="30" y="128" width="46" height="24" rx="12" fill="#06b6d4"/>
+          <text x="53" y="145" fill="#042f2e" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
+          <text x="86" y="137" fill="#22d3ee" font-size="13.5" font-weight="800">① 什麼是指數 ETF（01 課）</text>
+          <text x="86" y="154" fill="#cbd5e1" font-size="11.5">報酬指數・市值算式・道瓊失真・美台規模</text>
 
           <!-- 模組 ② -->
-          <rect x="20" y="176" width="332" height="46" rx="10" fill="#111f38" stroke="#3b82f6" stroke-width="1.5"/>
-          <rect x="30" y="187" width="46" height="24" rx="12" fill="#3b82f6"/>
-          <text x="53" y="204" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
-          <text x="86" y="196" fill="#93c5fd" font-size="13.5" font-weight="800">② 股災復原對決（03 課）</text>
-          <text x="86" y="214" fill="#cbd5e1" font-size="12">含息銜接・08/20/22 復原月數</text>
+          <rect x="20" y="172" width="332" height="44" rx="10" fill="#0d2b22" stroke="#10b981" stroke-width="1.5"/>
+          <rect x="30" y="182" width="46" height="24" rx="12" fill="#10b981"/>
+          <text x="53" y="199" fill="#052e16" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
+          <text x="86" y="191" fill="#6ee7b7" font-size="13.5" font-weight="800">② 低成本理念（02 課）</text>
+          <text x="86" y="208" fill="#cbd5e1" font-size="11.5">共同持有・CMH・SPIVA・SPY</text>
 
           <!-- 模組 ③ -->
-          <rect x="20" y="232" width="332" height="46" rx="10" fill="#2b1f0e" stroke="#f59e0b" stroke-width="1.5"/>
-          <rect x="30" y="243" width="46" height="24" rx="12" fill="#f59e0b"/>
-          <text x="53" y="260" fill="#0f172a" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
-          <text x="86" y="252" fill="#fde68a" font-size="13.5" font-weight="800">③ ETF 稅費配置（04 課）</text>
-          <text x="86" y="270" fill="#cbd5e1" font-size="12">0050 拆股・30% 稅・遺產稅</text>
+          <rect x="20" y="226" width="332" height="44" rx="10" fill="#111f38" stroke="#3b82f6" stroke-width="1.5"/>
+          <rect x="30" y="236" width="46" height="24" rx="12" fill="#3b82f6"/>
+          <text x="53" y="253" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
+          <text x="86" y="245" fill="#93c5fd" font-size="13.5" font-weight="800">③ 股災復原對決（03 課）</text>
+          <text x="86" y="262" fill="#cbd5e1" font-size="11.5">含息銜接・08/20/22 復原月數</text>
 
           <!-- 模組 ④ -->
-          <rect x="20" y="288" width="332" height="46" rx="10" fill="#1d1433" stroke="#8b5cf6" stroke-width="1.5"/>
-          <rect x="30" y="299" width="46" height="24" rx="12" fill="#8b5cf6"/>
-          <text x="53" y="316" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
-          <text x="86" y="308" fill="#c4b5fd" font-size="13.5" font-weight="800">④ 五大資產配置（05 課）</text>
-          <text x="86" y="326" fill="#cbd5e1" font-size="12">順序風險・四象限・股債平衡</text>
+          <rect x="20" y="280" width="332" height="44" rx="10" fill="#2b1f0e" stroke="#f59e0b" stroke-width="1.5"/>
+          <rect x="30" y="290" width="46" height="24" rx="12" fill="#f59e0b"/>
+          <text x="53" y="307" fill="#0f172a" font-size="12.5" font-weight="900" text-anchor="middle">7 題</text>
+          <text x="86" y="299" fill="#fde68a" font-size="13.5" font-weight="800">④ ETF 稅費配置（04 課）</text>
+          <text x="86" y="316" fill="#cbd5e1" font-size="11.5">0050 拆股・30% 稅・遺產稅</text>
 
           <!-- 模組 ⑤ -->
-          <rect x="20" y="344" width="332" height="46" rx="10" fill="#2a170c" stroke="#ea580c" stroke-width="1.5"/>
-          <rect x="30" y="355" width="46" height="24" rx="12" fill="#ea580c"/>
-          <text x="53" y="372" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
-          <text x="86" y="364" fill="#fdba74" font-size="13.5" font-weight="800">⑤ SSO 槓桿耗損（延伸）</text>
-          <text x="86" y="382" fill="#cbd5e1" font-size="12">-81% 回撤・失落十年・波動耗損</text>
+          <rect x="20" y="334" width="332" height="44" rx="10" fill="#1d1433" stroke="#8b5cf6" stroke-width="1.5"/>
+          <rect x="30" y="344" width="46" height="24" rx="12" fill="#8b5cf6"/>
+          <text x="53" y="361" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
+          <text x="86" y="353" fill="#c4b5fd" font-size="13.5" font-weight="800">⑤ 五大資產配置（05 課）</text>
+          <text x="86" y="370" fill="#cbd5e1" font-size="11.5">順序風險・四象限・股債平衡</text>
 
           <!-- 模組 ⑥ -->
-          <rect x="20" y="400" width="332" height="46" rx="10" fill="#2b1218" stroke="#ef4444" stroke-width="1.5"/>
-          <rect x="30" y="411" width="46" height="24" rx="12" fill="#ef4444"/>
-          <text x="53" y="428" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
-          <text x="86" y="420" fill="#fca5a5" font-size="13.5" font-weight="800">⑥ 00712 風險避坑（警示）</text>
-          <text x="86" y="438" fill="#cbd5e1" font-size="12">6–9 倍 mREITs・負凸性・平準金</text>
+          <rect x="20" y="388" width="332" height="44" rx="10" fill="#2a170c" stroke="#ea580c" stroke-width="1.5"/>
+          <rect x="30" y="398" width="46" height="24" rx="12" fill="#ea580c"/>
+          <text x="53" y="415" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
+          <text x="86" y="407" fill="#fdba74" font-size="13.5" font-weight="800">⑥ SSO 槓桿耗損（延伸）</text>
+          <text x="86" y="424" fill="#cbd5e1" font-size="11.5">-81% 回撤・失落十年・波動耗損</text>
 
           <!-- 模組 ⑦ -->
-          <rect x="20" y="456" width="332" height="46" rx="10" fill="#0d2336" stroke="#0ea5e9" stroke-width="1.5"/>
-          <rect x="30" y="467" width="46" height="24" rx="12" fill="#0ea5e9"/>
-          <text x="53" y="484" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">3 題</text>
-          <text x="86" y="476" fill="#7dd3fc" font-size="13.5" font-weight="800">⑦ 投資金句心法（金句）</text>
-          <text x="86" y="494" fill="#cbd5e1" font-size="12">一股不賣前提・科斯托蘭尼・裸泳</text>
+          <rect x="20" y="442" width="332" height="44" rx="10" fill="#2b1218" stroke="#ef4444" stroke-width="1.5"/>
+          <rect x="30" y="452" width="46" height="24" rx="12" fill="#ef4444"/>
+          <text x="53" y="469" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">6 題</text>
+          <text x="86" y="461" fill="#fca5a5" font-size="13.5" font-weight="800">⑦ 00712 風險避坑（警示）</text>
+          <text x="86" y="478" fill="#cbd5e1" font-size="11.5">6–9 倍 mREITs・負凸性・平準金</text>
+
+          <!-- 模組 ⑧ -->
+          <rect x="20" y="496" width="332" height="44" rx="10" fill="#0d2336" stroke="#0ea5e9" stroke-width="1.5"/>
+          <rect x="30" y="506" width="46" height="24" rx="12" fill="#0ea5e9"/>
+          <text x="53" y="523" fill="#ffffff" font-size="12.5" font-weight="900" text-anchor="middle">3 題</text>
+          <text x="86" y="515" fill="#7dd3fc" font-size="13.5" font-weight="800">⑧ 投資金句心法（金句）</text>
+          <text x="86" y="532" fill="#cbd5e1" font-size="11.5">一股不賣前提・科斯托蘭尼・裸泳</text>
 
           <!-- 右側核心產出卡 -->
-          <rect x="412" y="176" width="168" height="218" rx="16" fill="#132238" stroke="url(#qz-core)" stroke-width="2.4"/>
-          <circle cx="496" cy="242" r="42" fill="#0f172a" stroke="#fbbf24" stroke-width="3.2"/>
-          <text x="496" y="242" fill="#ffffff" font-size="28" font-weight="900" text-anchor="middle">50</text>
-          <text x="496" y="264" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">總分滿分</text>
-          <text x="496" y="314" fill="#6ee7b7" font-size="14.5" font-weight="800" text-anchor="middle">八軸能力雷達</text>
-          <text x="496" y="340" fill="#cbd5e1" font-size="12.5" text-anchor="middle">自動鎖定弱項</text>
-          <text x="496" y="362" fill="#cbd5e1" font-size="12.5" text-anchor="middle">50 格戰績快跳</text>
+          <rect x="412" y="196" width="168" height="218" rx="16" fill="#132238" stroke="url(#qz-core)" stroke-width="2.4"/>
+          <circle cx="496" cy="262" r="42" fill="#0f172a" stroke="#fbbf24" stroke-width="3.2"/>
+          <text x="496" y="262" fill="#ffffff" font-size="28" font-weight="900" text-anchor="middle">56</text>
+          <text x="496" y="284" fill="#fde68a" font-size="12.5" font-weight="800" text-anchor="middle">總分滿分</text>
+          <text x="496" y="334" fill="#6ee7b7" font-size="14.5" font-weight="800" text-anchor="middle">九軸能力雷達</text>
+          <text x="496" y="360" fill="#cbd5e1" font-size="12.5" text-anchor="middle">自動鎖定弱項</text>
+          <text x="496" y="382" fill="#cbd5e1" font-size="12.5" text-anchor="middle">56 格戰績快跳</text>
         </svg>
       </div>
     </div>
@@ -1572,16 +1589,16 @@
                     stroke-linecap="round" stroke-dasharray="0 527.79" stroke-dashoffset="0" stroke-opacity="0"
                     transform="rotate(-90 110 110)"/>
             <text x="110" y="88" fill="#94a3b8" font-size="13.5" font-weight="700" text-anchor="middle">目前總分</text>
-            <text id="donut-score-val" x="110" y="122" fill="#ffffff" font-size="31" font-weight="900" text-anchor="middle">0 / 50</text>
+            <text id="donut-score-val" x="110" y="122" fill="#ffffff" font-size="31" font-weight="900" text-anchor="middle">0 / 56</text>
             <text id="donut-rate-val" x="110" y="149" fill="#6ee7b7" font-size="13.5" font-weight="800" text-anchor="middle">尚未作答</text>
           </svg>
         </div>
 
         <div class="dash-right">
           <div class="dash-top-row">
-            <h2 class="dash-title">📊 即時成績儀表板（8 大模組）</h2>
+            <h2 class="dash-title">📊 即時成績儀表板（9 大模組）</h2>
             <div class="dash-mini-kpis">
-              <span class="dash-pill" id="kpi-answered">已答：0 / 50</span>
+              <span class="dash-pill" id="kpi-answered">已答：0 / 56</span>
               <span class="dash-pill good" id="kpi-correct">✔ 答對：0</span>
               <span class="dash-pill bad" id="kpi-wrong">✘ 答錯：0</span>
             </div>
@@ -1601,7 +1618,18 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">① 低成本理念</span>
+                <span class="tb-name">① 什麼是指數 ETF</span>
+                <span class="tb-score cy" id="tb-score-indexEtf">0 / 6 分</span>
+              </div>
+              <div class="tb-track">
+                <div class="tb-fill cy" id="tb-fill-indexEtf" style="width: 0%;"></div>
+              </div>
+              <div class="tb-sub" id="tb-sub-indexEtf">已答 0 / 6・第 01 課</div>
+            </div>
+
+            <div class="topic-bar-item">
+              <div class="tb-head">
+                <span class="tb-name">② 低成本理念</span>
                 <span class="tb-score em" id="tb-score-bogle">0 / 7 分</span>
               </div>
               <div class="tb-track">
@@ -1612,7 +1640,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">② 股災復原對決</span>
+                <span class="tb-name">③ 股災復原對決</span>
                 <span class="tb-score bl" id="tb-score-voo">0 / 7 分</span>
               </div>
               <div class="tb-track">
@@ -1623,7 +1651,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">③ ETF 稅費配置</span>
+                <span class="tb-name">④ ETF 稅費配置</span>
                 <span class="tb-score am" id="tb-score-etf">0 / 7 分</span>
               </div>
               <div class="tb-track">
@@ -1634,7 +1662,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">④ 五大資產配置</span>
+                <span class="tb-name">⑤ 五大資產配置</span>
                 <span class="tb-score in" id="tb-score-alloc">0 / 6 分</span>
               </div>
               <div class="tb-track">
@@ -1645,7 +1673,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">⑤ SSO 槓桿耗損</span>
+                <span class="tb-name">⑥ SSO 槓桿耗損</span>
                 <span class="tb-score so" id="tb-score-sso">0 / 6 分</span>
               </div>
               <div class="tb-track">
@@ -1656,7 +1684,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">⑥ 00712 風險避坑</span>
+                <span class="tb-name">⑦ 00712 風險避坑</span>
                 <span class="tb-score co" id="tb-score-mreit">0 / 6 分</span>
               </div>
               <div class="tb-track">
@@ -1667,7 +1695,7 @@
 
             <div class="topic-bar-item">
               <div class="tb-head">
-                <span class="tb-name">⑦ 投資金句心法</span>
+                <span class="tb-name">⑧ 投資金句心法</span>
                 <span class="tb-score sk" id="tb-score-quotes">0 / 3 分</span>
               </div>
               <div class="tb-track">
@@ -1685,22 +1713,25 @@
       <div class="mode-bar">
         <div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="測驗主題切換">
           <button type="button" class="mode-tab active" data-mode="all" role="tab" aria-selected="true">
-            🌐 全部挑戰 <span class="tab-cnt" id="cnt-all">0/50</span>
+            🌐 全部挑戰 <span class="tab-cnt" id="cnt-all">0/56</span>
           </button>
           <button type="button" class="mode-tab" data-mode="basics" role="tab" aria-selected="false">
             🌱 00 投資入門 <span class="tab-cnt" id="cnt-basics">0/8</span>
           </button>
+          <button type="button" class="mode-tab" data-mode="indexEtf" role="tab" aria-selected="false">
+            🧭 01 指數 ETF <span class="tab-cnt" id="cnt-indexEtf">0/6</span>
+          </button>
           <button type="button" class="mode-tab" data-mode="bogle" role="tab" aria-selected="false">
-            ① 約翰・伯格 <span class="tab-cnt" id="cnt-bogle">0/7</span>
+            ② 約翰・伯格 <span class="tab-cnt" id="cnt-bogle">0/7</span>
           </button>
           <button type="button" class="mode-tab" data-mode="voo" role="tab" aria-selected="false">
-            ② VOO vs BRK.B <span class="tab-cnt" id="cnt-voo">0/7</span>
+            ③ VOO vs BRK.B <span class="tab-cnt" id="cnt-voo">0/7</span>
           </button>
           <button type="button" class="mode-tab" data-mode="etf" role="tab" aria-selected="false">
-            ③ 0050 / VOO / VT <span class="tab-cnt" id="cnt-etf">0/7</span>
+            ④ 0050 / VOO / VT <span class="tab-cnt" id="cnt-etf">0/7</span>
           </button>
           <button type="button" class="mode-tab" data-mode="alloc" role="tab" aria-selected="false">
-            ④ 資產配置 <span class="tab-cnt" id="cnt-alloc">0/6</span>
+            ⑤ 資產配置 <span class="tab-cnt" id="cnt-alloc">0/6</span>
           </button>
           <button type="button" class="mode-tab" data-mode="sso" role="tab" aria-selected="false">
             ⚡ SSO vs VOO <span class="tab-cnt" id="cnt-sso">0/6</span>
@@ -1727,10 +1758,10 @@
       <div class="quiz-stage" id="quiz-stage">
         <div class="q-meta-row">
           <div class="q-badges">
-            <span class="q-num-pill" id="q-num-pill">第 1 / 33 題</span>
-            <span class="q-topic-pill em" id="q-topic-pill">區塊 ①・約翰・伯格與低成本</span>
+            <span class="q-num-pill" id="q-num-pill">第 1 / 56 題</span>
+            <span class="q-topic-pill em" id="q-topic-pill">區塊 ⓪・第 00 課：投資是什麼</span>
           </div>
-          <span class="q-progress-text" id="q-progress-text">本區進度：0 / 33</span>
+          <span class="q-progress-text" id="q-progress-text">本區進度：0 / 56</span>
         </div>
 
         <h3 class="q-stem" id="q-stem">載入題目中…</h3>
@@ -1754,29 +1785,29 @@
       </div>
     </section>
 
-    <!-- ========== 區塊 C：成績總覽、八軸雷達圖（SVG 3）與客製化複習建議 ========== -->
-    <section class="section" id="radar-summary" aria-label="成績總覽與指數投資能力八軸雷達圖">
+    <!-- ========== 區塊 C：成績總覽、九軸雷達圖（SVG 3）與客製化複習建議 ========== -->
+    <section class="section" id="radar-summary" aria-label="成績總覽與指數投資能力九軸雷達圖">
       <div class="section-head">
-        <span class="section-kicker kicker-amber">DIAGNOSTIC RADAR・八軸能力診斷</span>
-        <h2>指數投資能力八軸雷達圖與複習建議</h2>
-        <p>作答過程即時重繪八邊形雷達圖，並自動鎖定得分最低的維度給你複習方向。</p>
+        <span class="section-kicker kicker-amber">DIAGNOSTIC RADAR・九軸能力診斷</span>
+        <h2>指數投資能力九軸雷達圖與複習建議</h2>
+        <p>作答過程即時重繪九邊形雷達圖，並自動鎖定得分最低的維度給你複習方向。</p>
       </div>
 
       <div class="card">
         <div class="summary-grid">
-          <!-- 左側：SVG 3 八軸雷達圖 -->
+          <!-- 左側：SVG 3 九軸雷達圖 -->
           <div class="radar-card">
-            <h3>📡 指數投資能力八軸雷達圖</h3>
-            <p class="radar-sub">八個頂點代表各模組 100% 滿分掌握度（總計 50 題）</p>
-            <svg id="radar-svg" viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="指數投資能力八軸雷達圖"></svg>
+            <h3>📡 指數投資能力九軸雷達圖</h3>
+            <p class="radar-sub">九個頂點代表各模組 100% 滿分掌握度（總計 56 題）</p>
+            <svg id="radar-svg" viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="指數投資能力九軸雷達圖"></svg>
           </div>
 
-          <!-- 右側：評級、客製化複習建議、SVG 4 50 題戰績格 -->
+          <!-- 右側：評級、客製化複習建議、SVG 4 56 題戰績格 -->
           <div class="diag-stack">
             <div class="rank-banner" id="rank-banner">
               <span class="rank-badge" id="rank-badge">尚待檢核</span>
               <h3 id="rank-title">開始作答以解鎖能力評級</h3>
-              <p id="rank-desc">答題後將依八大維度即時評等，並提供專屬複習路線。</p>
+              <p id="rank-desc">答題後將依九大維度即時評等，並提供專屬複習路線。</p>
             </div>
 
             <div class="weak-card" id="weak-card">
@@ -1795,11 +1826,11 @@
               </div>
             </div>
 
-            <!-- SVG 4：50 題八大主題作答狀態熱圖（點擊跳題） -->
+            <!-- SVG 4：56 題九大主題作答狀態熱圖（點擊跳題） -->
             <div class="matrix-card">
-              <h4>🗂️ 50 題作答戰績圖（點擊格子跳回該題）</h4>
+              <h4>🗂️ 56 題作答戰績圖（點擊格子跳回該題）</h4>
               <p>綠格＝答對・紅格＝答錯・灰格＝未答</p>
-              <svg id="matrix-svg" viewBox="0 0 580 384" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="50 題八大主題作答狀態總覽圖"></svg>
+              <svg id="matrix-svg" viewBox="0 0 580 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="56 題九大主題作答狀態總覽圖"></svg>
             </div>
           </div>
         </div>
@@ -1807,7 +1838,7 @@
 
       <!-- 底部課程導覽 -->
       <nav class="lesson-pager" aria-label="課程前後頁切換">
-        <a class="pager-link" href="quotes.html">← 上一頁：💬 投資金句</a>
+        <a class="pager-link" href="books.html">← 上一頁：📚 推薦書單</a>
         <a class="pager-link home" href="../index.html">🏠 返回課程首頁</a>
       </nav>
     </section>
@@ -1819,7 +1850,7 @@
       <div class="footer-disclaimer">
         ⚠️ 風險提示：本網站所有測驗題目、圖表與數據僅供投資理財教學用途，不構成任何買賣建議。過去績效不代表未來表現，槓桿與高息工具具高度風險，投資前請審慎評估自身風險承受度。
       </div>
-      <div>投資教學・指數學派系列｜06 指數學派綜合小測驗（8 大主題 50 題・全單檔離線可互動）</div>
+      <div>投資教學・指數學派系列｜06 指數學派綜合小測驗（9 大主題 56 題・全單檔離線可互動）</div>
     </div>
   </footer>
 
@@ -1830,7 +1861,7 @@
       /* =========================================================
          五大主題元資料（嚴格對應 01～03 核心課 ＋ SSO ＋ 00712 延伸課）
       ========================================================= */
-      var TOPIC_ORDER = ['basics', 'bogle', 'voo', 'etf', 'alloc', 'sso', 'mreit', 'quotes'];
+      var TOPIC_ORDER = ['basics', 'indexEtf', 'bogle', 'voo', 'etf', 'alloc', 'sso', 'mreit', 'quotes'];
 
       var TOPICS = {
         basics: {
@@ -1843,6 +1874,17 @@
           badgeClass: 'tl',
           color: '#14b8a6',
           advice: '建議重看第 00 課的「珍奶店小老闆」、「土地・勞力・資本三大引擎」、「通膨怪獸」與「複利雪球機／72 法則」。'
+        },
+        indexEtf: {
+          id: 'indexEtf',
+          shortName: '指數與 ETF 原理',
+          fullName: '區塊 ①・第 01 課：什麼是指數 ETF',
+          lessonTitle: '第 01 課：什麼是指數 ETF',
+          lessonUrl: '01_index-etf.html',
+          subLabel: '第 01 課',
+          badgeClass: 'cy',
+          color: '#06b6d4',
+          advice: '建議重看第 01 課的「加權 vs 報酬指數」、「市值算式與 1 拆 10 測試」、「道瓊失真數學計算」與「美台 ETF 規模排名」。'
         },
         bogle: {
           id: 'bogle',
@@ -1924,7 +1966,7 @@
       };
 
       /* =========================================================
-         47 題精選題庫（00 課 8 題 ＋ 02～04 各 7 題 ＋ 05/SSO/00712 各 6 題）
+         56 題精選題庫（00 課 8 題 ＋ 01 課 6 題 ＋ 02～04 各 7 題 ＋ 05/SSO/00712 各 6 題 ＋ 金句 3 題）
       ========================================================= */
       var QUESTION_BANK = [
         /* ---------- 區塊 ⓪：00 投資入門基礎（8 題） ---------- */
@@ -2032,7 +2074,86 @@
           answer: 0,
           explain: '72 ÷ 年化報酬率 ≈ 翻倍年數！8% 約 9 年翻倍，而銀行定存 1.5% 則需要 72 ÷ 1.5 ＝ 48 年才翻 1 倍。'
         },
-        /* ---------- 區塊 ①：約翰・伯格與低成本革命（7 題） ---------- */
+        /* ---------- 區塊 ①：01 什麼是指數 ETF（6 題） ---------- */
+        {
+          id: 'ie1',
+          topic: 'indexEtf',
+          stem: '從 2003 年起算至 2026 年 11 月底，為何台股「加權報酬指數（95,092 點）」大幅超越一般「加權指數（41,120 點）」逾 2.3 倍？',
+          options: [
+            '一般加權指數遇除息會直接扣點，報酬指數則將現金股利再投入買回，完整累積 20 多年的含息複利',
+            '因為報酬指數另外加上了美國 S&P 500 的漲幅',
+            '因為一般加權指數只計算台積電一檔股票，報酬指數才計算全部上市公司',
+            '因為報酬指數由政府保證每年固定上漲 10%'
+          ],
+          answer: 0,
+          explain: '台股長年現金殖利率約 3%～4%，一般價格指數在除權息時會扣點蒸發；發行量加權股價報酬指數把股利再投資計入，才是長期抱股的真實報酬。'
+        },
+        {
+          id: 'ie2',
+          topic: 'indexEtf',
+          stem: '若一家公司在「市值型指數」原本佔 10% 權重，今天宣布進行「1 拆 10」股票分割（股價 ÷10、股數 ×10），它在指數中的權重會如何變化？',
+          options: [
+            '完全維持 10%（0% 失真），因為公司總市值＝股價×總發行股數完全沒變',
+            '權重立刻暴跌 90%，只剩 1%',
+            '權重立刻暴增 10 倍，變成 100%',
+            '會被市值型指數立刻踢出成分股名單'
+          ],
+          answer: 0,
+          explain: '市值等於單股股價乘以總發行股數，就像把一張 1,000 元換成 10 張 100 元，總價值不變！這也是市值型指數比價格加權客觀的關鍵。'
+        },
+        {
+          id: 'ie3',
+          topic: 'indexEtf',
+          stem: '為什麼歷史悠久的道瓊工業指數（DJIA）在權重分配上被認為不夠客觀？',
+          options: [
+            '採「股價加權」，高盛靠高股價佔 ~10% 第一名，AI 巨頭輝達拆股後反佔不到 2%，且僅 30 檔漏掉 Google 等巨頭',
+            '因為它涵蓋超過 3,000 檔股票，成分股太過分散',
+            '因為道瓊採用「市值加權」，只讓大公司主導指數',
+            '因為道瓊指數只包含科技股，完全沒有金融與工業股'
+          ],
+          answer: 0,
+          explain: '道瓊源自 1896 年紙筆年代的股價平均法，只看單股價格高低而不看公司總市值，拆股就會讓大公司權重大幅縮水。'
+        },
+        {
+          id: 'ie4',
+          topic: 'indexEtf',
+          stem: '假設市場只有兩家公司：巨無霸 A（100 元×10 億股＝1,000 億市值）與迷你 B（500 元×0.2 億股＝100 億市值）。明天 A 漲 +10%、B 跌 -10%，兩者結果為何？',
+          options: [
+            '全市場真實大賺 +8.2%，市值加權指數精準顯示 +8.2%，但股價加權指數竟會倒跌 -6.7%',
+            '市值加權與股價加權指數都會顯示下跌 -6.7%',
+            '全市場真實虧損 -8.2%，因為迷你 B 股價比較貴',
+            '兩種指數都會顯示不賺不賠 0%'
+          ],
+          answer: 0,
+          explain: '股價加權給股價貴的小公司 B 高達 83.3% 話語權，造成「市場大賺、指數大跌」的假象；市值加權是唯一讓指數等於全體投資人平均真實報酬的編製法。'
+        },
+        {
+          id: 'ie5',
+          topic: 'indexEtf',
+          stem: '截至 2026 年，美國 SEC 註冊的全國性證券交易所共有幾家？而知名的 QQQ 追蹤的是哪一個指數？',
+          options: [
+            '共 29 家交易所（涵蓋 NYSE、Nasdaq、Cboe、IEX、MEMX、TXSE 等）；QQQ 追蹤剔除金融股的「Nasdaq-100」',
+            '美國只有 NYSE 與 Nasdaq 共 2 家交易所；QQQ 追蹤 30 檔道瓊指數',
+            '共 50 家州立交易所；QQQ 追蹤涵蓋 3,000 多檔的 Nasdaq 綜合指數',
+            '只有 1 家全國電子交易所；QQQ 追蹤台灣 50 指數'
+          ],
+          answer: 0,
+          explain: '截至 2026 年 SEC 註冊的全國性證券交易所共有 29 家（含株式與選擇權平台，如 NYSE Arca 是 VOO/SPY 主要掛牌地）；QQQ 追蹤那斯達克前 100 大非金融企業。'
+        },
+        {
+          id: 'ie6',
+          topic: 'indexEtf',
+          stem: '從 2026 年底美股與台股市場數據來看，下列哪項最能證明「指數投資者已成為主流」？',
+          options: [
+            '美股被動指數占長期基金達 52% 過半、VOO 規模破 1 兆美元；台股 ETF 總受益破 2,100 萬人次且 0050 單檔達 412 萬人次',
+            '美股前五大 ETF 全是高費率主動選股基金，規模皆不及百億美元',
+            '全美僅不到 1% 家庭持有基金或 ETF，台灣也沒有超過百萬人的 ETF',
+            '0050 受益人數不到 10 萬人，遠落後所有冷門單一產業 ETF'
+          ],
+          answer: 0,
+          explain: '美國 ETF 總規模已破 16.2 兆美元（前五大全為指數型）、被動占比正式過半；台灣 0050 單檔規模逾 2.63 兆台幣、受益人次突破 412 萬。'
+        },
+        /* ---------- 區塊 ②：約翰・伯格與低成本革命（7 題） ---------- */
         {
           id: 'b1',
           topic: 'bogle',
@@ -2125,7 +2246,7 @@
           explain: '伯格婉拒 Nathan Most 後，道富於 1993/01/22 推 SPY（0.0945%）。Vanguard 於 2010 年推出僅三分之一費率的 VOO（0.03%），2025/02 奪下全球最大 ETF 寶座。'
         },
 
-        /* ---------- 區塊 ②：VOO vs BRK.B 二十年對決（7 題） ---------- */
+        /* ---------- 區塊 ③：03 VOO vs BRK.B 二十年對決（7 題） ---------- */
         {
           id: 'v1',
           topic: 'voo',
@@ -2218,7 +2339,7 @@
           explain: '買 BRK.B 是信任一家企業與管理層（2026/01/01 起由 Greg Abel 接任 CEO），享 0% 內扣與省股息稅優勢；買 VOO 則是信任美國 500 強自動汰換的制度力量。'
         },
 
-        /* ---------- 區塊 ③：0050 / VOO / VT 實戰配置（7 題） ---------- */
+        /* ---------- 區塊 ④：04 0050 / VOO / VT 實戰配置（7 題） ---------- */
         {
           id: 'e1',
           topic: 'etf',
@@ -2311,7 +2432,7 @@
           explain: '每月只匯 1 萬元付 1,000 元電匯費，摩擦成本高達 10%！小額善用國內複委託定期定額優惠最省事；大額（單次 30～50 萬台幣以上）再電匯海外把匯費壓到 0.3% 以下。'
         },
 
-        /* ---------- 區塊 ④：五大資產配置（6 題） ---------- */
+        /* ---------- 區塊 ⑤：05 五大資產配置（6 題） ---------- */
         {
           id: 'a1',
           topic: 'alloc',
@@ -2391,7 +2512,7 @@
           explain: '把全部身家放現金會被通膨溫水煮青蛙；但完全不留緊急預備金現金，一旦遇急用又撞股災就被迫割肉——適量現金是守住投資計畫的壓艙石。'
         },
 
-        /* ---------- 區塊 ⑤：SSO vs VOO 槓桿實戰（6 題） ---------- */
+        /* ---------- 區塊 ⑥：SSO vs VOO 槓桿實戰（6 題） ---------- */
         {
           id: 's1',
           topic: 'sso',
@@ -2471,7 +2592,7 @@
           explain: '00647L 是台股常見 S&P 500 正 2 商品（仍須比較費用與轉倉成本）。槓桿只適合極少數能扛 -60%～-80% 虧損的長期閒錢做小比例衛星配置，絕非全押工具。'
         },
 
-        /* ---------- 區塊 ⑤：00712 mREITs 風險避坑（6 題） ---------- */
+        /* ---------- 區塊 ⑦：00712 mREITs 風險避坑（6 題） ---------- */
         {
           id: 'm1',
           topic: 'mreit',
@@ -2550,7 +2671,7 @@
           answer: 0,
           explain: '台股掛牌的 00712 持有美國 mREITs，配息仍在美國源頭直接被預扣 30% 且退不回！殖利率越高、被扣 30% 的絕對金額越痛（10% 帳面息先蒸發 3%），再疊加較高內扣費，起跑點就大幅落後。'
         },
-        /* ---------- 區塊 ⑦：投資金句心法（3 題） ---------- */
+        /* ---------- 區塊 ⑧：投資金句心法（3 題） ---------- */
         {
           id: 'q1',
           topic: 'quotes',
@@ -2780,14 +2901,14 @@
         var remain = 3;
         if (kbdHint) {
           kbdHint.textContent = isLast
-            ? ('⏱️ ' + remain + ' 秒後自動前往八軸雷達圖…')
+            ? ('⏱️ ' + remain + ' 秒後自動前往九軸雷達圖…')
             : ('⏱️ ' + remain + ' 秒後自動跳下一題…');
         }
         autoNextInterval = setInterval(function () {
           remain -= 1;
           if (remain > 0 && kbdHint) {
             kbdHint.textContent = isLast
-              ? ('⏱️ ' + remain + ' 秒後自動前往八軸雷達圖…')
+              ? ('⏱️ ' + remain + ' 秒後自動前往九軸雷達圖…')
               : ('⏱️ ' + remain + ' 秒後自動跳下一題…');
           }
         }, 1000);
@@ -2976,7 +3097,7 @@
 
         btnPrev.disabled = (state.currentIndex === 0);
         if (state.currentIndex === list.length - 1) {
-          btnNext.textContent = '📊 看八軸雷達 ↓';
+          btnNext.textContent = '📊 看九軸雷達 ↓';
         } else {
           btnNext.textContent = '下一題 →';
         }
@@ -3005,23 +3126,24 @@
       }
 
       /* =========================================================
-         3. 繪製 SVG 3：互動式「八軸雷達圖（Octagon Radar Chart）」
+         3. 繪製 SVG 3：互動式「九軸雷達圖（Nonagon Radar Chart）」
       ========================================================= */
       function renderRadarChart(stats) {
         var cx = 280;
         var cy = 240;
-        var maxR = 104;
+        var maxR = 100;
 
-        // 8 軸均分 45 度（由正上方 -90° 順時針起算）
+        // 9 軸均分 40 度（由正上方 -90° 順時針起算）
         var axes = [
-          { key: 'basics', label: '投資入門基礎',   sub: '第 00 課', color: '#2dd4bf', angleDeg: -90, lx: 280, ly: 32,  anchor: 'middle' },
-          { key: 'bogle',  label: '低成本理念',     sub: '第 02 課', color: '#10b981', angleDeg: -45, lx: 438, ly: 86,  anchor: 'middle' },
-          { key: 'voo',    label: '股災復原對決',   sub: '第 03 課', color: '#60a5fa', angleDeg: 0,   lx: 486, ly: 230, anchor: 'middle' },
-          { key: 'etf',    label: 'ETF 稅費配置',   sub: '第 04 課', color: '#fbbf24', angleDeg: 45,  lx: 438, ly: 374, anchor: 'middle' },
-          { key: 'alloc',  label: '五大資產配置',   sub: '第 05 課', color: '#c4b5fd', angleDeg: 90,  lx: 280, ly: 424, anchor: 'middle' },
-          { key: 'sso',    label: 'SSO 槓桿耗損',   sub: '延伸課',   color: '#fb923c', angleDeg: 135, lx: 122, ly: 374, anchor: 'middle' },
-          { key: 'mreit',  label: '00712 風險避坑', sub: '警示課',   color: '#f87171', angleDeg: 180, lx: 74,  ly: 230, anchor: 'middle' },
-          { key: 'quotes', label: '投資金句心法',   sub: '金句頁',   color: '#38bdf8', angleDeg: 225, lx: 122, ly: 86,  anchor: 'middle' }
+          { key: 'basics',   label: '投資入門基礎',   sub: '第 00 課', color: '#2dd4bf', angleDeg: -90,      lx: 280, ly: 32,  anchor: 'middle' },
+          { key: 'indexEtf', label: '指數與 ETF 原理', sub: '第 01 課', color: '#22d3ee', angleDeg: -50,      lx: 422, ly: 76,  anchor: 'middle' },
+          { key: 'bogle',    label: '低成本理念',     sub: '第 02 課', color: '#10b981', angleDeg: -10,      lx: 486, ly: 196, anchor: 'middle' },
+          { key: 'voo',      label: '股災復原對決',   sub: '第 03 課', color: '#60a5fa', angleDeg: 30,       lx: 462, ly: 332, anchor: 'middle' },
+          { key: 'etf',      label: 'ETF 稅費配置',   sub: '第 04 課', color: '#fbbf24', angleDeg: 70,       lx: 356, ly: 420, anchor: 'middle' },
+          { key: 'alloc',    label: '五大資產配置',   sub: '第 05 課', color: '#c4b5fd', angleDeg: 110,      lx: 204, ly: 420, anchor: 'middle' },
+          { key: 'sso',      label: 'SSO 槓桿耗損',   sub: '延伸課',   color: '#fb923c', angleDeg: 150,      lx: 98,  ly: 332, anchor: 'middle' },
+          { key: 'mreit',    label: '00712 風險避坑', sub: '警示課',   color: '#f87171', angleDeg: 190,      lx: 74,  ly: 196, anchor: 'middle' },
+          { key: 'quotes',   label: '投資金句心法',   sub: '金句頁',   color: '#38bdf8', angleDeg: 230,      lx: 138, ly: 76,  anchor: 'middle' }
         ];
 
         function polar(angleDeg, r) {
@@ -3101,21 +3223,22 @@
       }
 
       /* =========================================================
-         4. 繪製 SVG 4：50 題八大主題作答狀態熱圖（點擊跳題）
+         4. 繪製 SVG 4：56 題九大主題作答狀態熱圖（點擊跳題）
       ========================================================= */
       function renderMatrixSvg() {
         var rows = [
-          { key: 'basics', label: '⓪ 00 投資入門', y: 12 },
-          { key: 'bogle',  label: '① 伯格低成本',  y: 58 },
-          { key: 'voo',    label: '② VOO vs BRK',  y: 104 },
-          { key: 'etf',    label: '③ 0050/VOO/VT', y: 150 },
-          { key: 'alloc',  label: '④ 五大資產配置', y: 196 },
-          { key: 'sso',    label: '⑤ SSO 槓桿',    y: 242 },
-          { key: 'mreit',  label: '⑥ 00712 避坑',  y: 288 },
-          { key: 'quotes', label: '⑦ 投資金句',    y: 334 }
+          { key: 'basics',   label: '⓪ 00 投資入門', y: 12 },
+          { key: 'indexEtf', label: '① 01 指數 ETF', y: 58 },
+          { key: 'bogle',    label: '② 伯格低成本',  y: 104 },
+          { key: 'voo',      label: '③ VOO vs BRK',  y: 150 },
+          { key: 'etf',      label: '④ 0050/VOO/VT', y: 196 },
+          { key: 'alloc',    label: '⑤ 五大資產配置', y: 242 },
+          { key: 'sso',      label: '⑥ SSO 槓桿',    y: 288 },
+          { key: 'mreit',    label: '⑦ 00712 避坑',  y: 334 },
+          { key: 'quotes',   label: '⑧ 投資金句',    y: 380 }
         ];
 
-        var html = '<rect width="580" height="384" rx="10" fill="#ffffff" stroke="#e2e8f0"/>';
+        var html = '<rect width="580" height="430" rx="10" fill="#ffffff" stroke="#e2e8f0"/>';
 
         for (var r = 0; r < rows.length; r++) {
           var row = rows[r];
@@ -3205,7 +3328,7 @@
           rankBadge.textContent = '尚待檢核';
           rankBadge.style.background = '#d97706';
           rankTitle.textContent = '開始作答以解鎖能力評級';
-          rankDesc.textContent = '答題後將依八大維度即時評等，並提供專屬複習路線。';
+          rankDesc.textContent = '答題後將依九大維度即時評等，並提供專屬複習路線。';
 
           weakCard.classList.remove('is-perfect');
           weakTitle.textContent = '🧭 客製化複習建議';
@@ -3230,7 +3353,7 @@
           rankBadge.textContent = '🏆 滿分通關・' + stats.total + ' / ' + stats.total;
           rankBadge.style.background = '#059669';
           rankTitle.textContent = '伯格認證！指數學派全能滿分大師';
-          rankDesc.textContent = '八大維度全數滿分，你已徹底精通投資入門、低成本、股災心態、五大資產配置、高風險避坑與投資金句！';
+          rankDesc.textContent = '九大維度全數滿分，你已徹底精通投資入門、指數 ETF、低成本、股災心態、五大資產配置、高風險避坑與投資金句！';
         } else if (rate >= 85) {
           rankBadge.textContent = finishedAll ? '🌟 優秀結業・' + stats.correct + ' / ' + stats.total : '🌟 表現優秀（' + Math.round(rate) + '%）';
           rankBadge.style.background = '#059669';
@@ -3252,7 +3375,7 @@
 
         if (finishedAll && stats.correct === stats.total) {
           weakCard.classList.add('is-perfect');
-          weakTitle.textContent = '🎉 八大維度全部 100% 滿分！';
+          weakTitle.textContent = '🎉 九大維度全部 100% 滿分！';
           weakDesc.textContent = '你已把四大核心課與兩大避坑延伸課融會貫通，前往試算器演練自己的長期資產配置吧！';
           reviewBtnRow.innerHTML =
             '<a class="review-cta" href="05_asset-allocation.html">⚖️ 玩五大資產試算器 →</a>' +
@@ -3380,6 +3503,11 @@
           if (state.currentIndex < list.length - 1) {
             state.currentIndex += 1;
             renderQuestionArea();
+          } else {
+            var sumSec = document.getElementById('radar-summary');
+            if (sumSec && sumSec.scrollIntoView) {
+              sumSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
           }
         }
       });
